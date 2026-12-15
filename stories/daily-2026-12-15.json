@@ -1,0 +1,135 @@
+{
+  "title": "The Heavy Backpack Secret",
+  "slug": "daily-2026-12-15",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every secret you keep adds actual weight to your backpack until you get crushed.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Alex had the heaviest bag in high school, yet he refused to reveal what was inside.",
+      "sfx": "thud"
+    },
+    {
+      "id": "world_1",
+      "scene": "world_building",
+      "speaker": "narrator",
+      "text": "The Mayor enforced mandatory scale checkpoints where guards weighed every single citizen twice a day.",
+      "sfx": "scan"
+    },
+    {
+      "id": "world_2",
+      "scene": "world_building",
+      "speaker": "chloe",
+      "text": "Chloe dropped her secret about cheating on an exam, instantly making her backpack feel feather light.",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_3",
+      "scene": "world_building",
+      "speaker": "leo",
+      "text": "Leo confessed his crush on live television, losing twenty whole pounds of guilt in seconds.",
+      "sfx": "chime"
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "But Alex's bag hit ninety pounds today, sparking a massive red alarm across the central plaza.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "mayor",
+      "text": "The Mayor marched over with heavily armed guards, demanding Alex open his bulging leather bag immediately.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "If your bag exceeds one hundred pounds, the system marks you as a dangerous public threat.",
+      "sfx": "tick"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Alex took a trembling step back, knowing his scale reading was already sitting at ninety-nine pounds.",
+      "sfx": "thud"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "mayor",
+      "text": "The Mayor yelled at Alex to open the zipper or face immediate arrest right in front of everyone.",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "leo",
+      "text": "Leo shouted for Alex to just confess his secret before the heavy bag broke his spine.",
+      "sfx": "siren_short"
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Alex slowly unzipped the glowing main pocket while every citizen held their breath in total terror.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "Inside the backpack sat a glowing crystal device containing all the Mayor's stolen corruption records.",
+      "sfx": "chime"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The extreme weight wasn't Alex's secret at all, it was the Mayor's hidden dark crimes.",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Suddenly the Mayor's backpack expanded instantly, exploding to five hundred pounds and pinning him down.",
+      "sfx": "thud"
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The truth broadcasted across every screen in town, completely clearing Alex's weight down to zero.",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "chloe",
+      "text": "Chloe helped Alex zip up the empty bag as the guards slammed handcuffs on the Mayor.",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "alex",
+      "text": "Alex smiled as he realized he was finally walking completely free without any weight left.",
+      "sfx": "finale_swell"
+    }
+  ]
+}
