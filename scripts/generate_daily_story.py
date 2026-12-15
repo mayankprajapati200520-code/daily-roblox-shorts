@@ -2,6 +2,8 @@ import datetime
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -53,15 +55,43 @@ Rules:
 }}
 """
 
-url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={GEMINI_API_KEY}"
+MODELS = [
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash-lite",
+]
+
 payload = json.dumps({
     "contents": [{"parts": [{"text": prompt}]}],
-    "generationConfig": {"temperature": 0.9, "responseMimeType": "application/json"},
+    "generationConfig": {"responseMimeType": "application/json"},
 }).encode("utf-8")
 
-req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
-with urllib.request.urlopen(req, timeout=60) as resp:
-    result = json.loads(resp.read().decode("utf-8"))
+result = None
+last_err = None
+for attempt in range(3):
+    for model in MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
+        req = urllib.request.Request(url, data=payload, Headers={"Content-Type": "application/json"}, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                result = json.loads(resp.read().decode("utf-8"))
+            print(f"Used model: {model}")
+            break
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", errors="ignore")[:300]
+            print(f"Model {model} failed ({e.code}): {body}")
+            last_err = e
+        except Exception as e:
+            print(f"Model {model} error: {e}")
+            last_err = e
+    if result is not None:
+        break
+    time.sleep(8)
+
+if result is None:
+    raise RuntimeError(f"All Gemini models failed: {last_err}")
 
 raw_text = result["candidates"][0]["content"]["parts"][0]["text"].strip()
 raw_text = re.sub(r"^```json\s*|\s*```$", "", raw_text)
