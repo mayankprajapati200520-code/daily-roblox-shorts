@@ -1,0 +1,155 @@
+{
+  "title": "In This World You Get Paid To Buy Things",
+  "slug": "opposite-money",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this world, everything is opposite—when you buy something at a shop, they PAY YOU to take it!",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Walk into any store, grab groceries off the shelf, and the cashier hands you stacks of crisp cash!",
+      "sfx": "chime"
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "People walk down the street every morning just to get paid for shopping!",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Watch—this customer walks straight through the open shop doors, grabs fresh bread, and leaves richer!",
+      "sfx": "scan"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Inside at the counter, the cashier literally begs shoppers to take more gold coins!",
+      "sfx": "tick"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "cashier",
+      "text": "Here is fifty bucks for taking that bread! Please grab two more apples and take another hundred!",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex couldn't believe his luck—so he walked straight into the bright corner market himself.",
+      "sfx": "pop"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Wait... you're telling me I get PAID five hundred dollars just for taking free pizza and sneakers?!",
+      "sfx": "pop",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex grabbed items off the shelves and cheered as the cashier piled golden bills into his hands.",
+      "sfx": "scan"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "He was about to walk out rich—until he spotted a glowing red receipt screen behind the counter.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Alex stepped closer to the counter and froze when he read the bright red numbers.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "Hold on... WHY does my receipt say DEBT OWED: TEN THOUSAND HOURS?!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Suddenly, the Mayor in a dark tuxedo stepped out beside the shelves, clapping slowly.",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Congratulations, Alex! You just became our shop's richest customer—and our newest worker!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "WHAT?! You said everything was FREE—you literally PAID me to take it!",
+      "sfx": "alarm_mayor",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Nothing is free! Every dollar you took from that register is one hour you have to work here!",
+      "sfx": "boom",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The Mayor pointed straight behind the checkout counter—and the old cashier sprinted out cheering!",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Now Alex had to stand behind that exact register, waiting for the next customer to walk in.",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Outside on the sunny street, another excited shopper walked right through the open shop doors.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex sighed, held out a stack of cash—and realized why the last cashier looked so desperate.",
+      "sfx": "finale_swell"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+import datetime
+import json
+import os
+import re
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+STORIES_DIR = ROOT / "stories"
+STORIES_DIR.mkdir(exist_ok=True)
+
+GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
+
+existing_titles = []
+for p in sorted(STORIES_DIR.glob("*.json")):
+    try:
+        data = json.loads(p.read_text())
+        if "title" in data:
+            existing_titles.append(data["title"])
+    except Exception:
+        pass
+
+today = datetime.date.today().isoformat()
+slug = f"daily-{today}"
+
+prompt = f"""You are a viral YouTube Shorts scriptwriter for 3D Roblox story videos.
+Create a brand-new, high-retention 18-beat story script in JSON format starting with "In this town, ..." or "In this world, ...".
+
+NEVER repeat any of these existing topics:
+{json.dumps(existing_titles, indent=2)}
+
+Rules:
+- Exactly 18 beats: 2 hook beats, 3 world-building beats, 4 stakes beats, 3 climax beats, 4 twist beats, 2 finale beats.
+- Each beat must be 12-20 words (punchy, fast-paced, spoken aloud).
+- Allowed speakers ONLY: "narrator", "alex", "mayor", "leo", "chloe".
+- Allowed sfx ONLY: "boom", "pop", "chime", "tick", "gavel", "thud", "scan", "warn_beep", "alarm", "alarm_mayor", "siren_short", "siren_full", "cuffs", "soft_drop", "finale_swell".
+- Return ONLY valid JSON matching this schema (no markdown fences):
+{{
+  "title": "Short Viral Title (max 60 chars)",
+  "slug": "{slug}",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {{
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "...",
+      "sfx": "boom"
+    }}
+  ]
+}}
+"""
+
+url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+payload = json.dumps({
+    "contents": [{"parts": [{"text": prompt}]}],
+    "generationConfig": {"temperature": 0.9, "responseMimeType": "application/json"},
+}).encode("utf-8")
+
+req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+with urllib.request.urlopen(req, timeout=60) as resp:
+    result = json.loads(resp.read().decode("utf-8"))
+
+raw_text = result["candidates"][0]["content"]["parts"][0]["text"].strip()
+raw_text = re.sub(r"^```json\s*|\s*```$", "", raw_text)
+story = json.loads(raw_text)
+story["slug"] = slug
+story["voice"] = "am_adam"
+story["baseSpeed"] = 1.02
+story["pitchSpeedFactor"] = 1.35
+
+out_story = STORIES_DIR / f"{slug}.json"
+out_story.write_text(json.dumps(story, indent=2))
+(ROOT / "out").mkdir(exist_ok=True)
+(ROOT / "out" / "daily_meta.json").write_text(json.dumps({
+    "title": story["title"],
+    "slug": slug,
+    "story_path": str(out_story),
+}, indent=2))
+print(f"Generated daily story: {story['title']} -> {out_story}")

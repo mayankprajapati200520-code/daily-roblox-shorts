@@ -1,0 +1,152 @@
+{
+  "title": "The Mystery Door",
+  "slug": "mystery-door",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every single night at midnight, a brand new door appears inside my house.",
+      "sfx": "chime"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Yesterday, that hallway wall was completely blank—not a crack, not a handle, nothing.",
+      "sfx": "tick"
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Tonight, a glowing crimson door with a shiny brass knob stood right in the middle of the rug.",
+      "sfx": "boom"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "alex",
+      "text": "Wait... who built a secret door in my living room while I was asleep?!",
+      "sfx": "pop",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Alex crept closer, grabbed the freezing brass handle, and yanked the heavy door wide open.",
+      "sfx": "scan"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Instead of his backyard, a dark futuristic chamber stretched out behind the frame.",
+      "sfx": "chime"
+    },
+    {
+      "id": "world_4",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Inside, giant glowing screens were playing TOMORROW'S events before they even happened!",
+      "sfx": "boom"
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Screen one showed tomorrow morning: Alex tripping and spilling boiling coffee all over his hoodie.",
+      "sfx": "tick"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Screen two showed noon: a stray soccer ball smashing straight through his front living room window!",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Whoa! If I can see the future, I can dodge every single disaster tomorrow!",
+      "sfx": "pop",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex grinned—until a third, massive screen in the center suddenly hummed to life.",
+      "sfx": "scan"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Red warning lights flashed across the bezel: TOMORROW NIGHT, 11:59 PM.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Alex stepped closer to the giant glass, and his jaw dropped straight to the floor.",
+      "sfx": "thud"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "On the screen was Alex himself—standing in this exact same hallway tomorrow night!",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "And right in front of tomorrow's Alex stood this EXACT same glowing red door!",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "Wait a second... WHY am I opening this exact same door AGAIN?!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "On the screen, tomorrow's Alex grabbed the handle and swung the door wide open.",
+      "sfx": "scan"
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Through the glowing doorway, a second Alex stared straight back at him in pure terror!",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Before he could run, the red door behind Alex slammed shut with a thunderous crash!",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Trapped in an endless loop of tomorrow, opening the same mystery door forever.",
+      "sfx": "finale_swell"
+    }
+  ]
+}

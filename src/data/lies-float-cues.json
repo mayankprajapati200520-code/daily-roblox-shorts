@@ -1,0 +1,991 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 57.708,
+  "durationInFrames": 1732,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every single lie you tell makes you float higher into the sky!",
+      "startFrame": 5,
+      "endFrame": 92,
+      "startSec": 0.16,
+      "endSec": 3.058
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Tell one tiny fib on the sidewalk, and your feet lift straight off the concrete!",
+      "startFrame": 94,
+      "endFrame": 188,
+      "startSec": 3.133,
+      "endSec": 6.283
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "chloe",
+      "text": "OMG, I totally love your new haircut! Wait... why am I floating?!",
+      "startFrame": 191,
+      "endFrame": 269,
+      "startSec": 6.358,
+      "endSec": 8.974
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "People who lie all day have to tie heavy ropes to streetlights just to stay on the ground!",
+      "startFrame": 271,
+      "endFrame": 377,
+      "startSec": 9.049,
+      "endSec": 12.554
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "mayor",
+      "text": "Look at me, citizens! My boots stay planted because I NEVER tell a lie!",
+      "startFrame": 379,
+      "endFrame": 461,
+      "startSec": 12.629,
+      "endSec": 15.363
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex was terrified of heights, so he told the brutal truth to everyone he met.",
+      "startFrame": 463,
+      "endFrame": 555,
+      "startSec": 15.438,
+      "endSec": 18.485
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Until Tuesday morning\u2014when Alex accidentally snapped his best friend Leo's brand new scooter!",
+      "startFrame": 557,
+      "endFrame": 674,
+      "startSec": 18.56,
+      "endSec": 22.462
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "leo",
+      "text": "Hey Alex! Did you break my scooter? Tell me the truth right now!",
+      "startFrame": 676,
+      "endFrame": 748,
+      "startSec": 22.537,
+      "endSec": 24.931
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "What?! No! A giant invisible dragon smashed it, not me!",
+      "startFrame": 750,
+      "endFrame": 818,
+      "startSec": 25.006,
+      "endSec": 27.283
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "The second that massive lie left his mouth, Alex rocketed twenty feet straight into the air!",
+      "startFrame": 821,
+      "endFrame": 930,
+      "startSec": 27.358,
+      "endSec": 30.984
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "HELP! I'm stuck floating above City Hall! Somebody grab my legs!",
+      "startFrame": 932,
+      "endFrame": 1009,
+      "startSec": 31.059,
+      "endSec": 33.64
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "mayor",
+      "text": "Aha! A liar in our town! Watch and learn from an honest man like me!",
+      "startFrame": 1011,
+      "endFrame": 1098,
+      "startSec": 33.715,
+      "endSec": 36.602
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Floating high above the street, Alex suddenly spotted something shiny strapped under the Mayor's tuxedo.",
+      "startFrame": 1100,
+      "endFrame": 1218,
+      "startSec": 36.678,
+      "endSec": 40.616
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "Wait a second! Why is the Mayor wearing giant iron weights chained to his ankles?!",
+      "startFrame": 1221,
+      "endFrame": 1310,
+      "startSec": 40.691,
+      "endSec": 43.66
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Silence! Those are NOT weights\u2014I don't even know what a lie feels like!",
+      "startFrame": 1312,
+      "endFrame": 1393,
+      "startSec": 43.735,
+      "endSec": 46.424
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "SNAP! That huge lie broke the Mayor's iron ankle chains\u2014and launched him past the rooftops!",
+      "startFrame": 1395,
+      "endFrame": 1509,
+      "startSec": 46.499,
+      "endSec": 50.291
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "alex",
+      "text": "Leo, I'm sorry! I broke your scooter because I tried to do a backflip!",
+      "startFrame": 1511,
+      "endFrame": 1593,
+      "startSec": 50.366,
+      "endSec": 53.084
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex dropped safely back onto the sidewalk\u2014while the Mayor floated all the way into the clouds!",
+      "startFrame": 1595,
+      "endFrame": 1705,
+      "startSec": 53.159,
+      "endSec": 56.833
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 20,
+      "highlight": false
+    },
+    {
+      "text": "every single",
+      "startFrame": 20,
+      "endFrame": 36,
+      "highlight": false
+    },
+    {
+      "text": "lie you",
+      "startFrame": 36,
+      "endFrame": 44,
+      "highlight": false
+    },
+    {
+      "text": "tell makes",
+      "startFrame": 44,
+      "endFrame": 57,
+      "highlight": false
+    },
+    {
+      "text": "you float",
+      "startFrame": 57,
+      "endFrame": 68,
+      "highlight": false
+    },
+    {
+      "text": "higher into",
+      "startFrame": 68,
+      "endFrame": 82,
+      "highlight": false
+    },
+    {
+      "text": "the sky!",
+      "startFrame": 82,
+      "endFrame": 92,
+      "highlight": false
+    },
+    {
+      "text": "Tell one",
+      "startFrame": 94,
+      "endFrame": 104,
+      "highlight": false
+    },
+    {
+      "text": "tiny fib",
+      "startFrame": 104,
+      "endFrame": 114,
+      "highlight": false
+    },
+    {
+      "text": "on the sidewalk,",
+      "startFrame": 114,
+      "endFrame": 134,
+      "highlight": false
+    },
+    {
+      "text": "and your feet",
+      "startFrame": 134,
+      "endFrame": 150,
+      "highlight": false
+    },
+    {
+      "text": "lift straight",
+      "startFrame": 150,
+      "endFrame": 167,
+      "highlight": false
+    },
+    {
+      "text": "off the",
+      "startFrame": 167,
+      "endFrame": 176,
+      "highlight": false
+    },
+    {
+      "text": "concrete!",
+      "startFrame": 176,
+      "endFrame": 188,
+      "highlight": false
+    },
+    {
+      "text": "OMG,",
+      "startFrame": 191,
+      "endFrame": 197,
+      "highlight": true
+    },
+    {
+      "text": "I totally",
+      "startFrame": 197,
+      "endFrame": 208,
+      "highlight": false
+    },
+    {
+      "text": "love your",
+      "startFrame": 208,
+      "endFrame": 220,
+      "highlight": false
+    },
+    {
+      "text": "new haircut!",
+      "startFrame": 220,
+      "endFrame": 236,
+      "highlight": false
+    },
+    {
+      "text": "Wait... why",
+      "startFrame": 236,
+      "endFrame": 250,
+      "highlight": false
+    },
+    {
+      "text": "am I",
+      "startFrame": 250,
+      "endFrame": 255,
+      "highlight": false
+    },
+    {
+      "text": "floating?!",
+      "startFrame": 255,
+      "endFrame": 269,
+      "highlight": false
+    },
+    {
+      "text": "People who",
+      "startFrame": 271,
+      "endFrame": 284,
+      "highlight": false
+    },
+    {
+      "text": "lie all",
+      "startFrame": 284,
+      "endFrame": 293,
+      "highlight": false
+    },
+    {
+      "text": "day have",
+      "startFrame": 293,
+      "endFrame": 303,
+      "highlight": false
+    },
+    {
+      "text": "to tie heavy",
+      "startFrame": 303,
+      "endFrame": 318,
+      "highlight": false
+    },
+    {
+      "text": "ropes to",
+      "startFrame": 318,
+      "endFrame": 328,
+      "highlight": false
+    },
+    {
+      "text": "streetlights",
+      "startFrame": 328,
+      "endFrame": 345,
+      "highlight": false
+    },
+    {
+      "text": "just to",
+      "startFrame": 345,
+      "endFrame": 354,
+      "highlight": false
+    },
+    {
+      "text": "stay on",
+      "startFrame": 354,
+      "endFrame": 362,
+      "highlight": false
+    },
+    {
+      "text": "the ground!",
+      "startFrame": 362,
+      "endFrame": 377,
+      "highlight": false
+    },
+    {
+      "text": "Look at",
+      "startFrame": 379,
+      "endFrame": 387,
+      "highlight": false
+    },
+    {
+      "text": "me, citizens!",
+      "startFrame": 387,
+      "endFrame": 404,
+      "highlight": false
+    },
+    {
+      "text": "My boots stay",
+      "startFrame": 404,
+      "endFrame": 419,
+      "highlight": false
+    },
+    {
+      "text": "planted because",
+      "startFrame": 419,
+      "endFrame": 439,
+      "highlight": false
+    },
+    {
+      "text": "I",
+      "startFrame": 439,
+      "endFrame": 441,
+      "highlight": false
+    },
+    {
+      "text": "NEVER",
+      "startFrame": 441,
+      "endFrame": 448,
+      "highlight": true
+    },
+    {
+      "text": "tell a",
+      "startFrame": 448,
+      "endFrame": 455,
+      "highlight": false
+    },
+    {
+      "text": "lie!",
+      "startFrame": 455,
+      "endFrame": 461,
+      "highlight": false
+    },
+    {
+      "text": "Alex was",
+      "startFrame": 463,
+      "endFrame": 473,
+      "highlight": false
+    },
+    {
+      "text": "terrified of",
+      "startFrame": 473,
+      "endFrame": 489,
+      "highlight": false
+    },
+    {
+      "text": "heights, so",
+      "startFrame": 489,
+      "endFrame": 503,
+      "highlight": false
+    },
+    {
+      "text": "he told",
+      "startFrame": 503,
+      "endFrame": 512,
+      "highlight": false
+    },
+    {
+      "text": "the brutal truth",
+      "startFrame": 512,
+      "endFrame": 532,
+      "highlight": false
+    },
+    {
+      "text": "to everyone he",
+      "startFrame": 532,
+      "endFrame": 549,
+      "highlight": false
+    },
+    {
+      "text": "met.",
+      "startFrame": 549,
+      "endFrame": 555,
+      "highlight": false
+    },
+    {
+      "text": "Until Tuesday",
+      "startFrame": 557,
+      "endFrame": 574,
+      "highlight": false
+    },
+    {
+      "text": "morning when",
+      "startFrame": 574,
+      "endFrame": 590,
+      "highlight": false
+    },
+    {
+      "text": "Alex",
+      "startFrame": 590,
+      "endFrame": 596,
+      "highlight": false
+    },
+    {
+      "text": "accidentally",
+      "startFrame": 596,
+      "endFrame": 614,
+      "highlight": false
+    },
+    {
+      "text": "snapped his",
+      "startFrame": 614,
+      "endFrame": 628,
+      "highlight": false
+    },
+    {
+      "text": "best friend",
+      "startFrame": 628,
+      "endFrame": 643,
+      "highlight": false
+    },
+    {
+      "text": "Leo's brand",
+      "startFrame": 643,
+      "endFrame": 658,
+      "highlight": false
+    },
+    {
+      "text": "new scooter!",
+      "startFrame": 658,
+      "endFrame": 674,
+      "highlight": false
+    },
+    {
+      "text": "Hey Alex!",
+      "startFrame": 676,
+      "endFrame": 687,
+      "highlight": false
+    },
+    {
+      "text": "Did you",
+      "startFrame": 687,
+      "endFrame": 695,
+      "highlight": false
+    },
+    {
+      "text": "break my",
+      "startFrame": 695,
+      "endFrame": 705,
+      "highlight": false
+    },
+    {
+      "text": "scooter? Tell",
+      "startFrame": 705,
+      "endFrame": 722,
+      "highlight": false
+    },
+    {
+      "text": "me the",
+      "startFrame": 722,
+      "endFrame": 729,
+      "highlight": false
+    },
+    {
+      "text": "truth right",
+      "startFrame": 729,
+      "endFrame": 742,
+      "highlight": false
+    },
+    {
+      "text": "now!",
+      "startFrame": 742,
+      "endFrame": 748,
+      "highlight": false
+    },
+    {
+      "text": "What?! No!",
+      "startFrame": 750,
+      "endFrame": 764,
+      "highlight": false
+    },
+    {
+      "text": "A giant invisible",
+      "startFrame": 764,
+      "endFrame": 786,
+      "highlight": false
+    },
+    {
+      "text": "dragon smashed",
+      "startFrame": 786,
+      "endFrame": 805,
+      "highlight": false
+    },
+    {
+      "text": "it, not",
+      "startFrame": 805,
+      "endFrame": 814,
+      "highlight": false
+    },
+    {
+      "text": "me!",
+      "startFrame": 814,
+      "endFrame": 818,
+      "highlight": false
+    },
+    {
+      "text": "The second that",
+      "startFrame": 821,
+      "endFrame": 839,
+      "highlight": false
+    },
+    {
+      "text": "massive lie",
+      "startFrame": 839,
+      "endFrame": 853,
+      "highlight": false
+    },
+    {
+      "text": "left his",
+      "startFrame": 853,
+      "endFrame": 863,
+      "highlight": false
+    },
+    {
+      "text": "mouth, Alex",
+      "startFrame": 863,
+      "endFrame": 877,
+      "highlight": false
+    },
+    {
+      "text": "rocketed twenty",
+      "startFrame": 877,
+      "endFrame": 897,
+      "highlight": false
+    },
+    {
+      "text": "feet straight",
+      "startFrame": 897,
+      "endFrame": 914,
+      "highlight": false
+    },
+    {
+      "text": "into the",
+      "startFrame": 914,
+      "endFrame": 924,
+      "highlight": false
+    },
+    {
+      "text": "air!",
+      "startFrame": 924,
+      "endFrame": 930,
+      "highlight": false
+    },
+    {
+      "text": "HELP!",
+      "startFrame": 932,
+      "endFrame": 939,
+      "highlight": true
+    },
+    {
+      "text": "I'm stuck",
+      "startFrame": 939,
+      "endFrame": 950,
+      "highlight": false
+    },
+    {
+      "text": "floating above",
+      "startFrame": 950,
+      "endFrame": 969,
+      "highlight": false
+    },
+    {
+      "text": "City Hall!",
+      "startFrame": 969,
+      "endFrame": 982,
+      "highlight": false
+    },
+    {
+      "text": "Somebody grab",
+      "startFrame": 982,
+      "endFrame": 999,
+      "highlight": false
+    },
+    {
+      "text": "my legs!",
+      "startFrame": 999,
+      "endFrame": 1009,
+      "highlight": false
+    },
+    {
+      "text": "Aha! A",
+      "startFrame": 1011,
+      "endFrame": 1019,
+      "highlight": false
+    },
+    {
+      "text": "liar in",
+      "startFrame": 1019,
+      "endFrame": 1029,
+      "highlight": false
+    },
+    {
+      "text": "our town!",
+      "startFrame": 1029,
+      "endFrame": 1042,
+      "highlight": false
+    },
+    {
+      "text": "Watch and",
+      "startFrame": 1042,
+      "endFrame": 1055,
+      "highlight": false
+    },
+    {
+      "text": "learn from",
+      "startFrame": 1055,
+      "endFrame": 1069,
+      "highlight": false
+    },
+    {
+      "text": "an honest man",
+      "startFrame": 1069,
+      "endFrame": 1087,
+      "highlight": false
+    },
+    {
+      "text": "like me!",
+      "startFrame": 1087,
+      "endFrame": 1098,
+      "highlight": false
+    },
+    {
+      "text": "Floating high",
+      "startFrame": 1100,
+      "endFrame": 1116,
+      "highlight": false
+    },
+    {
+      "text": "above the",
+      "startFrame": 1116,
+      "endFrame": 1127,
+      "highlight": false
+    },
+    {
+      "text": "street, Alex",
+      "startFrame": 1127,
+      "endFrame": 1141,
+      "highlight": false
+    },
+    {
+      "text": "suddenly",
+      "startFrame": 1141,
+      "endFrame": 1152,
+      "highlight": false
+    },
+    {
+      "text": "spotted",
+      "startFrame": 1152,
+      "endFrame": 1161,
+      "highlight": false
+    },
+    {
+      "text": "something shiny",
+      "startFrame": 1161,
+      "endFrame": 1179,
+      "highlight": false
+    },
+    {
+      "text": "strapped under",
+      "startFrame": 1179,
+      "endFrame": 1196,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor's",
+      "startFrame": 1196,
+      "endFrame": 1209,
+      "highlight": false
+    },
+    {
+      "text": "tuxedo.",
+      "startFrame": 1209,
+      "endFrame": 1218,
+      "highlight": false
+    },
+    {
+      "text": "Wait a",
+      "startFrame": 1221,
+      "endFrame": 1227,
+      "highlight": false
+    },
+    {
+      "text": "second! Why",
+      "startFrame": 1227,
+      "endFrame": 1240,
+      "highlight": false
+    },
+    {
+      "text": "is the Mayor",
+      "startFrame": 1240,
+      "endFrame": 1253,
+      "highlight": false
+    },
+    {
+      "text": "wearing giant",
+      "startFrame": 1253,
+      "endFrame": 1269,
+      "highlight": false
+    },
+    {
+      "text": "iron weights",
+      "startFrame": 1269,
+      "endFrame": 1284,
+      "highlight": false
+    },
+    {
+      "text": "chained to",
+      "startFrame": 1284,
+      "endFrame": 1295,
+      "highlight": false
+    },
+    {
+      "text": "his ankles?!",
+      "startFrame": 1295,
+      "endFrame": 1310,
+      "highlight": false
+    },
+    {
+      "text": "Silence! Those",
+      "startFrame": 1312,
+      "endFrame": 1330,
+      "highlight": false
+    },
+    {
+      "text": "are",
+      "startFrame": 1330,
+      "endFrame": 1334,
+      "highlight": false
+    },
+    {
+      "text": "NOT",
+      "startFrame": 1334,
+      "endFrame": 1338,
+      "highlight": true
+    },
+    {
+      "text": "weights I",
+      "startFrame": 1338,
+      "endFrame": 1350,
+      "highlight": false
+    },
+    {
+      "text": "don't even",
+      "startFrame": 1350,
+      "endFrame": 1362,
+      "highlight": false
+    },
+    {
+      "text": "know what",
+      "startFrame": 1362,
+      "endFrame": 1373,
+      "highlight": false
+    },
+    {
+      "text": "a lie feels",
+      "startFrame": 1373,
+      "endFrame": 1386,
+      "highlight": false
+    },
+    {
+      "text": "like!",
+      "startFrame": 1386,
+      "endFrame": 1393,
+      "highlight": false
+    },
+    {
+      "text": "SNAP!",
+      "startFrame": 1395,
+      "endFrame": 1402,
+      "highlight": true
+    },
+    {
+      "text": "That huge",
+      "startFrame": 1402,
+      "endFrame": 1414,
+      "highlight": false
+    },
+    {
+      "text": "lie broke",
+      "startFrame": 1414,
+      "endFrame": 1426,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor's iron",
+      "startFrame": 1426,
+      "endFrame": 1447,
+      "highlight": false
+    },
+    {
+      "text": "ankle chains",
+      "startFrame": 1447,
+      "endFrame": 1464,
+      "highlight": false
+    },
+    {
+      "text": "and launched him",
+      "startFrame": 1464,
+      "endFrame": 1485,
+      "highlight": false
+    },
+    {
+      "text": "past the",
+      "startFrame": 1485,
+      "endFrame": 1495,
+      "highlight": false
+    },
+    {
+      "text": "rooftops!",
+      "startFrame": 1495,
+      "endFrame": 1509,
+      "highlight": false
+    },
+    {
+      "text": "Leo, I'm",
+      "startFrame": 1511,
+      "endFrame": 1521,
+      "highlight": false
+    },
+    {
+      "text": "sorry! I",
+      "startFrame": 1521,
+      "endFrame": 1531,
+      "highlight": false
+    },
+    {
+      "text": "broke your",
+      "startFrame": 1531,
+      "endFrame": 1544,
+      "highlight": false
+    },
+    {
+      "text": "scooter because",
+      "startFrame": 1544,
+      "endFrame": 1564,
+      "highlight": false
+    },
+    {
+      "text": "I tried",
+      "startFrame": 1564,
+      "endFrame": 1572,
+      "highlight": false
+    },
+    {
+      "text": "to do a",
+      "startFrame": 1572,
+      "endFrame": 1580,
+      "highlight": false
+    },
+    {
+      "text": "backflip!",
+      "startFrame": 1580,
+      "endFrame": 1593,
+      "highlight": false
+    },
+    {
+      "text": "Alex dropped",
+      "startFrame": 1595,
+      "endFrame": 1610,
+      "highlight": false
+    },
+    {
+      "text": "safely back",
+      "startFrame": 1610,
+      "endFrame": 1624,
+      "highlight": false
+    },
+    {
+      "text": "onto the",
+      "startFrame": 1624,
+      "endFrame": 1634,
+      "highlight": false
+    },
+    {
+      "text": "sidewalk while",
+      "startFrame": 1634,
+      "endFrame": 1652,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor floated",
+      "startFrame": 1652,
+      "endFrame": 1673,
+      "highlight": false
+    },
+    {
+      "text": "all the",
+      "startFrame": 1673,
+      "endFrame": 1681,
+      "highlight": false
+    },
+    {
+      "text": "way into",
+      "startFrame": 1681,
+      "endFrame": 1691,
+      "highlight": false
+    },
+    {
+      "text": "the clouds!",
+      "startFrame": 1691,
+      "endFrame": 1705,
+      "highlight": false
+    }
+  ]
+}

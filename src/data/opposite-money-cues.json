@@ -1,0 +1,1161 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 72.322,
+  "durationInFrames": 2170,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this world, everything is opposite\u2014when you buy something at a shop, they PAY YOU to take it!",
+      "startFrame": 5,
+      "endFrame": 124,
+      "startSec": 0.16,
+      "endSec": 4.122
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Walk into any store, grab groceries off the shelf, and the cashier hands you stacks of crisp cash!",
+      "startFrame": 126,
+      "endFrame": 245,
+      "startSec": 4.197,
+      "endSec": 8.15
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "People walk down the street every morning just to get paid for shopping!",
+      "startFrame": 247,
+      "endFrame": 325,
+      "startSec": 8.225,
+      "endSec": 10.824
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Watch\u2014this customer walks straight through the open shop doors, grabs fresh bread, and leaves richer!",
+      "startFrame": 327,
+      "endFrame": 444,
+      "startSec": 10.899,
+      "endSec": 14.784
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Inside at the counter, the cashier literally begs shoppers to take more gold coins!",
+      "startFrame": 446,
+      "endFrame": 546,
+      "startSec": 14.859,
+      "endSec": 18.211
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "cashier",
+      "text": "Here is fifty bucks for taking that bread! Please grab two more apples and take another hundred!",
+      "startFrame": 549,
+      "endFrame": 655,
+      "startSec": 18.286,
+      "endSec": 21.826
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex couldn't believe his luck\u2014so he walked straight into the bright corner market himself.",
+      "startFrame": 657,
+      "endFrame": 757,
+      "startSec": 21.901,
+      "endSec": 25.25
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Wait... you're telling me I get PAID five hundred dollars just for taking free pizza and sneakers?!",
+      "startFrame": 760,
+      "endFrame": 863,
+      "startSec": 25.325,
+      "endSec": 28.774
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex grabbed items off the shelves and cheered as the cashier piled golden bills into his hands.",
+      "startFrame": 865,
+      "endFrame": 989,
+      "startSec": 28.849,
+      "endSec": 32.977
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "He was about to walk out rich\u2014until he spotted a glowing red receipt screen behind the counter.",
+      "startFrame": 992,
+      "endFrame": 1107,
+      "startSec": 33.052,
+      "endSec": 36.912
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Alex stepped closer to the counter and froze when he read the bright red numbers.",
+      "startFrame": 1110,
+      "endFrame": 1203,
+      "startSec": 36.987,
+      "endSec": 40.117
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "Hold on... WHY does my receipt say DEBT OWED: TEN THOUSAND HOURS?!",
+      "startFrame": 1206,
+      "endFrame": 1283,
+      "startSec": 40.192,
+      "endSec": 42.764
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Suddenly, the Mayor in a dark tuxedo stepped out beside the shelves, clapping slowly.",
+      "startFrame": 1285,
+      "endFrame": 1385,
+      "startSec": 42.839,
+      "endSec": 46.179
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Congratulations, Alex! You just became our shop's richest customer\u2014and our newest worker!",
+      "startFrame": 1388,
+      "endFrame": 1498,
+      "startSec": 46.254,
+      "endSec": 49.939
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "WHAT?! You said everything was FREE\u2014you literally PAID me to take it!",
+      "startFrame": 1500,
+      "endFrame": 1572,
+      "startSec": 50.014,
+      "endSec": 52.389
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Nothing is free! Every dollar you took from that register is one hour you have to work here!",
+      "startFrame": 1574,
+      "endFrame": 1680,
+      "startSec": 52.464,
+      "endSec": 56.0
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The Mayor pointed straight behind the checkout counter\u2014and the old cashier sprinted out cheering!",
+      "startFrame": 1682,
+      "endFrame": 1791,
+      "startSec": 56.075,
+      "endSec": 59.703
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Now Alex had to stand behind that exact register, waiting for the next customer to walk in.",
+      "startFrame": 1793,
+      "endFrame": 1912,
+      "startSec": 59.778,
+      "endSec": 63.749
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Outside on the sunny street, another excited shopper walked right through the open shop doors.",
+      "startFrame": 1915,
+      "endFrame": 2029,
+      "startSec": 63.824,
+      "endSec": 67.648
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex sighed, held out a stack of cash\u2014and realized why the last cashier looked so desperate.",
+      "startFrame": 2032,
+      "endFrame": 2143,
+      "startSec": 67.723,
+      "endSec": 71.447
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this world,",
+      "startFrame": 5,
+      "endFrame": 23,
+      "highlight": false
+    },
+    {
+      "text": "everything is",
+      "startFrame": 23,
+      "endFrame": 41,
+      "highlight": false
+    },
+    {
+      "text": "opposite when",
+      "startFrame": 41,
+      "endFrame": 60,
+      "highlight": false
+    },
+    {
+      "text": "you buy",
+      "startFrame": 60,
+      "endFrame": 69,
+      "highlight": false
+    },
+    {
+      "text": "something at",
+      "startFrame": 69,
+      "endFrame": 86,
+      "highlight": false
+    },
+    {
+      "text": "a shop, they",
+      "startFrame": 86,
+      "endFrame": 101,
+      "highlight": false
+    },
+    {
+      "text": "PAY",
+      "startFrame": 101,
+      "endFrame": 105,
+      "highlight": true
+    },
+    {
+      "text": "YOU",
+      "startFrame": 105,
+      "endFrame": 110,
+      "highlight": true
+    },
+    {
+      "text": "to take it!",
+      "startFrame": 110,
+      "endFrame": 124,
+      "highlight": false
+    },
+    {
+      "text": "Walk into",
+      "startFrame": 126,
+      "endFrame": 138,
+      "highlight": false
+    },
+    {
+      "text": "any store,",
+      "startFrame": 138,
+      "endFrame": 151,
+      "highlight": false
+    },
+    {
+      "text": "grab groceries",
+      "startFrame": 151,
+      "endFrame": 170,
+      "highlight": false
+    },
+    {
+      "text": "off the",
+      "startFrame": 170,
+      "endFrame": 179,
+      "highlight": false
+    },
+    {
+      "text": "shelf, and",
+      "startFrame": 179,
+      "endFrame": 192,
+      "highlight": false
+    },
+    {
+      "text": "the cashier hands",
+      "startFrame": 192,
+      "endFrame": 214,
+      "highlight": false
+    },
+    {
+      "text": "you stacks",
+      "startFrame": 214,
+      "endFrame": 227,
+      "highlight": false
+    },
+    {
+      "text": "of crisp cash!",
+      "startFrame": 227,
+      "endFrame": 245,
+      "highlight": false
+    },
+    {
+      "text": "People walk",
+      "startFrame": 247,
+      "endFrame": 260,
+      "highlight": false
+    },
+    {
+      "text": "down the",
+      "startFrame": 260,
+      "endFrame": 269,
+      "highlight": false
+    },
+    {
+      "text": "street every",
+      "startFrame": 269,
+      "endFrame": 283,
+      "highlight": false
+    },
+    {
+      "text": "morning just",
+      "startFrame": 283,
+      "endFrame": 297,
+      "highlight": false
+    },
+    {
+      "text": "to get paid",
+      "startFrame": 297,
+      "endFrame": 309,
+      "highlight": false
+    },
+    {
+      "text": "for shopping!",
+      "startFrame": 309,
+      "endFrame": 325,
+      "highlight": false
+    },
+    {
+      "text": "Watch this",
+      "startFrame": 327,
+      "endFrame": 339,
+      "highlight": false
+    },
+    {
+      "text": "customer walks",
+      "startFrame": 339,
+      "endFrame": 357,
+      "highlight": false
+    },
+    {
+      "text": "straight",
+      "startFrame": 357,
+      "endFrame": 368,
+      "highlight": false
+    },
+    {
+      "text": "through the",
+      "startFrame": 368,
+      "endFrame": 381,
+      "highlight": false
+    },
+    {
+      "text": "open shop",
+      "startFrame": 381,
+      "endFrame": 392,
+      "highlight": false
+    },
+    {
+      "text": "doors, grabs",
+      "startFrame": 392,
+      "endFrame": 407,
+      "highlight": false
+    },
+    {
+      "text": "fresh bread,",
+      "startFrame": 407,
+      "endFrame": 422,
+      "highlight": false
+    },
+    {
+      "text": "and leaves",
+      "startFrame": 422,
+      "endFrame": 434,
+      "highlight": false
+    },
+    {
+      "text": "richer!",
+      "startFrame": 434,
+      "endFrame": 444,
+      "highlight": false
+    },
+    {
+      "text": "Inside at",
+      "startFrame": 446,
+      "endFrame": 457,
+      "highlight": false
+    },
+    {
+      "text": "the counter, the",
+      "startFrame": 457,
+      "endFrame": 477,
+      "highlight": false
+    },
+    {
+      "text": "cashier",
+      "startFrame": 477,
+      "endFrame": 487,
+      "highlight": false
+    },
+    {
+      "text": "literally begs",
+      "startFrame": 487,
+      "endFrame": 506,
+      "highlight": false
+    },
+    {
+      "text": "shoppers to",
+      "startFrame": 506,
+      "endFrame": 520,
+      "highlight": false
+    },
+    {
+      "text": "take more",
+      "startFrame": 520,
+      "endFrame": 532,
+      "highlight": false
+    },
+    {
+      "text": "gold coins!",
+      "startFrame": 532,
+      "endFrame": 546,
+      "highlight": false
+    },
+    {
+      "text": "Here is",
+      "startFrame": 549,
+      "endFrame": 557,
+      "highlight": false
+    },
+    {
+      "text": "fifty bucks",
+      "startFrame": 557,
+      "endFrame": 570,
+      "highlight": false
+    },
+    {
+      "text": "for taking that",
+      "startFrame": 570,
+      "endFrame": 587,
+      "highlight": false
+    },
+    {
+      "text": "bread! Please",
+      "startFrame": 587,
+      "endFrame": 603,
+      "highlight": false
+    },
+    {
+      "text": "grab two",
+      "startFrame": 603,
+      "endFrame": 612,
+      "highlight": false
+    },
+    {
+      "text": "more apples",
+      "startFrame": 612,
+      "endFrame": 626,
+      "highlight": false
+    },
+    {
+      "text": "and take another",
+      "startFrame": 626,
+      "endFrame": 644,
+      "highlight": false
+    },
+    {
+      "text": "hundred!",
+      "startFrame": 644,
+      "endFrame": 655,
+      "highlight": false
+    },
+    {
+      "text": "Alex couldn't",
+      "startFrame": 657,
+      "endFrame": 673,
+      "highlight": false
+    },
+    {
+      "text": "believe his",
+      "startFrame": 673,
+      "endFrame": 686,
+      "highlight": false
+    },
+    {
+      "text": "luck so",
+      "startFrame": 686,
+      "endFrame": 694,
+      "highlight": false
+    },
+    {
+      "text": "he walked",
+      "startFrame": 694,
+      "endFrame": 704,
+      "highlight": false
+    },
+    {
+      "text": "straight into",
+      "startFrame": 704,
+      "endFrame": 720,
+      "highlight": false
+    },
+    {
+      "text": "the bright corner",
+      "startFrame": 720,
+      "endFrame": 739,
+      "highlight": false
+    },
+    {
+      "text": "market himself.",
+      "startFrame": 739,
+      "endFrame": 757,
+      "highlight": false
+    },
+    {
+      "text": "Wait... you're",
+      "startFrame": 760,
+      "endFrame": 776,
+      "highlight": false
+    },
+    {
+      "text": "telling me",
+      "startFrame": 776,
+      "endFrame": 787,
+      "highlight": false
+    },
+    {
+      "text": "I get",
+      "startFrame": 787,
+      "endFrame": 792,
+      "highlight": false
+    },
+    {
+      "text": "PAID",
+      "startFrame": 792,
+      "endFrame": 797,
+      "highlight": true
+    },
+    {
+      "text": "five hundred",
+      "startFrame": 797,
+      "endFrame": 811,
+      "highlight": false
+    },
+    {
+      "text": "dollars just",
+      "startFrame": 811,
+      "endFrame": 825,
+      "highlight": false
+    },
+    {
+      "text": "for taking free",
+      "startFrame": 825,
+      "endFrame": 841,
+      "highlight": false
+    },
+    {
+      "text": "pizza and",
+      "startFrame": 841,
+      "endFrame": 851,
+      "highlight": false
+    },
+    {
+      "text": "sneakers?!",
+      "startFrame": 851,
+      "endFrame": 863,
+      "highlight": false
+    },
+    {
+      "text": "Alex grabbed",
+      "startFrame": 865,
+      "endFrame": 883,
+      "highlight": false
+    },
+    {
+      "text": "items off",
+      "startFrame": 883,
+      "endFrame": 895,
+      "highlight": false
+    },
+    {
+      "text": "the shelves and",
+      "startFrame": 895,
+      "endFrame": 915,
+      "highlight": false
+    },
+    {
+      "text": "cheered as",
+      "startFrame": 915,
+      "endFrame": 929,
+      "highlight": false
+    },
+    {
+      "text": "the cashier piled",
+      "startFrame": 929,
+      "endFrame": 952,
+      "highlight": false
+    },
+    {
+      "text": "golden bills",
+      "startFrame": 952,
+      "endFrame": 969,
+      "highlight": false
+    },
+    {
+      "text": "into his",
+      "startFrame": 969,
+      "endFrame": 980,
+      "highlight": false
+    },
+    {
+      "text": "hands.",
+      "startFrame": 980,
+      "endFrame": 989,
+      "highlight": false
+    },
+    {
+      "text": "He was",
+      "startFrame": 992,
+      "endFrame": 999,
+      "highlight": false
+    },
+    {
+      "text": "about to",
+      "startFrame": 999,
+      "endFrame": 1009,
+      "highlight": false
+    },
+    {
+      "text": "walk out",
+      "startFrame": 1009,
+      "endFrame": 1020,
+      "highlight": false
+    },
+    {
+      "text": "rich until",
+      "startFrame": 1020,
+      "endFrame": 1033,
+      "highlight": false
+    },
+    {
+      "text": "he spotted",
+      "startFrame": 1033,
+      "endFrame": 1046,
+      "highlight": false
+    },
+    {
+      "text": "a glowing red",
+      "startFrame": 1046,
+      "endFrame": 1063,
+      "highlight": false
+    },
+    {
+      "text": "receipt screen",
+      "startFrame": 1063,
+      "endFrame": 1082,
+      "highlight": false
+    },
+    {
+      "text": "behind the",
+      "startFrame": 1082,
+      "endFrame": 1095,
+      "highlight": false
+    },
+    {
+      "text": "counter.",
+      "startFrame": 1095,
+      "endFrame": 1107,
+      "highlight": false
+    },
+    {
+      "text": "Alex stepped",
+      "startFrame": 1110,
+      "endFrame": 1125,
+      "highlight": false
+    },
+    {
+      "text": "closer to",
+      "startFrame": 1125,
+      "endFrame": 1136,
+      "highlight": false
+    },
+    {
+      "text": "the counter and",
+      "startFrame": 1136,
+      "endFrame": 1154,
+      "highlight": false
+    },
+    {
+      "text": "froze when",
+      "startFrame": 1154,
+      "endFrame": 1167,
+      "highlight": false
+    },
+    {
+      "text": "he read",
+      "startFrame": 1167,
+      "endFrame": 1175,
+      "highlight": false
+    },
+    {
+      "text": "the bright red",
+      "startFrame": 1175,
+      "endFrame": 1192,
+      "highlight": false
+    },
+    {
+      "text": "numbers.",
+      "startFrame": 1192,
+      "endFrame": 1203,
+      "highlight": false
+    },
+    {
+      "text": "Hold on...",
+      "startFrame": 1206,
+      "endFrame": 1218,
+      "highlight": false
+    },
+    {
+      "text": "WHY",
+      "startFrame": 1218,
+      "endFrame": 1223,
+      "highlight": true
+    },
+    {
+      "text": "does my",
+      "startFrame": 1223,
+      "endFrame": 1231,
+      "highlight": false
+    },
+    {
+      "text": "receipt say",
+      "startFrame": 1231,
+      "endFrame": 1245,
+      "highlight": false
+    },
+    {
+      "text": "DEBT",
+      "startFrame": 1245,
+      "endFrame": 1251,
+      "highlight": true
+    },
+    {
+      "text": "OWED:",
+      "startFrame": 1251,
+      "endFrame": 1258,
+      "highlight": true
+    },
+    {
+      "text": "TEN",
+      "startFrame": 1258,
+      "endFrame": 1262,
+      "highlight": true
+    },
+    {
+      "text": "THOUSAND",
+      "startFrame": 1262,
+      "endFrame": 1273,
+      "highlight": true
+    },
+    {
+      "text": "HOURS?!",
+      "startFrame": 1273,
+      "endFrame": 1283,
+      "highlight": true
+    },
+    {
+      "text": "Suddenly, the",
+      "startFrame": 1285,
+      "endFrame": 1302,
+      "highlight": false
+    },
+    {
+      "text": "Mayor in",
+      "startFrame": 1302,
+      "endFrame": 1312,
+      "highlight": false
+    },
+    {
+      "text": "a dark tuxedo",
+      "startFrame": 1312,
+      "endFrame": 1327,
+      "highlight": false
+    },
+    {
+      "text": "stepped out",
+      "startFrame": 1327,
+      "endFrame": 1341,
+      "highlight": false
+    },
+    {
+      "text": "beside the",
+      "startFrame": 1341,
+      "endFrame": 1353,
+      "highlight": false
+    },
+    {
+      "text": "shelves,",
+      "startFrame": 1353,
+      "endFrame": 1364,
+      "highlight": false
+    },
+    {
+      "text": "clapping",
+      "startFrame": 1364,
+      "endFrame": 1376,
+      "highlight": false
+    },
+    {
+      "text": "slowly.",
+      "startFrame": 1376,
+      "endFrame": 1385,
+      "highlight": false
+    },
+    {
+      "text": "Congratulations,",
+      "startFrame": 1388,
+      "endFrame": 1411,
+      "highlight": false
+    },
+    {
+      "text": "Alex! You",
+      "startFrame": 1411,
+      "endFrame": 1422,
+      "highlight": false
+    },
+    {
+      "text": "just became",
+      "startFrame": 1422,
+      "endFrame": 1436,
+      "highlight": false
+    },
+    {
+      "text": "our shop's",
+      "startFrame": 1436,
+      "endFrame": 1449,
+      "highlight": false
+    },
+    {
+      "text": "richest",
+      "startFrame": 1449,
+      "endFrame": 1459,
+      "highlight": false
+    },
+    {
+      "text": "customer and",
+      "startFrame": 1459,
+      "endFrame": 1475,
+      "highlight": false
+    },
+    {
+      "text": "our newest",
+      "startFrame": 1475,
+      "endFrame": 1488,
+      "highlight": false
+    },
+    {
+      "text": "worker!",
+      "startFrame": 1488,
+      "endFrame": 1498,
+      "highlight": false
+    },
+    {
+      "text": "WHAT?!",
+      "startFrame": 1500,
+      "endFrame": 1508,
+      "highlight": true
+    },
+    {
+      "text": "You said",
+      "startFrame": 1508,
+      "endFrame": 1517,
+      "highlight": false
+    },
+    {
+      "text": "everything was",
+      "startFrame": 1517,
+      "endFrame": 1533,
+      "highlight": false
+    },
+    {
+      "text": "FREE",
+      "startFrame": 1533,
+      "endFrame": 1538,
+      "highlight": true
+    },
+    {
+      "text": "you literally",
+      "startFrame": 1538,
+      "endFrame": 1553,
+      "highlight": false
+    },
+    {
+      "text": "PAID",
+      "startFrame": 1553,
+      "endFrame": 1558,
+      "highlight": true
+    },
+    {
+      "text": "me to",
+      "startFrame": 1558,
+      "endFrame": 1563,
+      "highlight": false
+    },
+    {
+      "text": "take it!",
+      "startFrame": 1563,
+      "endFrame": 1572,
+      "highlight": false
+    },
+    {
+      "text": "Nothing is",
+      "startFrame": 1574,
+      "endFrame": 1587,
+      "highlight": false
+    },
+    {
+      "text": "free! Every",
+      "startFrame": 1587,
+      "endFrame": 1601,
+      "highlight": false
+    },
+    {
+      "text": "dollar you",
+      "startFrame": 1601,
+      "endFrame": 1614,
+      "highlight": false
+    },
+    {
+      "text": "took from",
+      "startFrame": 1614,
+      "endFrame": 1625,
+      "highlight": false
+    },
+    {
+      "text": "that register",
+      "startFrame": 1625,
+      "endFrame": 1642,
+      "highlight": false
+    },
+    {
+      "text": "is one hour",
+      "startFrame": 1642,
+      "endFrame": 1655,
+      "highlight": false
+    },
+    {
+      "text": "you have",
+      "startFrame": 1655,
+      "endFrame": 1664,
+      "highlight": false
+    },
+    {
+      "text": "to work here!",
+      "startFrame": 1664,
+      "endFrame": 1680,
+      "highlight": false
+    },
+    {
+      "text": "The Mayor pointed",
+      "startFrame": 1682,
+      "endFrame": 1702,
+      "highlight": false
+    },
+    {
+      "text": "straight behind",
+      "startFrame": 1702,
+      "endFrame": 1720,
+      "highlight": false
+    },
+    {
+      "text": "the checkout",
+      "startFrame": 1720,
+      "endFrame": 1735,
+      "highlight": false
+    },
+    {
+      "text": "counter and",
+      "startFrame": 1735,
+      "endFrame": 1748,
+      "highlight": false
+    },
+    {
+      "text": "the old cashier",
+      "startFrame": 1748,
+      "endFrame": 1765,
+      "highlight": false
+    },
+    {
+      "text": "sprinted out",
+      "startFrame": 1765,
+      "endFrame": 1779,
+      "highlight": false
+    },
+    {
+      "text": "cheering!",
+      "startFrame": 1779,
+      "endFrame": 1791,
+      "highlight": false
+    },
+    {
+      "text": "Now Alex",
+      "startFrame": 1793,
+      "endFrame": 1804,
+      "highlight": false
+    },
+    {
+      "text": "had to",
+      "startFrame": 1804,
+      "endFrame": 1812,
+      "highlight": false
+    },
+    {
+      "text": "stand behind",
+      "startFrame": 1812,
+      "endFrame": 1830,
+      "highlight": false
+    },
+    {
+      "text": "that exact",
+      "startFrame": 1830,
+      "endFrame": 1844,
+      "highlight": false
+    },
+    {
+      "text": "register,",
+      "startFrame": 1844,
+      "endFrame": 1858,
+      "highlight": false
+    },
+    {
+      "text": "waiting for",
+      "startFrame": 1858,
+      "endFrame": 1874,
+      "highlight": false
+    },
+    {
+      "text": "the next customer",
+      "startFrame": 1874,
+      "endFrame": 1898,
+      "highlight": false
+    },
+    {
+      "text": "to walk in.",
+      "startFrame": 1898,
+      "endFrame": 1912,
+      "highlight": false
+    },
+    {
+      "text": "Outside on",
+      "startFrame": 1915,
+      "endFrame": 1928,
+      "highlight": false
+    },
+    {
+      "text": "the sunny street,",
+      "startFrame": 1928,
+      "endFrame": 1949,
+      "highlight": false
+    },
+    {
+      "text": "another excited",
+      "startFrame": 1949,
+      "endFrame": 1969,
+      "highlight": false
+    },
+    {
+      "text": "shopper walked",
+      "startFrame": 1969,
+      "endFrame": 1988,
+      "highlight": false
+    },
+    {
+      "text": "right through",
+      "startFrame": 1988,
+      "endFrame": 2005,
+      "highlight": false
+    },
+    {
+      "text": "the open shop",
+      "startFrame": 2005,
+      "endFrame": 2021,
+      "highlight": false
+    },
+    {
+      "text": "doors.",
+      "startFrame": 2021,
+      "endFrame": 2029,
+      "highlight": false
+    },
+    {
+      "text": "Alex sighed,",
+      "startFrame": 2032,
+      "endFrame": 2048,
+      "highlight": false
+    },
+    {
+      "text": "held out",
+      "startFrame": 2048,
+      "endFrame": 2058,
+      "highlight": false
+    },
+    {
+      "text": "a stack of",
+      "startFrame": 2058,
+      "endFrame": 2070,
+      "highlight": false
+    },
+    {
+      "text": "cash and",
+      "startFrame": 2070,
+      "endFrame": 2080,
+      "highlight": false
+    },
+    {
+      "text": "realized why",
+      "startFrame": 2080,
+      "endFrame": 2096,
+      "highlight": false
+    },
+    {
+      "text": "the last cashier",
+      "startFrame": 2096,
+      "endFrame": 2117,
+      "highlight": false
+    },
+    {
+      "text": "looked so",
+      "startFrame": 2117,
+      "endFrame": 2129,
+      "highlight": false
+    },
+    {
+      "text": "desperate.",
+      "startFrame": 2129,
+      "endFrame": 2143,
+      "highlight": false
+    }
+  ]
+}

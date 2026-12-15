@@ -1,0 +1,155 @@
+{
+  "title": "In This World Money Is Everything",
+  "slug": "precious-money",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this world, money is the most precious thing—and without it, you can't have a single thing.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Food, water, warm houses, and even clean air belong ONLY to the few elites who hold gold.",
+      "sfx": "tick"
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "If your wallet hits zero, every door in town locks shut and every shelf turns ice-cold.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Rich citizens walk past glowing price gates wearing gold suits, while everyone else freezes outside.",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "At the corner market, a single red apple costs five hundred dollars behind thick glass.",
+      "sfx": "scan"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "elite",
+      "text": "Step back from the window, broke kid! Even the shade on this sidewalk is rented!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex checked his empty pockets—zero coins, zero food, and only ten minutes before midnight lockup.",
+      "sfx": "tick"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Wait... why is there a shiny gold coin glowing beside that steel bank door?!",
+      "sfx": "pop",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex grabbed the heavy gold coin and tapped it straight onto the glowing bank scanner.",
+      "sfx": "scan"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Instead of a market, a massive steel vault door slid open into a secret golden chamber!",
+      "sfx": "boom"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Inside were towering stacks of gold bars—and a crystal machine draining glowing blue orbs!",
+      "sfx": "alarm"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "Hold on... WHY are those glowing blue orbs turning straight into crisp gold coins?!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Standing beside the machine was the Mayor in a dark tuxedo, smirking with a gold tablet.",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "You weren't supposed to see how money is made, Alex! Gold doesn't grow on trees!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "WAIT... what ARE those glowing blue orbs inside that machine?!",
+      "sfx": "alarm_mayor",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Every coin the rich spend is a real memory drained from someone who went broke!",
+      "sfx": "boom",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The Mayor slammed the red button—and the gold coin in Alex's hand turned into a glowing orb!",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Alex stared at the vault screen and saw his own name flashing under NEXT WITHDRAWAL!",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The vault sirens blared as the heavy steel door began sealing shut with Alex trapped inside.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex realized the truth—in this world, the poor don't just lack money... they ARE the currency.",
+      "sfx": "finale_swell"
+    }
+  ]
+}

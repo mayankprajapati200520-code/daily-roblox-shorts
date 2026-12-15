@@ -1,0 +1,79 @@
+name: Daily Viral 3D Roblox Short
+
+on:
+  schedule:
+    # Runs daily at 01:30 AM IST (20:00 UTC)
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg & dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2
+          npm ci
+          pip install kokoro-onnx soundfile numpy google-api-python-client google-auth
+
+      - name: Download Kokoro TTS model files
+        run: |
+          mkdir -p models
+          if [ ! -f models/kokoro-v1.0.onnx ]; then
+            curl -L -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          fi
+          if [ ! -f models/voices-v1.0.bin ]; then
+            curl -L -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          fi
+
+      - name: Generate today's viral story
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/generate_daily_story.py
+
+      - name: Synthesize Kokoro voiceover & caption cues
+        run: |
+          STORY_PATH=$(python3 -c "import json; print(json.load(open('out/daily_meta.json'))['story_path'])")
+          python3 scripts/generate-kokoro-tts.py --script "$STORY_PATH" --out-wav public/audio/daily-short.wav --out-json src/data/daily-cues.json
+
+      - name: Bundle & render 1080x1920 3D Short
+        env:
+          NODE_OPTIONS: --dns-result-order=ipv4first
+        run: |
+          npx remotion bundle src/index.ts --out-dir=build-daily
+          npx remotion render build-daily DailyAutoShort out/daily-video-only.mp4 --muted --image-format=jpeg --jpeg-quality=92 --gl=swangle --concurrency=2 --log=error
+          DUR=$(python3 -c "import json; print(json.load(open('src/data/daily-cues.json'))['durationInSeconds'])")
+          ffmpeg -y -i out/daily-video-only.mp4 -i public/audio/daily-short.wav -stream_loop -1 -i "public/song/TEMPOREX - Numbers-(147k).mp3" -filter_complex "[1:a]volume=1.0[vo];[2:a]volume=0.14,atrim=0:${DUR}[bgm];[vo][bgm]amix=inputs=2:duration=first:dropout_transition=2[aout]" -map 0:v:0 -map "[aout]" -c:v copy -c:a aac -b:a 192k -shortest out/daily-short.mp4
+
+      - name: Upload to YouTube Shorts
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: public
+        run: python3 scripts/upload_youtube.py
+
+      - name: Save story history so topics never repeat
+        run: |
+          git config user.name "Daily Short Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add stories/
+          git commit -m "Add daily story $(date +%F)" || exit 0
+          git push

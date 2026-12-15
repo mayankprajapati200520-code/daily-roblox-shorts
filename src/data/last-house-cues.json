@@ -1,0 +1,1191 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 76.153,
+  "durationInFrames": 2285,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every road ends at the exact same place\u2014the last house on the edge of town.",
+      "startFrame": 5,
+      "endFrame": 118,
+      "startSec": 0.16,
+      "endSec": 3.938
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "All the other houses are warm and bright, but this crooked wooden house is boarded shut with warning tape.",
+      "startFrame": 120,
+      "endFrame": 243,
+      "startSec": 4.013,
+      "endSec": 8.107
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "People say anyone who steps past that rusted mailbox never walks back out the same way.",
+      "startFrame": 245,
+      "endFrame": 358,
+      "startSec": 8.182,
+      "endSec": 11.937
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Even the mailman drops letters from across the street and sprints away before the porch light flickers.",
+      "startFrame": 360,
+      "endFrame": 474,
+      "startSec": 12.012,
+      "endSec": 15.785
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "At midnight, a single golden lamp turns on in the attic\u2014even though nobody has lived there for fifty years.",
+      "startFrame": 476,
+      "endFrame": 608,
+      "startSec": 15.86,
+      "endSec": 20.267
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "neighbor",
+      "text": "Don't even look at that porch, Alex! Every time the wind blows, that house adds another lock!",
+      "startFrame": 610,
+      "endFrame": 716,
+      "startSec": 20.343,
+      "endSec": 23.852
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex ignored the warnings, stepped over the yellow caution tape, and walked up the creaking wooden steps.",
+      "startFrame": 718,
+      "endFrame": 839,
+      "startSec": 23.927,
+      "endSec": 27.978
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Wait... why are these wooden planks nailed over solid brick? There aren't even windows here!",
+      "startFrame": 842,
+      "endFrame": 940,
+      "startSec": 28.053,
+      "endSec": 31.342
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex grabbed the rusted brass doorknob, pushed it open, and stepped inside a massive glowing room.",
+      "startFrame": 943,
+      "endFrame": 1065,
+      "startSec": 31.417,
+      "endSec": 35.498
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Instead of dust and cobwebs, the entire living room was filled with rows of glowing security monitors!",
+      "startFrame": 1067,
+      "endFrame": 1198,
+      "startSec": 35.573,
+      "endSec": 39.933
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Every single screen showed a different house in town\u2014including Alex's own bedroom right down the street!",
+      "startFrame": 1200,
+      "endFrame": 1329,
+      "startSec": 40.008,
+      "endSec": 44.305
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "Hold on... why is there a giant red control lever labeled TOWN SIMULATION?!",
+      "startFrame": 1331,
+      "endFrame": 1420,
+      "startSec": 44.38,
+      "endSec": 47.327
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Standing beside the main console was the Mayor in a dark tuxedo, watching Alex's every move.",
+      "startFrame": 1422,
+      "endFrame": 1543,
+      "startSec": 47.402,
+      "endSec": 51.449
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Welcome to the edge of the map, Alex! You finally found where the town actually ends.",
+      "startFrame": 1546,
+      "endFrame": 1642,
+      "startSec": 51.524,
+      "endSec": 54.718
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "WAIT... what do you mean edge of the map?! What IS this place?!",
+      "startFrame": 1644,
+      "endFrame": 1703,
+      "startSec": 54.793,
+      "endSec": 56.77
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "This isn't the last house in town\u2014it's the ONLY real room in the entire world!",
+      "startFrame": 1705,
+      "endFrame": 1800,
+      "startSec": 56.845,
+      "endSec": 59.997
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The Mayor pulled the red lever\u2014and every monitor behind Alex flickered and snapped completely black.",
+      "startFrame": 1802,
+      "endFrame": 1920,
+      "startSec": 60.072,
+      "endSec": 63.985
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Outside the open front door, every house, streetlamp, and neighbor vanished into an empty void!",
+      "startFrame": 1922,
+      "endFrame": 2035,
+      "startSec": 64.06,
+      "endSec": 67.841
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex ran to the porch and stared out into pure darkness where the whole town used to be.",
+      "startFrame": 2037,
+      "endFrame": 2143,
+      "startSec": 67.916,
+      "endSec": 71.445
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Then the Mayor locked the deadbolt behind him\u2014and whispered that tomorrow's town was already loading.",
+      "startFrame": 2146,
+      "endFrame": 2258,
+      "startSec": 71.52,
+      "endSec": 75.278
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 22,
+      "highlight": false
+    },
+    {
+      "text": "every road",
+      "startFrame": 22,
+      "endFrame": 37,
+      "highlight": false
+    },
+    {
+      "text": "ends at",
+      "startFrame": 37,
+      "endFrame": 46,
+      "highlight": false
+    },
+    {
+      "text": "the exact same",
+      "startFrame": 46,
+      "endFrame": 65,
+      "highlight": false
+    },
+    {
+      "text": "place the",
+      "startFrame": 65,
+      "endFrame": 78,
+      "highlight": false
+    },
+    {
+      "text": "last house",
+      "startFrame": 78,
+      "endFrame": 93,
+      "highlight": false
+    },
+    {
+      "text": "on the edge",
+      "startFrame": 93,
+      "endFrame": 107,
+      "highlight": false
+    },
+    {
+      "text": "of town.",
+      "startFrame": 107,
+      "endFrame": 118,
+      "highlight": false
+    },
+    {
+      "text": "All the",
+      "startFrame": 120,
+      "endFrame": 129,
+      "highlight": false
+    },
+    {
+      "text": "other houses",
+      "startFrame": 129,
+      "endFrame": 144,
+      "highlight": false
+    },
+    {
+      "text": "are warm and",
+      "startFrame": 144,
+      "endFrame": 158,
+      "highlight": false
+    },
+    {
+      "text": "bright, but",
+      "startFrame": 158,
+      "endFrame": 172,
+      "highlight": false
+    },
+    {
+      "text": "this crooked",
+      "startFrame": 172,
+      "endFrame": 187,
+      "highlight": false
+    },
+    {
+      "text": "wooden house",
+      "startFrame": 187,
+      "endFrame": 203,
+      "highlight": false
+    },
+    {
+      "text": "is boarded shut",
+      "startFrame": 203,
+      "endFrame": 221,
+      "highlight": false
+    },
+    {
+      "text": "with warning",
+      "startFrame": 221,
+      "endFrame": 236,
+      "highlight": false
+    },
+    {
+      "text": "tape.",
+      "startFrame": 236,
+      "endFrame": 243,
+      "highlight": false
+    },
+    {
+      "text": "People say",
+      "startFrame": 245,
+      "endFrame": 260,
+      "highlight": false
+    },
+    {
+      "text": "anyone who",
+      "startFrame": 260,
+      "endFrame": 274,
+      "highlight": false
+    },
+    {
+      "text": "steps past",
+      "startFrame": 274,
+      "endFrame": 288,
+      "highlight": false
+    },
+    {
+      "text": "that rusted",
+      "startFrame": 288,
+      "endFrame": 303,
+      "highlight": false
+    },
+    {
+      "text": "mailbox never",
+      "startFrame": 303,
+      "endFrame": 322,
+      "highlight": false
+    },
+    {
+      "text": "walks back",
+      "startFrame": 322,
+      "endFrame": 336,
+      "highlight": false
+    },
+    {
+      "text": "out the",
+      "startFrame": 336,
+      "endFrame": 346,
+      "highlight": false
+    },
+    {
+      "text": "same way.",
+      "startFrame": 346,
+      "endFrame": 358,
+      "highlight": false
+    },
+    {
+      "text": "Even the",
+      "startFrame": 360,
+      "endFrame": 369,
+      "highlight": false
+    },
+    {
+      "text": "mailman drops",
+      "startFrame": 369,
+      "endFrame": 385,
+      "highlight": false
+    },
+    {
+      "text": "letters from",
+      "startFrame": 385,
+      "endFrame": 399,
+      "highlight": false
+    },
+    {
+      "text": "across the",
+      "startFrame": 399,
+      "endFrame": 411,
+      "highlight": false
+    },
+    {
+      "text": "street and",
+      "startFrame": 411,
+      "endFrame": 423,
+      "highlight": false
+    },
+    {
+      "text": "sprints away",
+      "startFrame": 423,
+      "endFrame": 437,
+      "highlight": false
+    },
+    {
+      "text": "before the",
+      "startFrame": 437,
+      "endFrame": 449,
+      "highlight": false
+    },
+    {
+      "text": "porch light",
+      "startFrame": 449,
+      "endFrame": 462,
+      "highlight": false
+    },
+    {
+      "text": "flickers.",
+      "startFrame": 462,
+      "endFrame": 474,
+      "highlight": false
+    },
+    {
+      "text": "At midnight, a",
+      "startFrame": 476,
+      "endFrame": 494,
+      "highlight": false
+    },
+    {
+      "text": "single golden",
+      "startFrame": 494,
+      "endFrame": 512,
+      "highlight": false
+    },
+    {
+      "text": "lamp turns",
+      "startFrame": 512,
+      "endFrame": 525,
+      "highlight": false
+    },
+    {
+      "text": "on in the",
+      "startFrame": 525,
+      "endFrame": 536,
+      "highlight": false
+    },
+    {
+      "text": "attic even",
+      "startFrame": 536,
+      "endFrame": 549,
+      "highlight": false
+    },
+    {
+      "text": "though nobody",
+      "startFrame": 549,
+      "endFrame": 567,
+      "highlight": false
+    },
+    {
+      "text": "has lived",
+      "startFrame": 567,
+      "endFrame": 579,
+      "highlight": false
+    },
+    {
+      "text": "there for",
+      "startFrame": 579,
+      "endFrame": 591,
+      "highlight": false
+    },
+    {
+      "text": "fifty years.",
+      "startFrame": 591,
+      "endFrame": 608,
+      "highlight": false
+    },
+    {
+      "text": "Don't even",
+      "startFrame": 610,
+      "endFrame": 623,
+      "highlight": false
+    },
+    {
+      "text": "look at",
+      "startFrame": 623,
+      "endFrame": 631,
+      "highlight": false
+    },
+    {
+      "text": "that porch,",
+      "startFrame": 631,
+      "endFrame": 644,
+      "highlight": false
+    },
+    {
+      "text": "Alex! Every",
+      "startFrame": 644,
+      "endFrame": 658,
+      "highlight": false
+    },
+    {
+      "text": "time the",
+      "startFrame": 658,
+      "endFrame": 668,
+      "highlight": false
+    },
+    {
+      "text": "wind blows,",
+      "startFrame": 668,
+      "endFrame": 681,
+      "highlight": false
+    },
+    {
+      "text": "that house",
+      "startFrame": 681,
+      "endFrame": 694,
+      "highlight": false
+    },
+    {
+      "text": "adds another",
+      "startFrame": 694,
+      "endFrame": 709,
+      "highlight": false
+    },
+    {
+      "text": "lock!",
+      "startFrame": 709,
+      "endFrame": 716,
+      "highlight": false
+    },
+    {
+      "text": "Alex ignored",
+      "startFrame": 718,
+      "endFrame": 733,
+      "highlight": false
+    },
+    {
+      "text": "the warnings,",
+      "startFrame": 733,
+      "endFrame": 749,
+      "highlight": false
+    },
+    {
+      "text": "stepped over",
+      "startFrame": 749,
+      "endFrame": 764,
+      "highlight": false
+    },
+    {
+      "text": "the yellow",
+      "startFrame": 764,
+      "endFrame": 777,
+      "highlight": false
+    },
+    {
+      "text": "caution tape,",
+      "startFrame": 777,
+      "endFrame": 793,
+      "highlight": false
+    },
+    {
+      "text": "and walked up",
+      "startFrame": 793,
+      "endFrame": 808,
+      "highlight": false
+    },
+    {
+      "text": "the creaking",
+      "startFrame": 808,
+      "endFrame": 823,
+      "highlight": false
+    },
+    {
+      "text": "wooden steps.",
+      "startFrame": 823,
+      "endFrame": 839,
+      "highlight": false
+    },
+    {
+      "text": "Wait... why",
+      "startFrame": 842,
+      "endFrame": 854,
+      "highlight": false
+    },
+    {
+      "text": "are these wooden",
+      "startFrame": 854,
+      "endFrame": 872,
+      "highlight": false
+    },
+    {
+      "text": "planks nailed",
+      "startFrame": 872,
+      "endFrame": 887,
+      "highlight": false
+    },
+    {
+      "text": "over solid",
+      "startFrame": 887,
+      "endFrame": 899,
+      "highlight": false
+    },
+    {
+      "text": "brick? There",
+      "startFrame": 899,
+      "endFrame": 912,
+      "highlight": false
+    },
+    {
+      "text": "aren't even",
+      "startFrame": 912,
+      "endFrame": 925,
+      "highlight": false
+    },
+    {
+      "text": "windows here!",
+      "startFrame": 925,
+      "endFrame": 940,
+      "highlight": false
+    },
+    {
+      "text": "Alex grabbed",
+      "startFrame": 943,
+      "endFrame": 959,
+      "highlight": false
+    },
+    {
+      "text": "the rusted brass",
+      "startFrame": 959,
+      "endFrame": 979,
+      "highlight": false
+    },
+    {
+      "text": "doorknob,",
+      "startFrame": 979,
+      "endFrame": 993,
+      "highlight": false
+    },
+    {
+      "text": "pushed it",
+      "startFrame": 993,
+      "endFrame": 1004,
+      "highlight": false
+    },
+    {
+      "text": "open, and",
+      "startFrame": 1004,
+      "endFrame": 1016,
+      "highlight": false
+    },
+    {
+      "text": "stepped inside",
+      "startFrame": 1016,
+      "endFrame": 1035,
+      "highlight": false
+    },
+    {
+      "text": "a massive glowing",
+      "startFrame": 1035,
+      "endFrame": 1058,
+      "highlight": false
+    },
+    {
+      "text": "room.",
+      "startFrame": 1058,
+      "endFrame": 1065,
+      "highlight": false
+    },
+    {
+      "text": "Instead of",
+      "startFrame": 1067,
+      "endFrame": 1081,
+      "highlight": false
+    },
+    {
+      "text": "dust and",
+      "startFrame": 1081,
+      "endFrame": 1092,
+      "highlight": false
+    },
+    {
+      "text": "cobwebs, the",
+      "startFrame": 1092,
+      "endFrame": 1108,
+      "highlight": false
+    },
+    {
+      "text": "entire living",
+      "startFrame": 1108,
+      "endFrame": 1127,
+      "highlight": false
+    },
+    {
+      "text": "room was",
+      "startFrame": 1127,
+      "endFrame": 1137,
+      "highlight": false
+    },
+    {
+      "text": "filled with",
+      "startFrame": 1137,
+      "endFrame": 1152,
+      "highlight": false
+    },
+    {
+      "text": "rows of",
+      "startFrame": 1152,
+      "endFrame": 1161,
+      "highlight": false
+    },
+    {
+      "text": "glowing",
+      "startFrame": 1161,
+      "endFrame": 1172,
+      "highlight": false
+    },
+    {
+      "text": "security",
+      "startFrame": 1172,
+      "endFrame": 1184,
+      "highlight": false
+    },
+    {
+      "text": "monitors!",
+      "startFrame": 1184,
+      "endFrame": 1198,
+      "highlight": false
+    },
+    {
+      "text": "Every single",
+      "startFrame": 1200,
+      "endFrame": 1216,
+      "highlight": false
+    },
+    {
+      "text": "screen showed",
+      "startFrame": 1216,
+      "endFrame": 1234,
+      "highlight": false
+    },
+    {
+      "text": "a different house",
+      "startFrame": 1234,
+      "endFrame": 1256,
+      "highlight": false
+    },
+    {
+      "text": "in town including",
+      "startFrame": 1256,
+      "endFrame": 1278,
+      "highlight": false
+    },
+    {
+      "text": "Alex's own",
+      "startFrame": 1278,
+      "endFrame": 1291,
+      "highlight": false
+    },
+    {
+      "text": "bedroom right",
+      "startFrame": 1291,
+      "endFrame": 1309,
+      "highlight": false
+    },
+    {
+      "text": "down the",
+      "startFrame": 1309,
+      "endFrame": 1319,
+      "highlight": false
+    },
+    {
+      "text": "street!",
+      "startFrame": 1319,
+      "endFrame": 1329,
+      "highlight": false
+    },
+    {
+      "text": "Hold on...",
+      "startFrame": 1331,
+      "endFrame": 1344,
+      "highlight": false
+    },
+    {
+      "text": "why is",
+      "startFrame": 1344,
+      "endFrame": 1351,
+      "highlight": false
+    },
+    {
+      "text": "there a",
+      "startFrame": 1351,
+      "endFrame": 1359,
+      "highlight": false
+    },
+    {
+      "text": "giant red",
+      "startFrame": 1359,
+      "endFrame": 1371,
+      "highlight": false
+    },
+    {
+      "text": "control lever",
+      "startFrame": 1371,
+      "endFrame": 1388,
+      "highlight": false
+    },
+    {
+      "text": "labeled",
+      "startFrame": 1388,
+      "endFrame": 1397,
+      "highlight": false
+    },
+    {
+      "text": "TOWN",
+      "startFrame": 1397,
+      "endFrame": 1403,
+      "highlight": true
+    },
+    {
+      "text": "SIMULATION?!",
+      "startFrame": 1403,
+      "endFrame": 1420,
+      "highlight": true
+    },
+    {
+      "text": "Standing beside",
+      "startFrame": 1422,
+      "endFrame": 1444,
+      "highlight": false
+    },
+    {
+      "text": "the main console",
+      "startFrame": 1444,
+      "endFrame": 1466,
+      "highlight": false
+    },
+    {
+      "text": "was the Mayor",
+      "startFrame": 1466,
+      "endFrame": 1484,
+      "highlight": false
+    },
+    {
+      "text": "in a dark",
+      "startFrame": 1484,
+      "endFrame": 1495,
+      "highlight": false
+    },
+    {
+      "text": "tuxedo,",
+      "startFrame": 1495,
+      "endFrame": 1506,
+      "highlight": false
+    },
+    {
+      "text": "watching Alex's",
+      "startFrame": 1506,
+      "endFrame": 1528,
+      "highlight": false
+    },
+    {
+      "text": "every move.",
+      "startFrame": 1528,
+      "endFrame": 1543,
+      "highlight": false
+    },
+    {
+      "text": "Welcome to",
+      "startFrame": 1546,
+      "endFrame": 1558,
+      "highlight": false
+    },
+    {
+      "text": "the edge of",
+      "startFrame": 1558,
+      "endFrame": 1570,
+      "highlight": false
+    },
+    {
+      "text": "the map, Alex!",
+      "startFrame": 1570,
+      "endFrame": 1587,
+      "highlight": false
+    },
+    {
+      "text": "You finally",
+      "startFrame": 1587,
+      "endFrame": 1600,
+      "highlight": false
+    },
+    {
+      "text": "found where",
+      "startFrame": 1600,
+      "endFrame": 1614,
+      "highlight": false
+    },
+    {
+      "text": "the town actually",
+      "startFrame": 1614,
+      "endFrame": 1635,
+      "highlight": false
+    },
+    {
+      "text": "ends.",
+      "startFrame": 1635,
+      "endFrame": 1642,
+      "highlight": false
+    },
+    {
+      "text": "WAIT...",
+      "startFrame": 1644,
+      "endFrame": 1652,
+      "highlight": true
+    },
+    {
+      "text": "what do",
+      "startFrame": 1652,
+      "endFrame": 1659,
+      "highlight": false
+    },
+    {
+      "text": "you mean",
+      "startFrame": 1659,
+      "endFrame": 1667,
+      "highlight": false
+    },
+    {
+      "text": "edge of",
+      "startFrame": 1667,
+      "endFrame": 1674,
+      "highlight": false
+    },
+    {
+      "text": "the map?! What",
+      "startFrame": 1674,
+      "endFrame": 1688,
+      "highlight": false
+    },
+    {
+      "text": "IS",
+      "startFrame": 1688,
+      "endFrame": 1690,
+      "highlight": true
+    },
+    {
+      "text": "this place?!",
+      "startFrame": 1690,
+      "endFrame": 1703,
+      "highlight": false
+    },
+    {
+      "text": "This isn't",
+      "startFrame": 1705,
+      "endFrame": 1719,
+      "highlight": false
+    },
+    {
+      "text": "the last house",
+      "startFrame": 1719,
+      "endFrame": 1737,
+      "highlight": false
+    },
+    {
+      "text": "in town it's",
+      "startFrame": 1737,
+      "endFrame": 1752,
+      "highlight": false
+    },
+    {
+      "text": "the",
+      "startFrame": 1752,
+      "endFrame": 1756,
+      "highlight": false
+    },
+    {
+      "text": "ONLY",
+      "startFrame": 1756,
+      "endFrame": 1762,
+      "highlight": true
+    },
+    {
+      "text": "real room",
+      "startFrame": 1762,
+      "endFrame": 1774,
+      "highlight": false
+    },
+    {
+      "text": "in the entire",
+      "startFrame": 1774,
+      "endFrame": 1791,
+      "highlight": false
+    },
+    {
+      "text": "world!",
+      "startFrame": 1791,
+      "endFrame": 1800,
+      "highlight": false
+    },
+    {
+      "text": "The Mayor pulled",
+      "startFrame": 1802,
+      "endFrame": 1821,
+      "highlight": false
+    },
+    {
+      "text": "the red lever",
+      "startFrame": 1821,
+      "endFrame": 1837,
+      "highlight": false
+    },
+    {
+      "text": "and every monitor",
+      "startFrame": 1837,
+      "endFrame": 1857,
+      "highlight": false
+    },
+    {
+      "text": "behind Alex",
+      "startFrame": 1857,
+      "endFrame": 1871,
+      "highlight": false
+    },
+    {
+      "text": "flickered and",
+      "startFrame": 1871,
+      "endFrame": 1888,
+      "highlight": false
+    },
+    {
+      "text": "snapped",
+      "startFrame": 1888,
+      "endFrame": 1897,
+      "highlight": false
+    },
+    {
+      "text": "completely",
+      "startFrame": 1897,
+      "endFrame": 1911,
+      "highlight": false
+    },
+    {
+      "text": "black.",
+      "startFrame": 1911,
+      "endFrame": 1920,
+      "highlight": false
+    },
+    {
+      "text": "Outside the",
+      "startFrame": 1922,
+      "endFrame": 1936,
+      "highlight": false
+    },
+    {
+      "text": "open front",
+      "startFrame": 1936,
+      "endFrame": 1948,
+      "highlight": false
+    },
+    {
+      "text": "door, every",
+      "startFrame": 1948,
+      "endFrame": 1962,
+      "highlight": false
+    },
+    {
+      "text": "house,",
+      "startFrame": 1962,
+      "endFrame": 1971,
+      "highlight": false
+    },
+    {
+      "text": "streetlamp, and",
+      "startFrame": 1971,
+      "endFrame": 1990,
+      "highlight": false
+    },
+    {
+      "text": "neighbor",
+      "startFrame": 1990,
+      "endFrame": 2002,
+      "highlight": false
+    },
+    {
+      "text": "vanished into",
+      "startFrame": 2002,
+      "endFrame": 2018,
+      "highlight": false
+    },
+    {
+      "text": "an empty void!",
+      "startFrame": 2018,
+      "endFrame": 2035,
+      "highlight": false
+    },
+    {
+      "text": "Alex ran",
+      "startFrame": 2037,
+      "endFrame": 2048,
+      "highlight": false
+    },
+    {
+      "text": "to the porch",
+      "startFrame": 2048,
+      "endFrame": 2063,
+      "highlight": false
+    },
+    {
+      "text": "and stared out",
+      "startFrame": 2063,
+      "endFrame": 2081,
+      "highlight": false
+    },
+    {
+      "text": "into pure",
+      "startFrame": 2081,
+      "endFrame": 2093,
+      "highlight": false
+    },
+    {
+      "text": "darkness where",
+      "startFrame": 2093,
+      "endFrame": 2112,
+      "highlight": false
+    },
+    {
+      "text": "the whole town",
+      "startFrame": 2112,
+      "endFrame": 2130,
+      "highlight": false
+    },
+    {
+      "text": "used to",
+      "startFrame": 2130,
+      "endFrame": 2139,
+      "highlight": false
+    },
+    {
+      "text": "be.",
+      "startFrame": 2139,
+      "endFrame": 2143,
+      "highlight": false
+    },
+    {
+      "text": "Then the",
+      "startFrame": 2146,
+      "endFrame": 2155,
+      "highlight": false
+    },
+    {
+      "text": "Mayor locked",
+      "startFrame": 2155,
+      "endFrame": 2169,
+      "highlight": false
+    },
+    {
+      "text": "the deadbolt",
+      "startFrame": 2169,
+      "endFrame": 2184,
+      "highlight": false
+    },
+    {
+      "text": "behind him",
+      "startFrame": 2184,
+      "endFrame": 2195,
+      "highlight": false
+    },
+    {
+      "text": "and whispered",
+      "startFrame": 2195,
+      "endFrame": 2211,
+      "highlight": false
+    },
+    {
+      "text": "that tomorrow's",
+      "startFrame": 2211,
+      "endFrame": 2229,
+      "highlight": false
+    },
+    {
+      "text": "town was",
+      "startFrame": 2229,
+      "endFrame": 2239,
+      "highlight": false
+    },
+    {
+      "text": "already",
+      "startFrame": 2239,
+      "endFrame": 2248,
+      "highlight": false
+    },
+    {
+      "text": "loading.",
+      "startFrame": 2248,
+      "endFrame": 2258,
+      "highlight": false
+    }
+  ]
+}

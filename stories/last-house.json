@@ -1,0 +1,155 @@
+{
+  "title": "The Last House In Town",
+  "slug": "last-house",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every road ends at the exact same place—the last house on the edge of town.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "All the other houses are warm and bright, but this crooked wooden house is boarded shut with warning tape.",
+      "sfx": "tick"
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "People say anyone who steps past that rusted mailbox never walks back out the same way.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Even the mailman drops letters from across the street and sprints away before the porch light flickers.",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "At midnight, a single golden lamp turns on in the attic—even though nobody has lived there for fifty years.",
+      "sfx": "chime"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "neighbor",
+      "text": "Don't even look at that porch, Alex! Every time the wind blows, that house adds another lock!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex ignored the warnings, stepped over the yellow caution tape, and walked up the creaking wooden steps.",
+      "sfx": "tick"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Wait... why are these wooden planks nailed over solid brick? There aren't even windows here!",
+      "sfx": "pop",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex grabbed the rusted brass doorknob, pushed it open, and stepped inside a massive glowing room.",
+      "sfx": "scan"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Instead of dust and cobwebs, the entire living room was filled with rows of glowing security monitors!",
+      "sfx": "boom"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Every single screen showed a different house in town—including Alex's own bedroom right down the street!",
+      "sfx": "alarm"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "Hold on... why is there a giant red control lever labeled TOWN SIMULATION?!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Standing beside the main console was the Mayor in a dark tuxedo, watching Alex's every move.",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Welcome to the edge of the map, Alex! You finally found where the town actually ends.",
+      "sfx": "siren_short",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "WAIT... what do you mean edge of the map?! What IS this place?!",
+      "sfx": "alarm_mayor",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "This isn't the last house in town—it's the ONLY real room in the entire world!",
+      "sfx": "boom",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The Mayor pulled the red lever—and every monitor behind Alex flickered and snapped completely black.",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Outside the open front door, every house, streetlamp, and neighbor vanished into an empty void!",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex ran to the porch and stared out into pure darkness where the whole town used to be.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Then the Mayor locked the deadbolt behind him—and whispered that tomorrow's town was already loading.",
+      "sfx": "finale_swell"
+    }
+  ]
+}

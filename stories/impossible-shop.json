@@ -1,0 +1,154 @@
+{
+  "title": "The Shop That Sells Things That Don't Exist",
+  "slug": "impossible-shop",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, a tiny neon shop only opens at midnight—and everything inside is impossible.",
+      "sfx": "chime"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "There is no food, no clothes, and no toys—it only sells things that do NOT exist.",
+      "sfx": "tick"
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Glowing jars of yesterday, invisible pets on floating leashes, and bright red extra lives!",
+      "sfx": "boom"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "People line up down the block just to buy back one lost hour of yesterday.",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Kids walk out holding empty collars that bark and tug across the sidewalk by themselves!",
+      "sfx": "scan"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "shopkeeper",
+      "text": "WELCOME! One jar of yesterday is ten bucks—or grab a glowing extra life before they sell out!",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex pushed open the heavy wooden door, curious to see what kind of scam this was.",
+      "sfx": "tick"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Wait... are those floating glowing hearts on the top shelf actually real?!",
+      "sfx": "pop",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex walked past the jars of yesterday and stopped beside a velvet pedestal in the back.",
+      "sfx": "scan"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Sitting under a single golden spotlight was a locked crystal box glowing bright crimson.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Alex leaned over the glass case to read the brass plaque—and froze completely solid.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "Hold on... WHY does this crystal box have MY exact name carved on it?!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Carved into the gold tag were the words: ALEX'S TOMORROW — SOLD OUT.",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "shopkeeper",
+      "text": "Oh, that one? Somebody already bought YOUR tomorrow twenty minutes ago!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "WHAT?! How can you sell MY tomorrow—who bought it?!",
+      "sfx": "alarm_mayor",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The shopkeeper pointed a crooked finger straight toward the dark corner behind the counter.",
+      "sfx": "scan"
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Stepping out of the shadows was a figure wearing Alex's exact grey hoodie and holding the box!",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "It was yesterday's Alex—who had come back to buy an extra day before midnight!",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The clock struck twelve, the shop vanished into thin air, and the neon lights snapped dead.",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex stood alone on the empty street—realizing he only had one night to buy tomorrow back!",
+      "sfx": "finale_swell"
+    }
+  ]
+}

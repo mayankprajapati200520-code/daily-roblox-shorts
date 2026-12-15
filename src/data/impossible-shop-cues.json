@@ -1,0 +1,1107 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 68.78,
+  "durationInFrames": 2064,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, a tiny neon shop only opens at midnight\u2014and everything inside is impossible.",
+      "startFrame": 5,
+      "endFrame": 130,
+      "startSec": 0.16,
+      "endSec": 4.347
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "There is no food, no clothes, and no toys\u2014it only sells things that do NOT exist.",
+      "startFrame": 133,
+      "endFrame": 240,
+      "startSec": 4.422,
+      "endSec": 8.016
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Glowing jars of yesterday, invisible pets on floating leashes, and bright red extra lives!",
+      "startFrame": 243,
+      "endFrame": 363,
+      "startSec": 8.091,
+      "endSec": 12.114
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "People line up down the block just to buy back one lost hour of yesterday.",
+      "startFrame": 366,
+      "endFrame": 455,
+      "startSec": 12.189,
+      "endSec": 15.157
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Kids walk out holding empty collars that bark and tug across the sidewalk by themselves!",
+      "startFrame": 457,
+      "endFrame": 564,
+      "startSec": 15.232,
+      "endSec": 18.793
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "shopkeeper",
+      "text": "WELCOME! One jar of yesterday is ten bucks\u2014or grab a glowing extra life before they sell out!",
+      "startFrame": 566,
+      "endFrame": 686,
+      "startSec": 18.868,
+      "endSec": 22.873
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex pushed open the heavy wooden door, curious to see what kind of scam this was.",
+      "startFrame": 688,
+      "endFrame": 785,
+      "startSec": 22.948,
+      "endSec": 26.151
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Wait... are those floating glowing hearts on the top shelf actually real?!",
+      "startFrame": 787,
+      "endFrame": 867,
+      "startSec": 26.226,
+      "endSec": 28.888
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex walked past the jars of yesterday and stopped beside a velvet pedestal in the back.",
+      "startFrame": 869,
+      "endFrame": 977,
+      "startSec": 28.963,
+      "endSec": 32.56
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Sitting under a single golden spotlight was a locked crystal box glowing bright crimson.",
+      "startFrame": 979,
+      "endFrame": 1087,
+      "startSec": 32.635,
+      "endSec": 36.249
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Alex leaned over the glass case to read the brass plaque\u2014and froze completely solid.",
+      "startFrame": 1090,
+      "endFrame": 1192,
+      "startSec": 36.324,
+      "endSec": 39.725
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "Hold on... WHY does this crystal box have MY exact name carved on it?!",
+      "startFrame": 1194,
+      "endFrame": 1275,
+      "startSec": 39.8,
+      "endSec": 42.509
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Carved into the gold tag were the words: ALEX'S TOMORROW \u2014 SOLD OUT.",
+      "startFrame": 1278,
+      "endFrame": 1367,
+      "startSec": 42.584,
+      "endSec": 45.552
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "shopkeeper",
+      "text": "Oh, that one? Somebody already bought YOUR tomorrow twenty minutes ago!",
+      "startFrame": 1369,
+      "endFrame": 1445,
+      "startSec": 45.627,
+      "endSec": 48.175
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "WHAT?! How can you sell MY tomorrow\u2014who bought it?!",
+      "startFrame": 1447,
+      "endFrame": 1496,
+      "startSec": 48.25,
+      "endSec": 49.874
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The shopkeeper pointed a crooked finger straight toward the dark corner behind the counter.",
+      "startFrame": 1498,
+      "endFrame": 1594,
+      "startSec": 49.949,
+      "endSec": 53.121
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Stepping out of the shadows was a figure wearing Alex's exact grey hoodie and holding the box!",
+      "startFrame": 1596,
+      "endFrame": 1714,
+      "startSec": 53.197,
+      "endSec": 57.143
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "It was yesterday's Alex\u2014who had come back to buy an extra day before midnight!",
+      "startFrame": 1717,
+      "endFrame": 1811,
+      "startSec": 57.218,
+      "endSec": 60.365
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The clock struck twelve, the shop vanished into thin air, and the neon lights snapped dead.",
+      "startFrame": 1813,
+      "endFrame": 1917,
+      "startSec": 60.44,
+      "endSec": 63.904
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex stood alone on the empty street\u2014realizing he only had one night to buy tomorrow back!",
+      "startFrame": 1919,
+      "endFrame": 2037,
+      "startSec": 63.979,
+      "endSec": 67.905
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 23,
+      "highlight": false
+    },
+    {
+      "text": "a tiny neon",
+      "startFrame": 23,
+      "endFrame": 38,
+      "highlight": false
+    },
+    {
+      "text": "shop only",
+      "startFrame": 38,
+      "endFrame": 52,
+      "highlight": false
+    },
+    {
+      "text": "opens at",
+      "startFrame": 52,
+      "endFrame": 63,
+      "highlight": false
+    },
+    {
+      "text": "midnight and",
+      "startFrame": 63,
+      "endFrame": 82,
+      "highlight": false
+    },
+    {
+      "text": "everything",
+      "startFrame": 82,
+      "endFrame": 99,
+      "highlight": false
+    },
+    {
+      "text": "inside is",
+      "startFrame": 99,
+      "endFrame": 112,
+      "highlight": false
+    },
+    {
+      "text": "impossible.",
+      "startFrame": 112,
+      "endFrame": 130,
+      "highlight": false
+    },
+    {
+      "text": "There is",
+      "startFrame": 133,
+      "endFrame": 144,
+      "highlight": false
+    },
+    {
+      "text": "no food,",
+      "startFrame": 144,
+      "endFrame": 156,
+      "highlight": false
+    },
+    {
+      "text": "no clothes,",
+      "startFrame": 156,
+      "endFrame": 172,
+      "highlight": false
+    },
+    {
+      "text": "and no toys",
+      "startFrame": 172,
+      "endFrame": 187,
+      "highlight": false
+    },
+    {
+      "text": "it only",
+      "startFrame": 187,
+      "endFrame": 197,
+      "highlight": false
+    },
+    {
+      "text": "sells things",
+      "startFrame": 197,
+      "endFrame": 216,
+      "highlight": false
+    },
+    {
+      "text": "that do",
+      "startFrame": 216,
+      "endFrame": 226,
+      "highlight": false
+    },
+    {
+      "text": "NOT",
+      "startFrame": 226,
+      "endFrame": 231,
+      "highlight": true
+    },
+    {
+      "text": "exist.",
+      "startFrame": 231,
+      "endFrame": 240,
+      "highlight": false
+    },
+    {
+      "text": "Glowing jars",
+      "startFrame": 243,
+      "endFrame": 260,
+      "highlight": false
+    },
+    {
+      "text": "of yesterday,",
+      "startFrame": 260,
+      "endFrame": 279,
+      "highlight": false
+    },
+    {
+      "text": "invisible pets",
+      "startFrame": 279,
+      "endFrame": 299,
+      "highlight": false
+    },
+    {
+      "text": "on floating",
+      "startFrame": 299,
+      "endFrame": 315,
+      "highlight": false
+    },
+    {
+      "text": "leashes, and",
+      "startFrame": 315,
+      "endFrame": 332,
+      "highlight": false
+    },
+    {
+      "text": "bright red",
+      "startFrame": 332,
+      "endFrame": 346,
+      "highlight": false
+    },
+    {
+      "text": "extra lives!",
+      "startFrame": 346,
+      "endFrame": 363,
+      "highlight": false
+    },
+    {
+      "text": "People line",
+      "startFrame": 366,
+      "endFrame": 381,
+      "highlight": false
+    },
+    {
+      "text": "up down",
+      "startFrame": 381,
+      "endFrame": 389,
+      "highlight": false
+    },
+    {
+      "text": "the block just",
+      "startFrame": 389,
+      "endFrame": 407,
+      "highlight": false
+    },
+    {
+      "text": "to buy back",
+      "startFrame": 407,
+      "endFrame": 421,
+      "highlight": false
+    },
+    {
+      "text": "one lost",
+      "startFrame": 421,
+      "endFrame": 431,
+      "highlight": false
+    },
+    {
+      "text": "hour of",
+      "startFrame": 431,
+      "endFrame": 440,
+      "highlight": false
+    },
+    {
+      "text": "yesterday.",
+      "startFrame": 440,
+      "endFrame": 455,
+      "highlight": false
+    },
+    {
+      "text": "Kids walk",
+      "startFrame": 457,
+      "endFrame": 469,
+      "highlight": false
+    },
+    {
+      "text": "out holding",
+      "startFrame": 469,
+      "endFrame": 483,
+      "highlight": false
+    },
+    {
+      "text": "empty collars",
+      "startFrame": 483,
+      "endFrame": 500,
+      "highlight": false
+    },
+    {
+      "text": "that bark",
+      "startFrame": 500,
+      "endFrame": 512,
+      "highlight": false
+    },
+    {
+      "text": "and tug across",
+      "startFrame": 512,
+      "endFrame": 529,
+      "highlight": false
+    },
+    {
+      "text": "the sidewalk by",
+      "startFrame": 529,
+      "endFrame": 548,
+      "highlight": false
+    },
+    {
+      "text": "themselves!",
+      "startFrame": 548,
+      "endFrame": 564,
+      "highlight": false
+    },
+    {
+      "text": "WELCOME!",
+      "startFrame": 566,
+      "endFrame": 579,
+      "highlight": true
+    },
+    {
+      "text": "One jar",
+      "startFrame": 579,
+      "endFrame": 588,
+      "highlight": false
+    },
+    {
+      "text": "of yesterday is",
+      "startFrame": 588,
+      "endFrame": 609,
+      "highlight": false
+    },
+    {
+      "text": "ten bucks",
+      "startFrame": 609,
+      "endFrame": 621,
+      "highlight": false
+    },
+    {
+      "text": "or grab a",
+      "startFrame": 621,
+      "endFrame": 632,
+      "highlight": false
+    },
+    {
+      "text": "glowing extra",
+      "startFrame": 632,
+      "endFrame": 651,
+      "highlight": false
+    },
+    {
+      "text": "life before",
+      "startFrame": 651,
+      "endFrame": 667,
+      "highlight": false
+    },
+    {
+      "text": "they sell",
+      "startFrame": 667,
+      "endFrame": 680,
+      "highlight": false
+    },
+    {
+      "text": "out!",
+      "startFrame": 680,
+      "endFrame": 686,
+      "highlight": false
+    },
+    {
+      "text": "Alex pushed",
+      "startFrame": 688,
+      "endFrame": 703,
+      "highlight": false
+    },
+    {
+      "text": "open the",
+      "startFrame": 703,
+      "endFrame": 713,
+      "highlight": false
+    },
+    {
+      "text": "heavy wooden",
+      "startFrame": 713,
+      "endFrame": 729,
+      "highlight": false
+    },
+    {
+      "text": "door, curious",
+      "startFrame": 729,
+      "endFrame": 746,
+      "highlight": false
+    },
+    {
+      "text": "to see what",
+      "startFrame": 746,
+      "endFrame": 759,
+      "highlight": false
+    },
+    {
+      "text": "kind of",
+      "startFrame": 759,
+      "endFrame": 767,
+      "highlight": false
+    },
+    {
+      "text": "scam this",
+      "startFrame": 767,
+      "endFrame": 779,
+      "highlight": false
+    },
+    {
+      "text": "was.",
+      "startFrame": 779,
+      "endFrame": 785,
+      "highlight": false
+    },
+    {
+      "text": "Wait... are",
+      "startFrame": 787,
+      "endFrame": 799,
+      "highlight": false
+    },
+    {
+      "text": "those floating",
+      "startFrame": 799,
+      "endFrame": 816,
+      "highlight": false
+    },
+    {
+      "text": "glowing hearts",
+      "startFrame": 816,
+      "endFrame": 832,
+      "highlight": false
+    },
+    {
+      "text": "on the top",
+      "startFrame": 832,
+      "endFrame": 843,
+      "highlight": false
+    },
+    {
+      "text": "shelf actually",
+      "startFrame": 843,
+      "endFrame": 859,
+      "highlight": false
+    },
+    {
+      "text": "real?!",
+      "startFrame": 859,
+      "endFrame": 867,
+      "highlight": false
+    },
+    {
+      "text": "Alex walked",
+      "startFrame": 869,
+      "endFrame": 884,
+      "highlight": false
+    },
+    {
+      "text": "past the",
+      "startFrame": 884,
+      "endFrame": 894,
+      "highlight": false
+    },
+    {
+      "text": "jars of",
+      "startFrame": 894,
+      "endFrame": 903,
+      "highlight": false
+    },
+    {
+      "text": "yesterday and",
+      "startFrame": 903,
+      "endFrame": 921,
+      "highlight": false
+    },
+    {
+      "text": "stopped beside",
+      "startFrame": 921,
+      "endFrame": 940,
+      "highlight": false
+    },
+    {
+      "text": "a velvet pedestal",
+      "startFrame": 940,
+      "endFrame": 962,
+      "highlight": false
+    },
+    {
+      "text": "in the back.",
+      "startFrame": 962,
+      "endFrame": 977,
+      "highlight": false
+    },
+    {
+      "text": "Sitting under",
+      "startFrame": 979,
+      "endFrame": 996,
+      "highlight": false
+    },
+    {
+      "text": "a single golden",
+      "startFrame": 996,
+      "endFrame": 1015,
+      "highlight": false
+    },
+    {
+      "text": "spotlight was",
+      "startFrame": 1015,
+      "endFrame": 1033,
+      "highlight": false
+    },
+    {
+      "text": "a locked crystal",
+      "startFrame": 1033,
+      "endFrame": 1053,
+      "highlight": false
+    },
+    {
+      "text": "box glowing",
+      "startFrame": 1053,
+      "endFrame": 1067,
+      "highlight": false
+    },
+    {
+      "text": "bright crimson.",
+      "startFrame": 1067,
+      "endFrame": 1087,
+      "highlight": false
+    },
+    {
+      "text": "Alex leaned",
+      "startFrame": 1090,
+      "endFrame": 1104,
+      "highlight": false
+    },
+    {
+      "text": "over the",
+      "startFrame": 1104,
+      "endFrame": 1114,
+      "highlight": false
+    },
+    {
+      "text": "glass case",
+      "startFrame": 1114,
+      "endFrame": 1128,
+      "highlight": false
+    },
+    {
+      "text": "to read the",
+      "startFrame": 1128,
+      "endFrame": 1141,
+      "highlight": false
+    },
+    {
+      "text": "brass plaque",
+      "startFrame": 1141,
+      "endFrame": 1157,
+      "highlight": false
+    },
+    {
+      "text": "and froze",
+      "startFrame": 1157,
+      "endFrame": 1168,
+      "highlight": false
+    },
+    {
+      "text": "completely",
+      "startFrame": 1168,
+      "endFrame": 1183,
+      "highlight": false
+    },
+    {
+      "text": "solid.",
+      "startFrame": 1183,
+      "endFrame": 1192,
+      "highlight": false
+    },
+    {
+      "text": "Hold on...",
+      "startFrame": 1194,
+      "endFrame": 1207,
+      "highlight": false
+    },
+    {
+      "text": "WHY",
+      "startFrame": 1207,
+      "endFrame": 1211,
+      "highlight": true
+    },
+    {
+      "text": "does this",
+      "startFrame": 1211,
+      "endFrame": 1223,
+      "highlight": false
+    },
+    {
+      "text": "crystal box",
+      "startFrame": 1223,
+      "endFrame": 1237,
+      "highlight": false
+    },
+    {
+      "text": "have",
+      "startFrame": 1237,
+      "endFrame": 1242,
+      "highlight": false
+    },
+    {
+      "text": "MY",
+      "startFrame": 1242,
+      "endFrame": 1245,
+      "highlight": true
+    },
+    {
+      "text": "exact name",
+      "startFrame": 1245,
+      "endFrame": 1258,
+      "highlight": false
+    },
+    {
+      "text": "carved on",
+      "startFrame": 1258,
+      "endFrame": 1270,
+      "highlight": false
+    },
+    {
+      "text": "it?!",
+      "startFrame": 1270,
+      "endFrame": 1275,
+      "highlight": false
+    },
+    {
+      "text": "Carved into",
+      "startFrame": 1278,
+      "endFrame": 1294,
+      "highlight": false
+    },
+    {
+      "text": "the gold tag",
+      "startFrame": 1294,
+      "endFrame": 1310,
+      "highlight": false
+    },
+    {
+      "text": "were the words:",
+      "startFrame": 1310,
+      "endFrame": 1331,
+      "highlight": false
+    },
+    {
+      "text": "ALEX'S",
+      "startFrame": 1331,
+      "endFrame": 1341,
+      "highlight": true
+    },
+    {
+      "text": "TOMORROW",
+      "startFrame": 1341,
+      "endFrame": 1354,
+      "highlight": true
+    },
+    {
+      "text": "SOLD",
+      "startFrame": 1354,
+      "endFrame": 1360,
+      "highlight": true
+    },
+    {
+      "text": "OUT.",
+      "startFrame": 1360,
+      "endFrame": 1367,
+      "highlight": true
+    },
+    {
+      "text": "Oh, that",
+      "startFrame": 1369,
+      "endFrame": 1378,
+      "highlight": false
+    },
+    {
+      "text": "one? Somebody",
+      "startFrame": 1378,
+      "endFrame": 1393,
+      "highlight": false
+    },
+    {
+      "text": "already bought",
+      "startFrame": 1393,
+      "endFrame": 1409,
+      "highlight": false
+    },
+    {
+      "text": "YOUR",
+      "startFrame": 1409,
+      "endFrame": 1414,
+      "highlight": true
+    },
+    {
+      "text": "tomorrow twenty",
+      "startFrame": 1414,
+      "endFrame": 1431,
+      "highlight": false
+    },
+    {
+      "text": "minutes ago!",
+      "startFrame": 1431,
+      "endFrame": 1445,
+      "highlight": false
+    },
+    {
+      "text": "WHAT?!",
+      "startFrame": 1447,
+      "endFrame": 1454,
+      "highlight": true
+    },
+    {
+      "text": "How can",
+      "startFrame": 1454,
+      "endFrame": 1461,
+      "highlight": false
+    },
+    {
+      "text": "you sell",
+      "startFrame": 1461,
+      "endFrame": 1470,
+      "highlight": false
+    },
+    {
+      "text": "MY",
+      "startFrame": 1470,
+      "endFrame": 1472,
+      "highlight": true
+    },
+    {
+      "text": "tomorrow who",
+      "startFrame": 1472,
+      "endFrame": 1485,
+      "highlight": false
+    },
+    {
+      "text": "bought it?!",
+      "startFrame": 1485,
+      "endFrame": 1496,
+      "highlight": false
+    },
+    {
+      "text": "The shopkeeper",
+      "startFrame": 1498,
+      "endFrame": 1514,
+      "highlight": false
+    },
+    {
+      "text": "pointed a",
+      "startFrame": 1514,
+      "endFrame": 1524,
+      "highlight": false
+    },
+    {
+      "text": "crooked finger",
+      "startFrame": 1524,
+      "endFrame": 1540,
+      "highlight": false
+    },
+    {
+      "text": "straight toward",
+      "startFrame": 1540,
+      "endFrame": 1557,
+      "highlight": false
+    },
+    {
+      "text": "the dark corner",
+      "startFrame": 1557,
+      "endFrame": 1573,
+      "highlight": false
+    },
+    {
+      "text": "behind the",
+      "startFrame": 1573,
+      "endFrame": 1584,
+      "highlight": false
+    },
+    {
+      "text": "counter.",
+      "startFrame": 1584,
+      "endFrame": 1594,
+      "highlight": false
+    },
+    {
+      "text": "Stepping out",
+      "startFrame": 1596,
+      "endFrame": 1613,
+      "highlight": false
+    },
+    {
+      "text": "of the shadows",
+      "startFrame": 1613,
+      "endFrame": 1631,
+      "highlight": false
+    },
+    {
+      "text": "was a figure",
+      "startFrame": 1631,
+      "endFrame": 1646,
+      "highlight": false
+    },
+    {
+      "text": "wearing Alex's",
+      "startFrame": 1646,
+      "endFrame": 1666,
+      "highlight": false
+    },
+    {
+      "text": "exact grey",
+      "startFrame": 1666,
+      "endFrame": 1679,
+      "highlight": false
+    },
+    {
+      "text": "hoodie and",
+      "startFrame": 1679,
+      "endFrame": 1693,
+      "highlight": false
+    },
+    {
+      "text": "holding the",
+      "startFrame": 1693,
+      "endFrame": 1708,
+      "highlight": false
+    },
+    {
+      "text": "box!",
+      "startFrame": 1708,
+      "endFrame": 1714,
+      "highlight": false
+    },
+    {
+      "text": "It was",
+      "startFrame": 1717,
+      "endFrame": 1724,
+      "highlight": false
+    },
+    {
+      "text": "yesterday's",
+      "startFrame": 1724,
+      "endFrame": 1740,
+      "highlight": false
+    },
+    {
+      "text": "Alex who",
+      "startFrame": 1740,
+      "endFrame": 1750,
+      "highlight": false
+    },
+    {
+      "text": "had come",
+      "startFrame": 1750,
+      "endFrame": 1761,
+      "highlight": false
+    },
+    {
+      "text": "back to",
+      "startFrame": 1761,
+      "endFrame": 1770,
+      "highlight": false
+    },
+    {
+      "text": "buy an",
+      "startFrame": 1770,
+      "endFrame": 1777,
+      "highlight": false
+    },
+    {
+      "text": "extra day",
+      "startFrame": 1777,
+      "endFrame": 1789,
+      "highlight": false
+    },
+    {
+      "text": "before",
+      "startFrame": 1789,
+      "endFrame": 1798,
+      "highlight": false
+    },
+    {
+      "text": "midnight!",
+      "startFrame": 1798,
+      "endFrame": 1811,
+      "highlight": false
+    },
+    {
+      "text": "The clock struck",
+      "startFrame": 1813,
+      "endFrame": 1832,
+      "highlight": false
+    },
+    {
+      "text": "twelve, the",
+      "startFrame": 1832,
+      "endFrame": 1846,
+      "highlight": false
+    },
+    {
+      "text": "shop vanished",
+      "startFrame": 1846,
+      "endFrame": 1862,
+      "highlight": false
+    },
+    {
+      "text": "into thin",
+      "startFrame": 1862,
+      "endFrame": 1873,
+      "highlight": false
+    },
+    {
+      "text": "air, and",
+      "startFrame": 1873,
+      "endFrame": 1883,
+      "highlight": false
+    },
+    {
+      "text": "the neon lights",
+      "startFrame": 1883,
+      "endFrame": 1901,
+      "highlight": false
+    },
+    {
+      "text": "snapped dead.",
+      "startFrame": 1901,
+      "endFrame": 1917,
+      "highlight": false
+    },
+    {
+      "text": "Alex stood",
+      "startFrame": 1919,
+      "endFrame": 1934,
+      "highlight": false
+    },
+    {
+      "text": "alone on",
+      "startFrame": 1934,
+      "endFrame": 1945,
+      "highlight": false
+    },
+    {
+      "text": "the empty street",
+      "startFrame": 1945,
+      "endFrame": 1967,
+      "highlight": false
+    },
+    {
+      "text": "realizing he",
+      "startFrame": 1967,
+      "endFrame": 1985,
+      "highlight": false
+    },
+    {
+      "text": "only had",
+      "startFrame": 1985,
+      "endFrame": 1996,
+      "highlight": false
+    },
+    {
+      "text": "one night",
+      "startFrame": 1996,
+      "endFrame": 2008,
+      "highlight": false
+    },
+    {
+      "text": "to buy tomorrow",
+      "startFrame": 2008,
+      "endFrame": 2029,
+      "highlight": false
+    },
+    {
+      "text": "back!",
+      "startFrame": 2029,
+      "endFrame": 2037,
+      "highlight": false
+    }
+  ]
+}

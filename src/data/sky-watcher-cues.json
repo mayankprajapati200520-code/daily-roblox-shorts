@@ -1,0 +1,1113 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 65.878,
+  "durationInFrames": 1977,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, nobody is allowed to look straight up at the night sky anymore.",
+      "startFrame": 5,
+      "endFrame": 88,
+      "startSec": 0.16,
+      "endSec": 2.946
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Because every single night, something massive hangs above the rooftops, watching everyone below.",
+      "startFrame": 91,
+      "endFrame": 205,
+      "startSec": 3.021,
+      "endSec": 6.83
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "It looks like a giant glowing black eye\u2014and every time you blink, it gets closer.",
+      "startFrame": 207,
+      "endFrame": 307,
+      "startSec": 6.905,
+      "endSec": 10.229
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Citizens sprint through the streets staring down at their shoes, terrified to glance up.",
+      "startFrame": 309,
+      "endFrame": 405,
+      "startSec": 10.304,
+      "endSec": 13.498
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Even the town police keep their eyes glued to the asphalt so they never make contact.",
+      "startFrame": 407,
+      "endFrame": 512,
+      "startSec": 13.573,
+      "endSec": 17.073
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "alex",
+      "text": "Wait... is everyone seriously scared of a tiny dot floating in the clouds?!",
+      "startFrame": 514,
+      "endFrame": 598,
+      "startSec": 17.148,
+      "endSec": 19.921
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex stopped in the middle of Town Square and tilted his head straight up at the sky.",
+      "startFrame": 600,
+      "endFrame": 693,
+      "startSec": 19.996,
+      "endSec": 23.111
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Far above the clocktower, a dark metallic sphere pulsed with a single glowing red pupil.",
+      "startFrame": 696,
+      "endFrame": 808,
+      "startSec": 23.186,
+      "endSec": 26.94
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex blinked once\u2014and suddenly, the floating object was twice as big as before!",
+      "startFrame": 810,
+      "endFrame": 917,
+      "startSec": 27.015,
+      "endSec": 30.563
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Whoa\u2014did that thing just drop lower, or am I losing my mind?!",
+      "startFrame": 919,
+      "endFrame": 992,
+      "startSec": 30.638,
+      "endSec": 33.052
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Alex looked away for one second\u2014then looked back up, and his blood ran ice cold.",
+      "startFrame": 994,
+      "endFrame": 1098,
+      "startSec": 33.127,
+      "endSec": 36.609
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Siren lights flashed across Town Hall as the giant Watcher hovered closer than ever!",
+      "startFrame": 1101,
+      "endFrame": 1206,
+      "startSec": 36.684,
+      "endSec": 40.212
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "police",
+      "text": "HEY KID! STOP LOOKING UP! RUN INSIDE RIGHT NOW!",
+      "startFrame": 1209,
+      "endFrame": 1266,
+      "startSec": 40.287,
+      "endSec": 42.216
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Alex squinted at the sky\u2014wait... why wasn't the object casting ANY shadow on the roofs?",
+      "startFrame": 1269,
+      "endFrame": 1377,
+      "startSec": 42.291,
+      "endSec": 45.894
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Even when Alex spun around toward the street, the glowing red eye was STILL right there!",
+      "startFrame": 1379,
+      "endFrame": 1476,
+      "startSec": 45.969,
+      "endSec": 49.216
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "Wait a second... it's NOT in the sky\u2014it's floating right in front of US!",
+      "startFrame": 1479,
+      "endFrame": 1559,
+      "startSec": 49.291,
+      "endSec": 51.971
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Alex realized the terrifying truth: the Watcher wasn't above the town at all!",
+      "startFrame": 1561,
+      "endFrame": 1656,
+      "startSec": 52.046,
+      "endSec": 55.2
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Every time Alex looked up, the creature was actually creeping closer to the CAMERA!",
+      "startFrame": 1658,
+      "endFrame": 1753,
+      "startSec": 55.276,
+      "endSec": 58.43
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The glowing red eye lunged straight past Alex, filling the entire screen in darkness!",
+      "startFrame": 1755,
+      "endFrame": 1857,
+      "startSec": 58.505,
+      "endSec": 61.891
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "It wasn't watching the town from the sky... it was watching YOU through the screen!",
+      "startFrame": 1859,
+      "endFrame": 1950,
+      "startSec": 61.966,
+      "endSec": 65.003
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 19,
+      "highlight": false
+    },
+    {
+      "text": "nobody is",
+      "startFrame": 19,
+      "endFrame": 30,
+      "highlight": false
+    },
+    {
+      "text": "allowed to",
+      "startFrame": 30,
+      "endFrame": 42,
+      "highlight": false
+    },
+    {
+      "text": "look straight",
+      "startFrame": 42,
+      "endFrame": 58,
+      "highlight": false
+    },
+    {
+      "text": "up at",
+      "startFrame": 58,
+      "endFrame": 63,
+      "highlight": false
+    },
+    {
+      "text": "the night sky",
+      "startFrame": 63,
+      "endFrame": 78,
+      "highlight": false
+    },
+    {
+      "text": "anymore.",
+      "startFrame": 78,
+      "endFrame": 88,
+      "highlight": false
+    },
+    {
+      "text": "Because every",
+      "startFrame": 91,
+      "endFrame": 107,
+      "highlight": false
+    },
+    {
+      "text": "single night,",
+      "startFrame": 107,
+      "endFrame": 123,
+      "highlight": false
+    },
+    {
+      "text": "something",
+      "startFrame": 123,
+      "endFrame": 136,
+      "highlight": false
+    },
+    {
+      "text": "massive hangs",
+      "startFrame": 136,
+      "endFrame": 152,
+      "highlight": false
+    },
+    {
+      "text": "above the",
+      "startFrame": 152,
+      "endFrame": 163,
+      "highlight": false
+    },
+    {
+      "text": "rooftops,",
+      "startFrame": 163,
+      "endFrame": 175,
+      "highlight": false
+    },
+    {
+      "text": "watching",
+      "startFrame": 175,
+      "endFrame": 186,
+      "highlight": false
+    },
+    {
+      "text": "everyone below.",
+      "startFrame": 186,
+      "endFrame": 205,
+      "highlight": false
+    },
+    {
+      "text": "It looks",
+      "startFrame": 207,
+      "endFrame": 218,
+      "highlight": false
+    },
+    {
+      "text": "like a",
+      "startFrame": 218,
+      "endFrame": 225,
+      "highlight": false
+    },
+    {
+      "text": "giant glowing",
+      "startFrame": 225,
+      "endFrame": 243,
+      "highlight": false
+    },
+    {
+      "text": "black eye",
+      "startFrame": 243,
+      "endFrame": 256,
+      "highlight": false
+    },
+    {
+      "text": "and every time",
+      "startFrame": 256,
+      "endFrame": 274,
+      "highlight": false
+    },
+    {
+      "text": "you blink,",
+      "startFrame": 274,
+      "endFrame": 287,
+      "highlight": false
+    },
+    {
+      "text": "it gets",
+      "startFrame": 287,
+      "endFrame": 296,
+      "highlight": false
+    },
+    {
+      "text": "closer.",
+      "startFrame": 296,
+      "endFrame": 307,
+      "highlight": false
+    },
+    {
+      "text": "Citizens sprint",
+      "startFrame": 309,
+      "endFrame": 327,
+      "highlight": false
+    },
+    {
+      "text": "through the",
+      "startFrame": 327,
+      "endFrame": 340,
+      "highlight": false
+    },
+    {
+      "text": "streets staring",
+      "startFrame": 340,
+      "endFrame": 358,
+      "highlight": false
+    },
+    {
+      "text": "down at",
+      "startFrame": 358,
+      "endFrame": 365,
+      "highlight": false
+    },
+    {
+      "text": "their shoes,",
+      "startFrame": 365,
+      "endFrame": 379,
+      "highlight": false
+    },
+    {
+      "text": "terrified to",
+      "startFrame": 379,
+      "endFrame": 393,
+      "highlight": false
+    },
+    {
+      "text": "glance up.",
+      "startFrame": 393,
+      "endFrame": 405,
+      "highlight": false
+    },
+    {
+      "text": "Even the",
+      "startFrame": 407,
+      "endFrame": 418,
+      "highlight": false
+    },
+    {
+      "text": "town police",
+      "startFrame": 418,
+      "endFrame": 433,
+      "highlight": false
+    },
+    {
+      "text": "keep their",
+      "startFrame": 433,
+      "endFrame": 446,
+      "highlight": false
+    },
+    {
+      "text": "eyes glued",
+      "startFrame": 446,
+      "endFrame": 460,
+      "highlight": false
+    },
+    {
+      "text": "to the asphalt",
+      "startFrame": 460,
+      "endFrame": 478,
+      "highlight": false
+    },
+    {
+      "text": "so they",
+      "startFrame": 478,
+      "endFrame": 487,
+      "highlight": false
+    },
+    {
+      "text": "never make",
+      "startFrame": 487,
+      "endFrame": 500,
+      "highlight": false
+    },
+    {
+      "text": "contact.",
+      "startFrame": 500,
+      "endFrame": 512,
+      "highlight": false
+    },
+    {
+      "text": "Wait... is",
+      "startFrame": 514,
+      "endFrame": 526,
+      "highlight": false
+    },
+    {
+      "text": "everyone",
+      "startFrame": 526,
+      "endFrame": 537,
+      "highlight": false
+    },
+    {
+      "text": "seriously",
+      "startFrame": 537,
+      "endFrame": 549,
+      "highlight": false
+    },
+    {
+      "text": "scared of",
+      "startFrame": 549,
+      "endFrame": 559,
+      "highlight": false
+    },
+    {
+      "text": "a tiny dot",
+      "startFrame": 559,
+      "endFrame": 570,
+      "highlight": false
+    },
+    {
+      "text": "floating in",
+      "startFrame": 570,
+      "endFrame": 583,
+      "highlight": false
+    },
+    {
+      "text": "the clouds?!",
+      "startFrame": 583,
+      "endFrame": 598,
+      "highlight": false
+    },
+    {
+      "text": "Alex stopped",
+      "startFrame": 600,
+      "endFrame": 615,
+      "highlight": false
+    },
+    {
+      "text": "in the middle",
+      "startFrame": 615,
+      "endFrame": 630,
+      "highlight": false
+    },
+    {
+      "text": "of Town Square",
+      "startFrame": 630,
+      "endFrame": 646,
+      "highlight": false
+    },
+    {
+      "text": "and tilted his",
+      "startFrame": 646,
+      "endFrame": 662,
+      "highlight": false
+    },
+    {
+      "text": "head straight",
+      "startFrame": 662,
+      "endFrame": 678,
+      "highlight": false
+    },
+    {
+      "text": "up at",
+      "startFrame": 678,
+      "endFrame": 684,
+      "highlight": false
+    },
+    {
+      "text": "the sky.",
+      "startFrame": 684,
+      "endFrame": 693,
+      "highlight": false
+    },
+    {
+      "text": "Far above",
+      "startFrame": 696,
+      "endFrame": 708,
+      "highlight": false
+    },
+    {
+      "text": "the clocktower, a",
+      "startFrame": 708,
+      "endFrame": 731,
+      "highlight": false
+    },
+    {
+      "text": "dark metallic",
+      "startFrame": 731,
+      "endFrame": 749,
+      "highlight": false
+    },
+    {
+      "text": "sphere pulsed",
+      "startFrame": 749,
+      "endFrame": 767,
+      "highlight": false
+    },
+    {
+      "text": "with a",
+      "startFrame": 767,
+      "endFrame": 775,
+      "highlight": false
+    },
+    {
+      "text": "single glowing",
+      "startFrame": 775,
+      "endFrame": 794,
+      "highlight": false
+    },
+    {
+      "text": "red pupil.",
+      "startFrame": 794,
+      "endFrame": 808,
+      "highlight": false
+    },
+    {
+      "text": "Alex blinked",
+      "startFrame": 810,
+      "endFrame": 828,
+      "highlight": false
+    },
+    {
+      "text": "once and",
+      "startFrame": 828,
+      "endFrame": 839,
+      "highlight": false
+    },
+    {
+      "text": "suddenly, the",
+      "startFrame": 839,
+      "endFrame": 859,
+      "highlight": false
+    },
+    {
+      "text": "floating object",
+      "startFrame": 859,
+      "endFrame": 881,
+      "highlight": false
+    },
+    {
+      "text": "was twice as",
+      "startFrame": 881,
+      "endFrame": 898,
+      "highlight": false
+    },
+    {
+      "text": "big as",
+      "startFrame": 898,
+      "endFrame": 906,
+      "highlight": false
+    },
+    {
+      "text": "before!",
+      "startFrame": 906,
+      "endFrame": 917,
+      "highlight": false
+    },
+    {
+      "text": "Whoa did",
+      "startFrame": 919,
+      "endFrame": 929,
+      "highlight": false
+    },
+    {
+      "text": "that thing",
+      "startFrame": 929,
+      "endFrame": 943,
+      "highlight": false
+    },
+    {
+      "text": "just drop",
+      "startFrame": 943,
+      "endFrame": 955,
+      "highlight": false
+    },
+    {
+      "text": "lower, or",
+      "startFrame": 955,
+      "endFrame": 966,
+      "highlight": false
+    },
+    {
+      "text": "am I",
+      "startFrame": 966,
+      "endFrame": 971,
+      "highlight": false
+    },
+    {
+      "text": "losing my",
+      "startFrame": 971,
+      "endFrame": 983,
+      "highlight": false
+    },
+    {
+      "text": "mind?!",
+      "startFrame": 983,
+      "endFrame": 992,
+      "highlight": false
+    },
+    {
+      "text": "Alex looked",
+      "startFrame": 994,
+      "endFrame": 1010,
+      "highlight": false
+    },
+    {
+      "text": "away for",
+      "startFrame": 1010,
+      "endFrame": 1021,
+      "highlight": false
+    },
+    {
+      "text": "one second",
+      "startFrame": 1021,
+      "endFrame": 1036,
+      "highlight": false
+    },
+    {
+      "text": "then looked",
+      "startFrame": 1036,
+      "endFrame": 1052,
+      "highlight": false
+    },
+    {
+      "text": "back up,",
+      "startFrame": 1052,
+      "endFrame": 1063,
+      "highlight": false
+    },
+    {
+      "text": "and his blood",
+      "startFrame": 1063,
+      "endFrame": 1081,
+      "highlight": false
+    },
+    {
+      "text": "ran ice",
+      "startFrame": 1081,
+      "endFrame": 1090,
+      "highlight": false
+    },
+    {
+      "text": "cold.",
+      "startFrame": 1090,
+      "endFrame": 1098,
+      "highlight": false
+    },
+    {
+      "text": "Siren lights",
+      "startFrame": 1101,
+      "endFrame": 1117,
+      "highlight": false
+    },
+    {
+      "text": "flashed across",
+      "startFrame": 1117,
+      "endFrame": 1136,
+      "highlight": false
+    },
+    {
+      "text": "Town Hall",
+      "startFrame": 1136,
+      "endFrame": 1148,
+      "highlight": false
+    },
+    {
+      "text": "as the",
+      "startFrame": 1148,
+      "endFrame": 1156,
+      "highlight": false
+    },
+    {
+      "text": "giant Watcher",
+      "startFrame": 1156,
+      "endFrame": 1174,
+      "highlight": false
+    },
+    {
+      "text": "hovered closer",
+      "startFrame": 1174,
+      "endFrame": 1193,
+      "highlight": false
+    },
+    {
+      "text": "than ever!",
+      "startFrame": 1193,
+      "endFrame": 1206,
+      "highlight": false
+    },
+    {
+      "text": "HEY",
+      "startFrame": 1209,
+      "endFrame": 1213,
+      "highlight": true
+    },
+    {
+      "text": "KID!",
+      "startFrame": 1213,
+      "endFrame": 1219,
+      "highlight": true
+    },
+    {
+      "text": "STOP",
+      "startFrame": 1219,
+      "endFrame": 1225,
+      "highlight": true
+    },
+    {
+      "text": "LOOKING",
+      "startFrame": 1225,
+      "endFrame": 1235,
+      "highlight": true
+    },
+    {
+      "text": "UP!",
+      "startFrame": 1235,
+      "endFrame": 1240,
+      "highlight": true
+    },
+    {
+      "text": "RUN",
+      "startFrame": 1240,
+      "endFrame": 1244,
+      "highlight": true
+    },
+    {
+      "text": "INSIDE",
+      "startFrame": 1244,
+      "endFrame": 1253,
+      "highlight": true
+    },
+    {
+      "text": "RIGHT",
+      "startFrame": 1253,
+      "endFrame": 1261,
+      "highlight": true
+    },
+    {
+      "text": "NOW!",
+      "startFrame": 1261,
+      "endFrame": 1266,
+      "highlight": true
+    },
+    {
+      "text": "Alex squinted",
+      "startFrame": 1269,
+      "endFrame": 1287,
+      "highlight": false
+    },
+    {
+      "text": "at the sky",
+      "startFrame": 1287,
+      "endFrame": 1299,
+      "highlight": false
+    },
+    {
+      "text": "wait... why",
+      "startFrame": 1299,
+      "endFrame": 1314,
+      "highlight": false
+    },
+    {
+      "text": "wasn't the",
+      "startFrame": 1314,
+      "endFrame": 1327,
+      "highlight": false
+    },
+    {
+      "text": "object casting",
+      "startFrame": 1327,
+      "endFrame": 1347,
+      "highlight": false
+    },
+    {
+      "text": "ANY",
+      "startFrame": 1347,
+      "endFrame": 1351,
+      "highlight": true
+    },
+    {
+      "text": "shadow on",
+      "startFrame": 1351,
+      "endFrame": 1363,
+      "highlight": false
+    },
+    {
+      "text": "the roofs?",
+      "startFrame": 1363,
+      "endFrame": 1377,
+      "highlight": false
+    },
+    {
+      "text": "Even when",
+      "startFrame": 1379,
+      "endFrame": 1390,
+      "highlight": false
+    },
+    {
+      "text": "Alex spun",
+      "startFrame": 1390,
+      "endFrame": 1400,
+      "highlight": false
+    },
+    {
+      "text": "around toward",
+      "startFrame": 1400,
+      "endFrame": 1416,
+      "highlight": false
+    },
+    {
+      "text": "the street, the",
+      "startFrame": 1416,
+      "endFrame": 1434,
+      "highlight": false
+    },
+    {
+      "text": "glowing red",
+      "startFrame": 1434,
+      "endFrame": 1447,
+      "highlight": false
+    },
+    {
+      "text": "eye was",
+      "startFrame": 1447,
+      "endFrame": 1455,
+      "highlight": false
+    },
+    {
+      "text": "STILL",
+      "startFrame": 1455,
+      "endFrame": 1462,
+      "highlight": true
+    },
+    {
+      "text": "right there!",
+      "startFrame": 1462,
+      "endFrame": 1476,
+      "highlight": false
+    },
+    {
+      "text": "Wait a",
+      "startFrame": 1479,
+      "endFrame": 1486,
+      "highlight": false
+    },
+    {
+      "text": "second... it's",
+      "startFrame": 1486,
+      "endFrame": 1504,
+      "highlight": false
+    },
+    {
+      "text": "NOT",
+      "startFrame": 1504,
+      "endFrame": 1508,
+      "highlight": true
+    },
+    {
+      "text": "in the sky",
+      "startFrame": 1508,
+      "endFrame": 1519,
+      "highlight": false
+    },
+    {
+      "text": "it's floating",
+      "startFrame": 1519,
+      "endFrame": 1536,
+      "highlight": false
+    },
+    {
+      "text": "right in",
+      "startFrame": 1536,
+      "endFrame": 1545,
+      "highlight": false
+    },
+    {
+      "text": "front of",
+      "startFrame": 1545,
+      "endFrame": 1555,
+      "highlight": false
+    },
+    {
+      "text": "US!",
+      "startFrame": 1555,
+      "endFrame": 1559,
+      "highlight": true
+    },
+    {
+      "text": "Alex realized",
+      "startFrame": 1561,
+      "endFrame": 1579,
+      "highlight": false
+    },
+    {
+      "text": "the terrifying",
+      "startFrame": 1579,
+      "endFrame": 1598,
+      "highlight": false
+    },
+    {
+      "text": "truth: the",
+      "startFrame": 1598,
+      "endFrame": 1611,
+      "highlight": false
+    },
+    {
+      "text": "Watcher wasn't",
+      "startFrame": 1611,
+      "endFrame": 1630,
+      "highlight": false
+    },
+    {
+      "text": "above the",
+      "startFrame": 1630,
+      "endFrame": 1641,
+      "highlight": false
+    },
+    {
+      "text": "town at",
+      "startFrame": 1641,
+      "endFrame": 1650,
+      "highlight": false
+    },
+    {
+      "text": "all!",
+      "startFrame": 1650,
+      "endFrame": 1656,
+      "highlight": false
+    },
+    {
+      "text": "Every time",
+      "startFrame": 1658,
+      "endFrame": 1670,
+      "highlight": false
+    },
+    {
+      "text": "Alex looked",
+      "startFrame": 1670,
+      "endFrame": 1684,
+      "highlight": false
+    },
+    {
+      "text": "up, the",
+      "startFrame": 1684,
+      "endFrame": 1692,
+      "highlight": false
+    },
+    {
+      "text": "creature was",
+      "startFrame": 1692,
+      "endFrame": 1707,
+      "highlight": false
+    },
+    {
+      "text": "actually",
+      "startFrame": 1707,
+      "endFrame": 1718,
+      "highlight": false
+    },
+    {
+      "text": "creeping closer",
+      "startFrame": 1718,
+      "endFrame": 1737,
+      "highlight": false
+    },
+    {
+      "text": "to the",
+      "startFrame": 1737,
+      "endFrame": 1743,
+      "highlight": false
+    },
+    {
+      "text": "CAMERA!",
+      "startFrame": 1743,
+      "endFrame": 1753,
+      "highlight": true
+    },
+    {
+      "text": "The glowing red",
+      "startFrame": 1755,
+      "endFrame": 1773,
+      "highlight": false
+    },
+    {
+      "text": "eye lunged",
+      "startFrame": 1773,
+      "endFrame": 1786,
+      "highlight": false
+    },
+    {
+      "text": "straight past",
+      "startFrame": 1786,
+      "endFrame": 1803,
+      "highlight": false
+    },
+    {
+      "text": "Alex, filling",
+      "startFrame": 1803,
+      "endFrame": 1820,
+      "highlight": false
+    },
+    {
+      "text": "the entire screen",
+      "startFrame": 1820,
+      "endFrame": 1841,
+      "highlight": false
+    },
+    {
+      "text": "in darkness!",
+      "startFrame": 1841,
+      "endFrame": 1857,
+      "highlight": false
+    },
+    {
+      "text": "It wasn't",
+      "startFrame": 1859,
+      "endFrame": 1870,
+      "highlight": false
+    },
+    {
+      "text": "watching the",
+      "startFrame": 1870,
+      "endFrame": 1884,
+      "highlight": false
+    },
+    {
+      "text": "town from",
+      "startFrame": 1884,
+      "endFrame": 1895,
+      "highlight": false
+    },
+    {
+      "text": "the sky... it",
+      "startFrame": 1895,
+      "endFrame": 1909,
+      "highlight": false
+    },
+    {
+      "text": "was watching",
+      "startFrame": 1909,
+      "endFrame": 1924,
+      "highlight": false
+    },
+    {
+      "text": "YOU",
+      "startFrame": 1924,
+      "endFrame": 1928,
+      "highlight": true
+    },
+    {
+      "text": "through the",
+      "startFrame": 1928,
+      "endFrame": 1941,
+      "highlight": false
+    },
+    {
+      "text": "screen!",
+      "startFrame": 1941,
+      "endFrame": 1950,
+      "highlight": false
+    }
+  ]
+}

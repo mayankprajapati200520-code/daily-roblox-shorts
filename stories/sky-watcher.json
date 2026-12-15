@@ -1,0 +1,153 @@
+{
+  "title": "Something Is Watching The Town From The Sky",
+  "slug": "sky-watcher",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, nobody is allowed to look straight up at the night sky anymore.",
+      "sfx": "chime"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Because every single night, something massive hangs above the rooftops, watching everyone below.",
+      "sfx": "tick"
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "It looks like a giant glowing black eye—and every time you blink, it gets closer.",
+      "sfx": "boom"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Citizens sprint through the streets staring down at their shoes, terrified to glance up.",
+      "sfx": "scan"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Even the town police keep their eyes glued to the asphalt so they never make contact.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "alex",
+      "text": "Wait... is everyone seriously scared of a tiny dot floating in the clouds?!",
+      "sfx": "pop",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex stopped in the middle of Town Square and tilted his head straight up at the sky.",
+      "sfx": "tick"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Far above the clocktower, a dark metallic sphere pulsed with a single glowing red pupil.",
+      "sfx": "scan"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex blinked once—and suddenly, the floating object was twice as big as before!",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Whoa—did that thing just drop lower, or am I losing my mind?!",
+      "sfx": "pop",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Alex looked away for one second—then looked back up, and his blood ran ice cold.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Siren lights flashed across Town Hall as the giant Watcher hovered closer than ever!",
+      "sfx": "boom"
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "police",
+      "text": "HEY KID! STOP LOOKING UP! RUN INSIDE RIGHT NOW!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Alex squinted at the sky—wait... why wasn't the object casting ANY shadow on the roofs?",
+      "sfx": "scan"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Even when Alex spun around toward the street, the glowing red eye was STILL right there!",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "Wait a second... it's NOT in the sky—it's floating right in front of US!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Alex realized the terrifying truth: the Watcher wasn't above the town at all!",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Every time Alex looked up, the creature was actually creeping closer to the CAMERA!",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The glowing red eye lunged straight past Alex, filling the entire screen in darkness!",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "It wasn't watching the town from the sky... it was watching YOU through the screen!",
+      "sfx": "finale_swell"
+    }
+  ]
+}

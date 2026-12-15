@@ -1,0 +1,1005 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 61.114,
+  "durationInFrames": 1834,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every person only gets fifty words a day\u2014and word fifty-one freezes you solid.",
+      "startFrame": 5,
+      "endFrame": 124,
+      "startSec": 0.16,
+      "endSec": 4.132
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "The moment you speak one extra word, your body turns to cold grey stone right where you stand.",
+      "startFrame": 126,
+      "endFrame": 243,
+      "startSec": 4.207,
+      "endSec": 8.088
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "The town square is packed with frozen statues of people who forgot to count!",
+      "startFrame": 245,
+      "endFrame": 333,
+      "startSec": 8.163,
+      "endSec": 11.085
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Nobody gossips, nobody argues, and kids only speak in two-word whispers at school.",
+      "startFrame": 335,
+      "endFrame": 444,
+      "startSec": 11.159,
+      "endSec": 14.797
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "At the bakery, customers just point at bread and nod silently so they save their voice.",
+      "startFrame": 446,
+      "endFrame": 554,
+      "startSec": 14.872,
+      "endSec": 18.458
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "shopkeeper",
+      "text": "Two dollars. Take bread. Leave fast.",
+      "startFrame": 556,
+      "endFrame": 600,
+      "startSec": 18.533,
+      "endSec": 20.006
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex walked home late at night with only ONE single word left before midnight reset.",
+      "startFrame": 602,
+      "endFrame": 706,
+      "startSec": 20.081,
+      "endSec": 23.524
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Suddenly, the Mayor stepped out from behind a stone statue with a wicked grin.",
+      "startFrame": 708,
+      "endFrame": 793,
+      "startSec": 23.599,
+      "endSec": 26.44
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "mayor",
+      "text": "Evening, Alex! Tell me\u2014did you see who broke my golden clock tower?",
+      "startFrame": 795,
+      "endFrame": 879,
+      "startSec": 26.515,
+      "endSec": 29.295
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex clamped both hands over his mouth\u2014knowing the Mayor was trying to trap him into speaking!",
+      "startFrame": 881,
+      "endFrame": 987,
+      "startSec": 29.37,
+      "endSec": 32.904
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "mayor",
+      "text": "Answer me right now, kid! Did you break it\u2014yes or no?!",
+      "startFrame": 989,
+      "endFrame": 1051,
+      "startSec": 32.979,
+      "endSec": 35.04
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "The Mayor kept yelling, burning through his own daily words without even realizing it.",
+      "startFrame": 1053,
+      "endFrame": 1155,
+      "startSec": 35.115,
+      "endSec": 38.489
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "mayor",
+      "text": "I am the Mayor of this town and you HAVE to answer when I talk to you!",
+      "startFrame": 1157,
+      "endFrame": 1225,
+      "startSec": 38.564,
+      "endSec": 40.834
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Alex didn't say a syllable\u2014he just pointed straight behind the Mayor's shoulder!",
+      "startFrame": 1227,
+      "endFrame": 1318,
+      "startSec": 40.909,
+      "endSec": 43.934
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The Mayor whipped his head around and saw a massive golden bell swinging down from the tower!",
+      "startFrame": 1320,
+      "endFrame": 1422,
+      "startSec": 44.009,
+      "endSec": 47.395
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "WAIT\u2014WHAT?!",
+      "startFrame": 1424,
+      "endFrame": 1441,
+      "startSec": 47.47,
+      "endSec": 48.032
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "That single word was the Mayor's fifty-first\u2014and he froze into solid grey stone mid-scream!",
+      "startFrame": 1443,
+      "endFrame": 1556,
+      "startSec": 48.107,
+      "endSec": 51.87
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The golden clock tower chimed midnight\u2014and every frozen statue in town cracked back to life!",
+      "startFrame": 1558,
+      "endFrame": 1678,
+      "startSec": 51.945,
+      "endSec": 55.929
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "alex",
+      "text": "BYE!",
+      "startFrame": 1680,
+      "endFrame": 1691,
+      "startSec": 56.004,
+      "endSec": 56.365
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex used his very last word of the night\u2014leaving the stone Mayor standing alone in the square.",
+      "startFrame": 1693,
+      "endFrame": 1807,
+      "startSec": 56.441,
+      "endSec": 60.239
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 22,
+      "highlight": false
+    },
+    {
+      "text": "every person",
+      "startFrame": 22,
+      "endFrame": 39,
+      "highlight": false
+    },
+    {
+      "text": "only gets",
+      "startFrame": 39,
+      "endFrame": 52,
+      "highlight": false
+    },
+    {
+      "text": "fifty words",
+      "startFrame": 52,
+      "endFrame": 68,
+      "highlight": false
+    },
+    {
+      "text": "a day and",
+      "startFrame": 68,
+      "endFrame": 78,
+      "highlight": false
+    },
+    {
+      "text": "word fifty-one",
+      "startFrame": 78,
+      "endFrame": 99,
+      "highlight": false
+    },
+    {
+      "text": "freezes you",
+      "startFrame": 99,
+      "endFrame": 115,
+      "highlight": false
+    },
+    {
+      "text": "solid.",
+      "startFrame": 115,
+      "endFrame": 124,
+      "highlight": false
+    },
+    {
+      "text": "The moment you",
+      "startFrame": 126,
+      "endFrame": 144,
+      "highlight": false
+    },
+    {
+      "text": "speak one",
+      "startFrame": 144,
+      "endFrame": 156,
+      "highlight": false
+    },
+    {
+      "text": "extra word,",
+      "startFrame": 156,
+      "endFrame": 172,
+      "highlight": false
+    },
+    {
+      "text": "your body",
+      "startFrame": 172,
+      "endFrame": 184,
+      "highlight": false
+    },
+    {
+      "text": "turns to",
+      "startFrame": 184,
+      "endFrame": 194,
+      "highlight": false
+    },
+    {
+      "text": "cold grey",
+      "startFrame": 194,
+      "endFrame": 206,
+      "highlight": false
+    },
+    {
+      "text": "stone right",
+      "startFrame": 206,
+      "endFrame": 221,
+      "highlight": false
+    },
+    {
+      "text": "where you",
+      "startFrame": 221,
+      "endFrame": 234,
+      "highlight": false
+    },
+    {
+      "text": "stand.",
+      "startFrame": 234,
+      "endFrame": 243,
+      "highlight": false
+    },
+    {
+      "text": "The town square",
+      "startFrame": 245,
+      "endFrame": 263,
+      "highlight": false
+    },
+    {
+      "text": "is packed with",
+      "startFrame": 263,
+      "endFrame": 280,
+      "highlight": false
+    },
+    {
+      "text": "frozen statues",
+      "startFrame": 280,
+      "endFrame": 298,
+      "highlight": false
+    },
+    {
+      "text": "of people who",
+      "startFrame": 298,
+      "endFrame": 313,
+      "highlight": false
+    },
+    {
+      "text": "forgot to",
+      "startFrame": 313,
+      "endFrame": 324,
+      "highlight": false
+    },
+    {
+      "text": "count!",
+      "startFrame": 324,
+      "endFrame": 333,
+      "highlight": false
+    },
+    {
+      "text": "Nobody gossips,",
+      "startFrame": 335,
+      "endFrame": 357,
+      "highlight": false
+    },
+    {
+      "text": "nobody argues,",
+      "startFrame": 357,
+      "endFrame": 377,
+      "highlight": false
+    },
+    {
+      "text": "and kids only",
+      "startFrame": 377,
+      "endFrame": 394,
+      "highlight": false
+    },
+    {
+      "text": "speak in",
+      "startFrame": 394,
+      "endFrame": 405,
+      "highlight": false
+    },
+    {
+      "text": "two-word",
+      "startFrame": 405,
+      "endFrame": 417,
+      "highlight": false
+    },
+    {
+      "text": "whispers at",
+      "startFrame": 417,
+      "endFrame": 433,
+      "highlight": false
+    },
+    {
+      "text": "school.",
+      "startFrame": 433,
+      "endFrame": 444,
+      "highlight": false
+    },
+    {
+      "text": "At the bakery,",
+      "startFrame": 446,
+      "endFrame": 464,
+      "highlight": false
+    },
+    {
+      "text": "customers just",
+      "startFrame": 464,
+      "endFrame": 484,
+      "highlight": false
+    },
+    {
+      "text": "point at",
+      "startFrame": 484,
+      "endFrame": 494,
+      "highlight": false
+    },
+    {
+      "text": "bread and",
+      "startFrame": 494,
+      "endFrame": 506,
+      "highlight": false
+    },
+    {
+      "text": "nod silently",
+      "startFrame": 506,
+      "endFrame": 522,
+      "highlight": false
+    },
+    {
+      "text": "so they",
+      "startFrame": 522,
+      "endFrame": 531,
+      "highlight": false
+    },
+    {
+      "text": "save their",
+      "startFrame": 531,
+      "endFrame": 545,
+      "highlight": false
+    },
+    {
+      "text": "voice.",
+      "startFrame": 545,
+      "endFrame": 554,
+      "highlight": false
+    },
+    {
+      "text": "Two dollars.",
+      "startFrame": 556,
+      "endFrame": 572,
+      "highlight": false
+    },
+    {
+      "text": "Take bread.",
+      "startFrame": 572,
+      "endFrame": 586,
+      "highlight": false
+    },
+    {
+      "text": "Leave fast.",
+      "startFrame": 586,
+      "endFrame": 600,
+      "highlight": false
+    },
+    {
+      "text": "Alex walked",
+      "startFrame": 602,
+      "endFrame": 617,
+      "highlight": false
+    },
+    {
+      "text": "home late",
+      "startFrame": 617,
+      "endFrame": 629,
+      "highlight": false
+    },
+    {
+      "text": "at night with",
+      "startFrame": 629,
+      "endFrame": 645,
+      "highlight": false
+    },
+    {
+      "text": "only",
+      "startFrame": 645,
+      "endFrame": 651,
+      "highlight": false
+    },
+    {
+      "text": "ONE",
+      "startFrame": 651,
+      "endFrame": 656,
+      "highlight": true
+    },
+    {
+      "text": "single word",
+      "startFrame": 656,
+      "endFrame": 670,
+      "highlight": false
+    },
+    {
+      "text": "left before",
+      "startFrame": 670,
+      "endFrame": 685,
+      "highlight": false
+    },
+    {
+      "text": "midnight reset.",
+      "startFrame": 685,
+      "endFrame": 706,
+      "highlight": false
+    },
+    {
+      "text": "Suddenly, the",
+      "startFrame": 708,
+      "endFrame": 724,
+      "highlight": false
+    },
+    {
+      "text": "Mayor stepped",
+      "startFrame": 724,
+      "endFrame": 739,
+      "highlight": false
+    },
+    {
+      "text": "out from",
+      "startFrame": 739,
+      "endFrame": 749,
+      "highlight": false
+    },
+    {
+      "text": "behind a",
+      "startFrame": 749,
+      "endFrame": 758,
+      "highlight": false
+    },
+    {
+      "text": "stone statue",
+      "startFrame": 758,
+      "endFrame": 772,
+      "highlight": false
+    },
+    {
+      "text": "with a",
+      "startFrame": 772,
+      "endFrame": 779,
+      "highlight": false
+    },
+    {
+      "text": "wicked grin.",
+      "startFrame": 779,
+      "endFrame": 793,
+      "highlight": false
+    },
+    {
+      "text": "Evening, Alex!",
+      "startFrame": 795,
+      "endFrame": 815,
+      "highlight": false
+    },
+    {
+      "text": "Tell me",
+      "startFrame": 815,
+      "endFrame": 824,
+      "highlight": false
+    },
+    {
+      "text": "did you",
+      "startFrame": 824,
+      "endFrame": 833,
+      "highlight": false
+    },
+    {
+      "text": "see who",
+      "startFrame": 833,
+      "endFrame": 842,
+      "highlight": false
+    },
+    {
+      "text": "broke my",
+      "startFrame": 842,
+      "endFrame": 853,
+      "highlight": false
+    },
+    {
+      "text": "golden clock",
+      "startFrame": 853,
+      "endFrame": 870,
+      "highlight": false
+    },
+    {
+      "text": "tower?",
+      "startFrame": 870,
+      "endFrame": 879,
+      "highlight": false
+    },
+    {
+      "text": "Alex clamped",
+      "startFrame": 881,
+      "endFrame": 896,
+      "highlight": false
+    },
+    {
+      "text": "both hands",
+      "startFrame": 896,
+      "endFrame": 908,
+      "highlight": false
+    },
+    {
+      "text": "over his",
+      "startFrame": 908,
+      "endFrame": 918,
+      "highlight": false
+    },
+    {
+      "text": "mouth knowing",
+      "startFrame": 918,
+      "endFrame": 934,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor was",
+      "startFrame": 934,
+      "endFrame": 949,
+      "highlight": false
+    },
+    {
+      "text": "trying to",
+      "startFrame": 949,
+      "endFrame": 960,
+      "highlight": false
+    },
+    {
+      "text": "trap him",
+      "startFrame": 960,
+      "endFrame": 969,
+      "highlight": false
+    },
+    {
+      "text": "into speaking!",
+      "startFrame": 969,
+      "endFrame": 987,
+      "highlight": false
+    },
+    {
+      "text": "Answer me",
+      "startFrame": 989,
+      "endFrame": 1001,
+      "highlight": false
+    },
+    {
+      "text": "right now,",
+      "startFrame": 1001,
+      "endFrame": 1014,
+      "highlight": false
+    },
+    {
+      "text": "kid! Did",
+      "startFrame": 1014,
+      "endFrame": 1024,
+      "highlight": false
+    },
+    {
+      "text": "you break",
+      "startFrame": 1024,
+      "endFrame": 1035,
+      "highlight": false
+    },
+    {
+      "text": "it yes",
+      "startFrame": 1035,
+      "endFrame": 1043,
+      "highlight": false
+    },
+    {
+      "text": "or no?!",
+      "startFrame": 1043,
+      "endFrame": 1051,
+      "highlight": false
+    },
+    {
+      "text": "The Mayor kept",
+      "startFrame": 1053,
+      "endFrame": 1070,
+      "highlight": false
+    },
+    {
+      "text": "yelling,",
+      "startFrame": 1070,
+      "endFrame": 1081,
+      "highlight": false
+    },
+    {
+      "text": "burning through",
+      "startFrame": 1081,
+      "endFrame": 1101,
+      "highlight": false
+    },
+    {
+      "text": "his own daily",
+      "startFrame": 1101,
+      "endFrame": 1116,
+      "highlight": false
+    },
+    {
+      "text": "words without",
+      "startFrame": 1116,
+      "endFrame": 1132,
+      "highlight": false
+    },
+    {
+      "text": "even realizing",
+      "startFrame": 1132,
+      "endFrame": 1151,
+      "highlight": false
+    },
+    {
+      "text": "it.",
+      "startFrame": 1151,
+      "endFrame": 1155,
+      "highlight": false
+    },
+    {
+      "text": "I am",
+      "startFrame": 1157,
+      "endFrame": 1161,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor of",
+      "startFrame": 1161,
+      "endFrame": 1173,
+      "highlight": false
+    },
+    {
+      "text": "this town",
+      "startFrame": 1173,
+      "endFrame": 1183,
+      "highlight": false
+    },
+    {
+      "text": "and you",
+      "startFrame": 1183,
+      "endFrame": 1191,
+      "highlight": false
+    },
+    {
+      "text": "HAVE",
+      "startFrame": 1191,
+      "endFrame": 1196,
+      "highlight": true
+    },
+    {
+      "text": "to answer when",
+      "startFrame": 1196,
+      "endFrame": 1211,
+      "highlight": false
+    },
+    {
+      "text": "I talk",
+      "startFrame": 1211,
+      "endFrame": 1217,
+      "highlight": false
+    },
+    {
+      "text": "to you!",
+      "startFrame": 1217,
+      "endFrame": 1225,
+      "highlight": false
+    },
+    {
+      "text": "Alex didn't",
+      "startFrame": 1227,
+      "endFrame": 1241,
+      "highlight": false
+    },
+    {
+      "text": "say a",
+      "startFrame": 1241,
+      "endFrame": 1246,
+      "highlight": false
+    },
+    {
+      "text": "syllable he",
+      "startFrame": 1246,
+      "endFrame": 1259,
+      "highlight": false
+    },
+    {
+      "text": "just pointed",
+      "startFrame": 1259,
+      "endFrame": 1274,
+      "highlight": false
+    },
+    {
+      "text": "straight behind",
+      "startFrame": 1274,
+      "endFrame": 1293,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor's",
+      "startFrame": 1293,
+      "endFrame": 1306,
+      "highlight": false
+    },
+    {
+      "text": "shoulder!",
+      "startFrame": 1306,
+      "endFrame": 1318,
+      "highlight": false
+    },
+    {
+      "text": "The Mayor whipped",
+      "startFrame": 1320,
+      "endFrame": 1340,
+      "highlight": false
+    },
+    {
+      "text": "his head around",
+      "startFrame": 1340,
+      "endFrame": 1357,
+      "highlight": false
+    },
+    {
+      "text": "and saw a",
+      "startFrame": 1357,
+      "endFrame": 1366,
+      "highlight": false
+    },
+    {
+      "text": "massive golden",
+      "startFrame": 1366,
+      "endFrame": 1384,
+      "highlight": false
+    },
+    {
+      "text": "bell swinging",
+      "startFrame": 1384,
+      "endFrame": 1399,
+      "highlight": false
+    },
+    {
+      "text": "down from",
+      "startFrame": 1399,
+      "endFrame": 1410,
+      "highlight": false
+    },
+    {
+      "text": "the tower!",
+      "startFrame": 1410,
+      "endFrame": 1422,
+      "highlight": false
+    },
+    {
+      "text": "WAIT",
+      "startFrame": 1424,
+      "endFrame": 1431,
+      "highlight": true
+    },
+    {
+      "text": "WHAT?!",
+      "startFrame": 1431,
+      "endFrame": 1441,
+      "highlight": true
+    },
+    {
+      "text": "That single",
+      "startFrame": 1443,
+      "endFrame": 1458,
+      "highlight": false
+    },
+    {
+      "text": "word was",
+      "startFrame": 1458,
+      "endFrame": 1468,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor's",
+      "startFrame": 1468,
+      "endFrame": 1483,
+      "highlight": false
+    },
+    {
+      "text": "fifty-first and",
+      "startFrame": 1483,
+      "endFrame": 1503,
+      "highlight": false
+    },
+    {
+      "text": "he froze",
+      "startFrame": 1503,
+      "endFrame": 1514,
+      "highlight": false
+    },
+    {
+      "text": "into solid",
+      "startFrame": 1514,
+      "endFrame": 1527,
+      "highlight": false
+    },
+    {
+      "text": "grey stone",
+      "startFrame": 1527,
+      "endFrame": 1540,
+      "highlight": false
+    },
+    {
+      "text": "mid-scream!",
+      "startFrame": 1540,
+      "endFrame": 1556,
+      "highlight": false
+    },
+    {
+      "text": "The golden clock",
+      "startFrame": 1558,
+      "endFrame": 1580,
+      "highlight": false
+    },
+    {
+      "text": "tower chimed",
+      "startFrame": 1580,
+      "endFrame": 1597,
+      "highlight": false
+    },
+    {
+      "text": "midnight and",
+      "startFrame": 1597,
+      "endFrame": 1614,
+      "highlight": false
+    },
+    {
+      "text": "every frozen",
+      "startFrame": 1614,
+      "endFrame": 1631,
+      "highlight": false
+    },
+    {
+      "text": "statue in",
+      "startFrame": 1631,
+      "endFrame": 1644,
+      "highlight": false
+    },
+    {
+      "text": "town cracked",
+      "startFrame": 1644,
+      "endFrame": 1661,
+      "highlight": false
+    },
+    {
+      "text": "back to",
+      "startFrame": 1661,
+      "endFrame": 1670,
+      "highlight": false
+    },
+    {
+      "text": "life!",
+      "startFrame": 1670,
+      "endFrame": 1678,
+      "highlight": false
+    },
+    {
+      "text": "BYE!",
+      "startFrame": 1680,
+      "endFrame": 1691,
+      "highlight": true
+    },
+    {
+      "text": "Alex used",
+      "startFrame": 1693,
+      "endFrame": 1705,
+      "highlight": false
+    },
+    {
+      "text": "his very last",
+      "startFrame": 1705,
+      "endFrame": 1721,
+      "highlight": false
+    },
+    {
+      "text": "word of",
+      "startFrame": 1721,
+      "endFrame": 1730,
+      "highlight": false
+    },
+    {
+      "text": "the night leaving",
+      "startFrame": 1730,
+      "endFrame": 1752,
+      "highlight": false
+    },
+    {
+      "text": "the stone Mayor",
+      "startFrame": 1752,
+      "endFrame": 1771,
+      "highlight": false
+    },
+    {
+      "text": "standing alone",
+      "startFrame": 1771,
+      "endFrame": 1790,
+      "highlight": false
+    },
+    {
+      "text": "in the square.",
+      "startFrame": 1790,
+      "endFrame": 1807,
+      "highlight": false
+    }
+  ]
+}

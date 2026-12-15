@@ -1,0 +1,155 @@
+{
+  "title": "In This Town You Only Get 50 Words A Day",
+  "slug": "word-limit",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every person only gets fifty words a day—and word fifty-one freezes you solid.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "The moment you speak one extra word, your body turns to cold grey stone right where you stand.",
+      "sfx": "tick"
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "The town square is packed with frozen statues of people who forgot to count!",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Nobody gossips, nobody argues, and kids only speak in two-word whispers at school.",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "At the bakery, customers just point at bread and nod silently so they save their voice.",
+      "sfx": "scan"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "shopkeeper",
+      "text": "Two dollars. Take bread. Leave fast.",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex walked home late at night with only ONE single word left before midnight reset.",
+      "sfx": "tick"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Suddenly, the Mayor stepped out from behind a stone statue with a wicked grin.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "mayor",
+      "text": "Evening, Alex! Tell me—did you see who broke my golden clock tower?",
+      "sfx": "pop",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex clamped both hands over his mouth—knowing the Mayor was trying to trap him into speaking!",
+      "sfx": "alarm"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "mayor",
+      "text": "Answer me right now, kid! Did you break it—yes or no?!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "The Mayor kept yelling, burning through his own daily words without even realizing it.",
+      "sfx": "scan"
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "mayor",
+      "text": "I am the Mayor of this town and you HAVE to answer when I talk to you!",
+      "sfx": "boom",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Alex didn't say a syllable—he just pointed straight behind the Mayor's shoulder!",
+      "sfx": "pop"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The Mayor whipped his head around and saw a massive golden bell swinging down from the tower!",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "WAIT—WHAT?!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.06
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "That single word was the Mayor's fifty-first—and he froze into solid grey stone mid-scream!",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The golden clock tower chimed midnight—and every frozen statue in town cracked back to life!",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "alex",
+      "text": "BYE!",
+      "sfx": "pop",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex used his very last word of the night—leaving the stone Mayor standing alone in the square.",
+      "sfx": "finale_swell"
+    }
+  ]
+}

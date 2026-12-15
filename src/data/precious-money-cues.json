@@ -1,0 +1,1113 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 72.214,
+  "durationInFrames": 2167,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this world, money is the most precious thing\u2014and without it, you can't have a single thing.",
+      "startFrame": 5,
+      "endFrame": 110,
+      "startSec": 0.16,
+      "endSec": 3.666
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Food, water, warm houses, and even clean air belong ONLY to the few elites who hold gold.",
+      "startFrame": 112,
+      "endFrame": 234,
+      "startSec": 3.741,
+      "endSec": 7.801
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "If your wallet hits zero, every door in town locks shut and every shelf turns ice-cold.",
+      "startFrame": 236,
+      "endFrame": 346,
+      "startSec": 7.876,
+      "endSec": 11.546
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Rich citizens walk past glowing price gates wearing gold suits, while everyone else freezes outside.",
+      "startFrame": 349,
+      "endFrame": 473,
+      "startSec": 11.621,
+      "endSec": 15.768
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "At the corner market, a single red apple costs five hundred dollars behind thick glass.",
+      "startFrame": 475,
+      "endFrame": 582,
+      "startSec": 15.843,
+      "endSec": 19.385
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "elite",
+      "text": "Step back from the window, broke kid! Even the shade on this sidewalk is rented!",
+      "startFrame": 584,
+      "endFrame": 678,
+      "startSec": 19.46,
+      "endSec": 22.586
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex checked his empty pockets\u2014zero coins, zero food, and only ten minutes before midnight lockup.",
+      "startFrame": 680,
+      "endFrame": 814,
+      "startSec": 22.661,
+      "endSec": 27.124
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "Wait... why is there a shiny gold coin glowing beside that steel bank door?!",
+      "startFrame": 816,
+      "endFrame": 901,
+      "startSec": 27.199,
+      "endSec": 30.041
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex grabbed the heavy gold coin and tapped it straight onto the glowing bank scanner.",
+      "startFrame": 903,
+      "endFrame": 1000,
+      "startSec": 30.116,
+      "endSec": 33.345
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Instead of a market, a massive steel vault door slid open into a secret golden chamber!",
+      "startFrame": 1003,
+      "endFrame": 1113,
+      "startSec": 33.42,
+      "endSec": 37.113
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Inside were towering stacks of gold bars\u2014and a crystal machine draining glowing blue orbs!",
+      "startFrame": 1116,
+      "endFrame": 1231,
+      "startSec": 37.188,
+      "endSec": 41.025
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "Hold on... WHY are those glowing blue orbs turning straight into crisp gold coins?!",
+      "startFrame": 1233,
+      "endFrame": 1325,
+      "startSec": 41.1,
+      "endSec": 44.176
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Standing beside the machine was the Mayor in a dark tuxedo, smirking with a gold tablet.",
+      "startFrame": 1328,
+      "endFrame": 1438,
+      "startSec": 44.251,
+      "endSec": 47.942
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "You weren't supposed to see how money is made, Alex! Gold doesn't grow on trees!",
+      "startFrame": 1441,
+      "endFrame": 1532,
+      "startSec": 48.017,
+      "endSec": 51.062
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "WAIT... what ARE those glowing blue orbs inside that machine?!",
+      "startFrame": 1534,
+      "endFrame": 1597,
+      "startSec": 51.137,
+      "endSec": 53.221
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Every coin the rich spend is a real memory drained from someone who went broke!",
+      "startFrame": 1599,
+      "endFrame": 1692,
+      "startSec": 53.296,
+      "endSec": 56.404
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The Mayor slammed the red button\u2014and the gold coin in Alex's hand turned into a glowing orb!",
+      "startFrame": 1694,
+      "endFrame": 1809,
+      "startSec": 56.479,
+      "endSec": 60.311
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Alex stared at the vault screen and saw his own name flashing under NEXT WITHDRAWAL!",
+      "startFrame": 1812,
+      "endFrame": 1908,
+      "startSec": 60.386,
+      "endSec": 63.599
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The vault sirens blared as the heavy steel door began sealing shut with Alex trapped inside.",
+      "startFrame": 1910,
+      "endFrame": 2027,
+      "startSec": 63.674,
+      "endSec": 67.575
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex realized the truth\u2014in this world, the poor don't just lack money... they ARE the currency.",
+      "startFrame": 2029,
+      "endFrame": 2140,
+      "startSec": 67.65,
+      "endSec": 71.339
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this world,",
+      "startFrame": 5,
+      "endFrame": 21,
+      "highlight": false
+    },
+    {
+      "text": "money is",
+      "startFrame": 21,
+      "endFrame": 31,
+      "highlight": false
+    },
+    {
+      "text": "the most precious",
+      "startFrame": 31,
+      "endFrame": 51,
+      "highlight": false
+    },
+    {
+      "text": "thing and",
+      "startFrame": 51,
+      "endFrame": 62,
+      "highlight": false
+    },
+    {
+      "text": "without it,",
+      "startFrame": 62,
+      "endFrame": 76,
+      "highlight": false
+    },
+    {
+      "text": "you can't",
+      "startFrame": 76,
+      "endFrame": 87,
+      "highlight": false
+    },
+    {
+      "text": "have a",
+      "startFrame": 87,
+      "endFrame": 94,
+      "highlight": false
+    },
+    {
+      "text": "single thing.",
+      "startFrame": 94,
+      "endFrame": 110,
+      "highlight": false
+    },
+    {
+      "text": "Food, water,",
+      "startFrame": 112,
+      "endFrame": 131,
+      "highlight": false
+    },
+    {
+      "text": "warm houses,",
+      "startFrame": 131,
+      "endFrame": 149,
+      "highlight": false
+    },
+    {
+      "text": "and even clean",
+      "startFrame": 149,
+      "endFrame": 169,
+      "highlight": false
+    },
+    {
+      "text": "air belong",
+      "startFrame": 169,
+      "endFrame": 184,
+      "highlight": false
+    },
+    {
+      "text": "ONLY",
+      "startFrame": 184,
+      "endFrame": 191,
+      "highlight": true
+    },
+    {
+      "text": "to the few",
+      "startFrame": 191,
+      "endFrame": 204,
+      "highlight": false
+    },
+    {
+      "text": "elites who",
+      "startFrame": 204,
+      "endFrame": 219,
+      "highlight": false
+    },
+    {
+      "text": "hold gold.",
+      "startFrame": 219,
+      "endFrame": 234,
+      "highlight": false
+    },
+    {
+      "text": "If your",
+      "startFrame": 236,
+      "endFrame": 245,
+      "highlight": false
+    },
+    {
+      "text": "wallet hits",
+      "startFrame": 245,
+      "endFrame": 261,
+      "highlight": false
+    },
+    {
+      "text": "zero, every",
+      "startFrame": 261,
+      "endFrame": 276,
+      "highlight": false
+    },
+    {
+      "text": "door in",
+      "startFrame": 276,
+      "endFrame": 285,
+      "highlight": false
+    },
+    {
+      "text": "town locks",
+      "startFrame": 285,
+      "endFrame": 299,
+      "highlight": false
+    },
+    {
+      "text": "shut and",
+      "startFrame": 299,
+      "endFrame": 310,
+      "highlight": false
+    },
+    {
+      "text": "every shelf",
+      "startFrame": 310,
+      "endFrame": 325,
+      "highlight": false
+    },
+    {
+      "text": "turns ice-cold.",
+      "startFrame": 325,
+      "endFrame": 346,
+      "highlight": false
+    },
+    {
+      "text": "Rich citizens",
+      "startFrame": 349,
+      "endFrame": 366,
+      "highlight": false
+    },
+    {
+      "text": "walk past",
+      "startFrame": 366,
+      "endFrame": 378,
+      "highlight": false
+    },
+    {
+      "text": "glowing price",
+      "startFrame": 378,
+      "endFrame": 395,
+      "highlight": false
+    },
+    {
+      "text": "gates wearing",
+      "startFrame": 395,
+      "endFrame": 412,
+      "highlight": false
+    },
+    {
+      "text": "gold suits,",
+      "startFrame": 412,
+      "endFrame": 427,
+      "highlight": false
+    },
+    {
+      "text": "while everyone",
+      "startFrame": 427,
+      "endFrame": 446,
+      "highlight": false
+    },
+    {
+      "text": "else freezes",
+      "startFrame": 446,
+      "endFrame": 461,
+      "highlight": false
+    },
+    {
+      "text": "outside.",
+      "startFrame": 461,
+      "endFrame": 473,
+      "highlight": false
+    },
+    {
+      "text": "At the corner",
+      "startFrame": 475,
+      "endFrame": 491,
+      "highlight": false
+    },
+    {
+      "text": "market, a",
+      "startFrame": 491,
+      "endFrame": 503,
+      "highlight": false
+    },
+    {
+      "text": "single red",
+      "startFrame": 503,
+      "endFrame": 516,
+      "highlight": false
+    },
+    {
+      "text": "apple costs",
+      "startFrame": 516,
+      "endFrame": 531,
+      "highlight": false
+    },
+    {
+      "text": "five hundred",
+      "startFrame": 531,
+      "endFrame": 547,
+      "highlight": false
+    },
+    {
+      "text": "dollars behind",
+      "startFrame": 547,
+      "endFrame": 566,
+      "highlight": false
+    },
+    {
+      "text": "thick glass.",
+      "startFrame": 566,
+      "endFrame": 582,
+      "highlight": false
+    },
+    {
+      "text": "Step back",
+      "startFrame": 584,
+      "endFrame": 595,
+      "highlight": false
+    },
+    {
+      "text": "from the",
+      "startFrame": 595,
+      "endFrame": 605,
+      "highlight": false
+    },
+    {
+      "text": "window, broke",
+      "startFrame": 605,
+      "endFrame": 622,
+      "highlight": false
+    },
+    {
+      "text": "kid! Even",
+      "startFrame": 622,
+      "endFrame": 634,
+      "highlight": false
+    },
+    {
+      "text": "the shade on",
+      "startFrame": 634,
+      "endFrame": 648,
+      "highlight": false
+    },
+    {
+      "text": "this sidewalk",
+      "startFrame": 648,
+      "endFrame": 665,
+      "highlight": false
+    },
+    {
+      "text": "is rented!",
+      "startFrame": 665,
+      "endFrame": 678,
+      "highlight": false
+    },
+    {
+      "text": "Alex checked",
+      "startFrame": 680,
+      "endFrame": 698,
+      "highlight": false
+    },
+    {
+      "text": "his empty pockets",
+      "startFrame": 698,
+      "endFrame": 722,
+      "highlight": false
+    },
+    {
+      "text": "zero coins,",
+      "startFrame": 722,
+      "endFrame": 738,
+      "highlight": false
+    },
+    {
+      "text": "zero food,",
+      "startFrame": 738,
+      "endFrame": 752,
+      "highlight": false
+    },
+    {
+      "text": "and only ten",
+      "startFrame": 752,
+      "endFrame": 769,
+      "highlight": false
+    },
+    {
+      "text": "minutes before",
+      "startFrame": 769,
+      "endFrame": 790,
+      "highlight": false
+    },
+    {
+      "text": "midnight",
+      "startFrame": 790,
+      "endFrame": 802,
+      "highlight": false
+    },
+    {
+      "text": "lockup.",
+      "startFrame": 802,
+      "endFrame": 814,
+      "highlight": false
+    },
+    {
+      "text": "Wait... why",
+      "startFrame": 816,
+      "endFrame": 829,
+      "highlight": false
+    },
+    {
+      "text": "is there a",
+      "startFrame": 829,
+      "endFrame": 840,
+      "highlight": false
+    },
+    {
+      "text": "shiny gold",
+      "startFrame": 840,
+      "endFrame": 853,
+      "highlight": false
+    },
+    {
+      "text": "coin glowing",
+      "startFrame": 853,
+      "endFrame": 867,
+      "highlight": false
+    },
+    {
+      "text": "beside that",
+      "startFrame": 867,
+      "endFrame": 881,
+      "highlight": false
+    },
+    {
+      "text": "steel bank",
+      "startFrame": 881,
+      "endFrame": 893,
+      "highlight": false
+    },
+    {
+      "text": "door?!",
+      "startFrame": 893,
+      "endFrame": 901,
+      "highlight": false
+    },
+    {
+      "text": "Alex grabbed",
+      "startFrame": 903,
+      "endFrame": 918,
+      "highlight": false
+    },
+    {
+      "text": "the heavy gold",
+      "startFrame": 918,
+      "endFrame": 934,
+      "highlight": false
+    },
+    {
+      "text": "coin and",
+      "startFrame": 934,
+      "endFrame": 944,
+      "highlight": false
+    },
+    {
+      "text": "tapped it",
+      "startFrame": 944,
+      "endFrame": 955,
+      "highlight": false
+    },
+    {
+      "text": "straight onto",
+      "startFrame": 955,
+      "endFrame": 971,
+      "highlight": false
+    },
+    {
+      "text": "the glowing bank",
+      "startFrame": 971,
+      "endFrame": 990,
+      "highlight": false
+    },
+    {
+      "text": "scanner.",
+      "startFrame": 990,
+      "endFrame": 1000,
+      "highlight": false
+    },
+    {
+      "text": "Instead of",
+      "startFrame": 1003,
+      "endFrame": 1016,
+      "highlight": false
+    },
+    {
+      "text": "a market, a",
+      "startFrame": 1016,
+      "endFrame": 1030,
+      "highlight": false
+    },
+    {
+      "text": "massive steel",
+      "startFrame": 1030,
+      "endFrame": 1049,
+      "highlight": false
+    },
+    {
+      "text": "vault door",
+      "startFrame": 1049,
+      "endFrame": 1063,
+      "highlight": false
+    },
+    {
+      "text": "slid open",
+      "startFrame": 1063,
+      "endFrame": 1075,
+      "highlight": false
+    },
+    {
+      "text": "into a",
+      "startFrame": 1075,
+      "endFrame": 1083,
+      "highlight": false
+    },
+    {
+      "text": "secret golden",
+      "startFrame": 1083,
+      "endFrame": 1101,
+      "highlight": false
+    },
+    {
+      "text": "chamber!",
+      "startFrame": 1101,
+      "endFrame": 1113,
+      "highlight": false
+    },
+    {
+      "text": "Inside were",
+      "startFrame": 1116,
+      "endFrame": 1131,
+      "highlight": false
+    },
+    {
+      "text": "towering stacks",
+      "startFrame": 1131,
+      "endFrame": 1152,
+      "highlight": false
+    },
+    {
+      "text": "of gold bars",
+      "startFrame": 1152,
+      "endFrame": 1167,
+      "highlight": false
+    },
+    {
+      "text": "and a crystal",
+      "startFrame": 1167,
+      "endFrame": 1184,
+      "highlight": false
+    },
+    {
+      "text": "machine",
+      "startFrame": 1184,
+      "endFrame": 1194,
+      "highlight": false
+    },
+    {
+      "text": "draining",
+      "startFrame": 1194,
+      "endFrame": 1207,
+      "highlight": false
+    },
+    {
+      "text": "glowing blue",
+      "startFrame": 1207,
+      "endFrame": 1223,
+      "highlight": false
+    },
+    {
+      "text": "orbs!",
+      "startFrame": 1223,
+      "endFrame": 1231,
+      "highlight": false
+    },
+    {
+      "text": "Hold on...",
+      "startFrame": 1233,
+      "endFrame": 1245,
+      "highlight": false
+    },
+    {
+      "text": "WHY",
+      "startFrame": 1245,
+      "endFrame": 1249,
+      "highlight": true
+    },
+    {
+      "text": "are those glowing",
+      "startFrame": 1249,
+      "endFrame": 1269,
+      "highlight": false
+    },
+    {
+      "text": "blue orbs",
+      "startFrame": 1269,
+      "endFrame": 1279,
+      "highlight": false
+    },
+    {
+      "text": "turning",
+      "startFrame": 1279,
+      "endFrame": 1288,
+      "highlight": false
+    },
+    {
+      "text": "straight into",
+      "startFrame": 1288,
+      "endFrame": 1304,
+      "highlight": false
+    },
+    {
+      "text": "crisp gold",
+      "startFrame": 1304,
+      "endFrame": 1316,
+      "highlight": false
+    },
+    {
+      "text": "coins?!",
+      "startFrame": 1316,
+      "endFrame": 1325,
+      "highlight": false
+    },
+    {
+      "text": "Standing beside",
+      "startFrame": 1328,
+      "endFrame": 1349,
+      "highlight": false
+    },
+    {
+      "text": "the machine was",
+      "startFrame": 1349,
+      "endFrame": 1368,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor in",
+      "startFrame": 1368,
+      "endFrame": 1384,
+      "highlight": false
+    },
+    {
+      "text": "a dark tuxedo,",
+      "startFrame": 1384,
+      "endFrame": 1402,
+      "highlight": false
+    },
+    {
+      "text": "smirking with",
+      "startFrame": 1402,
+      "endFrame": 1420,
+      "highlight": false
+    },
+    {
+      "text": "a gold tablet.",
+      "startFrame": 1420,
+      "endFrame": 1438,
+      "highlight": false
+    },
+    {
+      "text": "You weren't",
+      "startFrame": 1441,
+      "endFrame": 1454,
+      "highlight": false
+    },
+    {
+      "text": "supposed to",
+      "startFrame": 1454,
+      "endFrame": 1468,
+      "highlight": false
+    },
+    {
+      "text": "see how",
+      "startFrame": 1468,
+      "endFrame": 1477,
+      "highlight": false
+    },
+    {
+      "text": "money is",
+      "startFrame": 1477,
+      "endFrame": 1486,
+      "highlight": false
+    },
+    {
+      "text": "made, Alex!",
+      "startFrame": 1486,
+      "endFrame": 1500,
+      "highlight": false
+    },
+    {
+      "text": "Gold doesn't",
+      "startFrame": 1500,
+      "endFrame": 1515,
+      "highlight": false
+    },
+    {
+      "text": "grow on",
+      "startFrame": 1515,
+      "endFrame": 1524,
+      "highlight": false
+    },
+    {
+      "text": "trees!",
+      "startFrame": 1524,
+      "endFrame": 1532,
+      "highlight": false
+    },
+    {
+      "text": "WAIT...",
+      "startFrame": 1534,
+      "endFrame": 1542,
+      "highlight": true
+    },
+    {
+      "text": "what",
+      "startFrame": 1542,
+      "endFrame": 1547,
+      "highlight": false
+    },
+    {
+      "text": "ARE",
+      "startFrame": 1547,
+      "endFrame": 1551,
+      "highlight": true
+    },
+    {
+      "text": "those glowing",
+      "startFrame": 1551,
+      "endFrame": 1565,
+      "highlight": false
+    },
+    {
+      "text": "blue orbs",
+      "startFrame": 1565,
+      "endFrame": 1574,
+      "highlight": false
+    },
+    {
+      "text": "inside that",
+      "startFrame": 1574,
+      "endFrame": 1586,
+      "highlight": false
+    },
+    {
+      "text": "machine?!",
+      "startFrame": 1586,
+      "endFrame": 1597,
+      "highlight": false
+    },
+    {
+      "text": "Every coin",
+      "startFrame": 1599,
+      "endFrame": 1612,
+      "highlight": false
+    },
+    {
+      "text": "the rich spend",
+      "startFrame": 1612,
+      "endFrame": 1629,
+      "highlight": false
+    },
+    {
+      "text": "is a real",
+      "startFrame": 1629,
+      "endFrame": 1639,
+      "highlight": false
+    },
+    {
+      "text": "memory drained",
+      "startFrame": 1639,
+      "endFrame": 1658,
+      "highlight": false
+    },
+    {
+      "text": "from someone",
+      "startFrame": 1658,
+      "endFrame": 1673,
+      "highlight": false
+    },
+    {
+      "text": "who went",
+      "startFrame": 1673,
+      "endFrame": 1684,
+      "highlight": false
+    },
+    {
+      "text": "broke!",
+      "startFrame": 1684,
+      "endFrame": 1692,
+      "highlight": false
+    },
+    {
+      "text": "The Mayor slammed",
+      "startFrame": 1694,
+      "endFrame": 1717,
+      "highlight": false
+    },
+    {
+      "text": "the red button",
+      "startFrame": 1717,
+      "endFrame": 1736,
+      "highlight": false
+    },
+    {
+      "text": "and the gold",
+      "startFrame": 1736,
+      "endFrame": 1751,
+      "highlight": false
+    },
+    {
+      "text": "coin in",
+      "startFrame": 1751,
+      "endFrame": 1760,
+      "highlight": false
+    },
+    {
+      "text": "Alex's hand",
+      "startFrame": 1760,
+      "endFrame": 1776,
+      "highlight": false
+    },
+    {
+      "text": "turned into",
+      "startFrame": 1776,
+      "endFrame": 1791,
+      "highlight": false
+    },
+    {
+      "text": "a glowing orb!",
+      "startFrame": 1791,
+      "endFrame": 1809,
+      "highlight": false
+    },
+    {
+      "text": "Alex stared",
+      "startFrame": 1812,
+      "endFrame": 1825,
+      "highlight": false
+    },
+    {
+      "text": "at the vault",
+      "startFrame": 1825,
+      "endFrame": 1839,
+      "highlight": false
+    },
+    {
+      "text": "screen and",
+      "startFrame": 1839,
+      "endFrame": 1852,
+      "highlight": false
+    },
+    {
+      "text": "saw his",
+      "startFrame": 1852,
+      "endFrame": 1860,
+      "highlight": false
+    },
+    {
+      "text": "own name",
+      "startFrame": 1860,
+      "endFrame": 1869,
+      "highlight": false
+    },
+    {
+      "text": "flashing under",
+      "startFrame": 1869,
+      "endFrame": 1887,
+      "highlight": false
+    },
+    {
+      "text": "NEXT",
+      "startFrame": 1887,
+      "endFrame": 1893,
+      "highlight": true
+    },
+    {
+      "text": "WITHDRAWAL!",
+      "startFrame": 1893,
+      "endFrame": 1908,
+      "highlight": true
+    },
+    {
+      "text": "The vault sirens",
+      "startFrame": 1910,
+      "endFrame": 1931,
+      "highlight": false
+    },
+    {
+      "text": "blared as",
+      "startFrame": 1931,
+      "endFrame": 1944,
+      "highlight": false
+    },
+    {
+      "text": "the heavy steel",
+      "startFrame": 1944,
+      "endFrame": 1963,
+      "highlight": false
+    },
+    {
+      "text": "door began",
+      "startFrame": 1963,
+      "endFrame": 1977,
+      "highlight": false
+    },
+    {
+      "text": "sealing shut",
+      "startFrame": 1977,
+      "endFrame": 1994,
+      "highlight": false
+    },
+    {
+      "text": "with Alex",
+      "startFrame": 1994,
+      "endFrame": 2006,
+      "highlight": false
+    },
+    {
+      "text": "trapped inside.",
+      "startFrame": 2006,
+      "endFrame": 2027,
+      "highlight": false
+    },
+    {
+      "text": "Alex realized",
+      "startFrame": 2029,
+      "endFrame": 2046,
+      "highlight": false
+    },
+    {
+      "text": "the truth in",
+      "startFrame": 2046,
+      "endFrame": 2060,
+      "highlight": false
+    },
+    {
+      "text": "this world,",
+      "startFrame": 2060,
+      "endFrame": 2074,
+      "highlight": false
+    },
+    {
+      "text": "the poor don't",
+      "startFrame": 2074,
+      "endFrame": 2091,
+      "highlight": false
+    },
+    {
+      "text": "just lack",
+      "startFrame": 2091,
+      "endFrame": 2102,
+      "highlight": false
+    },
+    {
+      "text": "money... they",
+      "startFrame": 2102,
+      "endFrame": 2119,
+      "highlight": false
+    },
+    {
+      "text": "ARE",
+      "startFrame": 2119,
+      "endFrame": 2123,
+      "highlight": true
+    },
+    {
+      "text": "the currency.",
+      "startFrame": 2123,
+      "endFrame": 2140,
+      "highlight": false
+    }
+  ]
+}
