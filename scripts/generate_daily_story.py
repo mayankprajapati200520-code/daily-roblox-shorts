@@ -25,7 +25,7 @@ for p in sorted(STORIES_DIR.glob("*.json")):
 today = datetime.date.today().isoformat()
 slug = f"daily-{today}"
 
-prompt = f"""You are a viral YouTube Shorts scriptwriter for 3D Roblox story videos.
+prompt = f"""You are a viral YouTube Shorts director and scriptwriter for 3D Roblox story videos.
 Create a brand-new, high-retention 18-beat story script in JSON format starting with "In this town, ..." or "In this world, ...".
 
 NEVER repeat any of these existing topics:
@@ -36,6 +36,11 @@ Rules:
 - Each beat must be 12-20 words (punchy, fast-paced, spoken aloud).
 - Allowed speakers ONLY: "narrator", "alex", "mayor", "leo", "chloe".
 - Allowed sfx ONLY: "boom", "pop", "chime", "tick", "gavel", "thud", "scan", "warn_beep", "alarm", "alarm_mayor", "siren_short", "siren_full", "cuffs", "soft_drop", "finale_swell".
+- Allowed locations ONLY: "street", "shop", "vault", "bunker", "control_room".
+  IMPORTANT: Change locations across the story (use at least 3 different locations! e.g. start on "street", move into "shop", discover "control_room" or "vault" or "bunker", end on "street").
+- Allowed actions ONLY: "walk_in", "stand_talk", "confront", "shocked_back", "float_up", "celebrate".
+- Allowed props ONLY: "none", "backpack", "cash_stack", "mystery_box", "glowing_orb", "locked_door".
+- Allowed moods ONLY: "day", "alert", "night", "golden".
 - Return ONLY valid JSON matching this schema (no markdown fences):
 {{
   "title": "Short Viral Title (max 60 chars)",
@@ -48,6 +53,10 @@ Rules:
       "id": "hook_1",
       "scene": "hook",
       "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "glowing_orb",
+      "mood": "day",
       "text": "...",
       "sfx": "boom"
     }}
@@ -103,6 +112,8 @@ story["pitchSpeedFactor"] = 1.35
 
 out_story = STORIES_DIR / f"{slug}.json"
 out_story.write_text(json.dumps(story, indent=2))
+(ROOT / "src" / "data").mkdir(parents=True, exist_ok=True)
+(ROOT / "src" / "data" / "daily-story.json").write_text(json.dumps(story, indent=2))
 (ROOT / "out").mkdir(exist_ok=True)
 (ROOT / "out" / "daily_meta.json").write_text(json.dumps({
     "title": story["title"],

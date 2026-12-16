@@ -1,0 +1,144 @@
+{
+  "title": "In This Town Every Lie Makes You Float",
+  "slug": "lies-float",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every single lie you tell makes you float higher into the sky!",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Tell one tiny fib on the sidewalk, and your feet lift straight off the concrete!",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "chloe",
+      "text": "OMG, I totally love your new haircut! Wait... why am I floating?!",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "People who lie all day have to tie heavy ropes to streetlights just to stay on the ground!",
+      "sfx": "tick"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "mayor",
+      "text": "Look at me, citizens! My boots stay planted because I NEVER tell a lie!",
+      "sfx": "gavel",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Alex was terrified of heights, so he told the brutal truth to everyone he met.",
+      "sfx": "pop"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Until Tuesday morning—when Alex accidentally snapped his best friend Leo's brand new scooter!",
+      "sfx": "thud"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "leo",
+      "text": "Hey Alex! Did you break my scooter? Tell me the truth right now!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "What?! No! A giant invisible dragon smashed it, not me!",
+      "sfx": "alarm",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "The second that massive lie left his mouth, Alex rocketed twenty feet straight into the air!",
+      "sfx": "boom"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "HELP! I'm stuck floating above City Hall! Somebody grab my legs!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "mayor",
+      "text": "Aha! A liar in our town! Watch and learn from an honest man like me!",
+      "sfx": "gavel",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Floating high above the street, Alex suddenly spotted something shiny strapped under the Mayor's tuxedo.",
+      "sfx": "scan"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "Wait a second! Why is the Mayor wearing giant iron weights chained to his ankles?!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Silence! Those are NOT weights—I don't even know what a lie feels like!",
+      "sfx": "alarm_mayor",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "SNAP! That huge lie broke the Mayor's iron ankle chains—and launched him past the rooftops!",
+      "sfx": "boom"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "alex",
+      "text": "Leo, I'm sorry! I broke your scooter because I tried to do a backflip!",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Alex dropped safely back onto the sidewalk—while the Mayor floated all the way into the clouds!",
+      "sfx": "finale_swell"
+    }
+  ]
+}
