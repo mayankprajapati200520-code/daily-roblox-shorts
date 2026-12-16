@@ -1,0 +1,135 @@
+{
+  "title": "Whoever Steps On Your Shadow Controls You",
+  "slug": "daily-2026-12-16",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, if anyone steps on your shadow, they instantly control your body until midnight.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "alex",
+      "text": "I spend every morning running across narrow rooftops because one careless step ruins my entire day.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "At noon, the sun shrinks every shadow to nothing, giving citizens one brief hour of true freedom.",
+      "sfx": "tick"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "chloe",
+      "text": "Smart kids carry giant umbrellas everywhere just to hide their shadows from bullies waiting near school.",
+      "sfx": "chime"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Even worse, the mayor banned flashlights because shining light at night creates brand new shadows to steal.",
+      "sfx": "gavel"
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "leo",
+      "text": "Then Leo jumped right behind me on the crosswalk, landing both boots squarely on my shadow.",
+      "sfx": "thud"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "text": "My arms froze against my sides while Leo grinned and pulled a shiny stolen keycard from his pocket.",
+      "sfx": "scan"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "leo",
+      "text": "Walk straight into the town vault, Alex, and empty every single safe before the guards notice.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "chloe",
+      "text": "Chloe screamed for help across the plaza, but nobody dared step close enough to break Leo's grip.",
+      "sfx": "siren_short"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Suddenly the mayor stepped onto the balcony, aiming massive stadium spotlights straight down at the crowded square.",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "mayor",
+      "text": "Freeze right there, thief, because my guards just stepped on every single shadow across this entire street.",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "alex",
+      "text": "Before my hand touched the vault door, Chloe tackled the main power box and killed every light.",
+      "sfx": "pop"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "In total darkness, every shadow vanished at once, snapping Leo's creepy control over my frozen body instantly.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "alex",
+      "text": "Wait a second, why didn't the mayor's guards lose control when all the stadium spotlights went dead?",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "Because I never banned shadows to protect you, I banned flashlights so you wouldn't notice my clones.",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Everyone gasped as the mayor's guards peeled off their masks, revealing living shadows walking without any owners.",
+      "sfx": "boom"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "chloe",
+      "text": "Alex grabbed my hand and sparked an illegal pocket flashlight, melting the mayor's shadow army into smoke.",
+      "sfx": "chime"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Now the whole town carries flashlights together, proving nobody can ever steal your freedom in the light.",
+      "sfx": "finale_swell"
+    }
+  ]
+}
