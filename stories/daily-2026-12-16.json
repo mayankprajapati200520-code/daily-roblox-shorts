@@ -1,5 +1,5 @@
 {
-  "title": "Whoever Steps On Your Shadow Controls You",
+  "title": "The Town Where Your Time Is Stolen",
   "slug": "daily-2026-12-16",
   "voice": "am_adam",
   "baseSpeed": 1.02,
@@ -9,126 +9,198 @@
       "id": "hook_1",
       "scene": "hook",
       "speaker": "narrator",
-      "text": "In this town, if anyone steps on your shadow, they instantly control your body until midnight.",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "glowing_orb",
+      "mood": "day",
+      "text": "In this town, your glowing orb shows how many days you have left to live on earth.",
       "sfx": "boom"
     },
     {
       "id": "hook_2",
       "scene": "hook",
       "speaker": "alex",
-      "text": "I spend every morning running across narrow rooftops because one careless step ruins my entire day.",
+      "location": "street",
+      "action": "shocked_back",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "Alex woke up today to find his orb glowing bright red with only one single hour remaining.",
       "sfx": "warn_beep"
     },
     {
       "id": "world_1",
       "scene": "world",
       "speaker": "narrator",
-      "text": "At noon, the sun shrinks every shadow to nothing, giving citizens one brief hour of true freedom.",
-      "sfx": "tick"
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "cash_stack",
+      "mood": "day",
+      "text": "Most citizens live comfortably for eighty years, trading cash stacks to buy shiny extra days at shops.",
+      "sfx": "chime"
     },
     {
       "id": "world_2",
       "scene": "world",
       "speaker": "chloe",
-      "text": "Smart kids carry giant umbrellas everywhere just to hide their shadows from bullies waiting near school.",
-      "sfx": "chime"
+      "location": "street",
+      "action": "confront",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "Chloe sprinted over, begging Alex to trade his glowing orb before the official mayor guard arrived.",
+      "sfx": "tick"
     },
     {
       "id": "world_3",
       "scene": "world",
       "speaker": "narrator",
-      "text": "Even worse, the mayor banned flashlights because shining light at night creates brand new shadows to steal.",
-      "sfx": "gavel"
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "alert",
+      "text": "In this city, dropping your orb to zero means instant deletion from reality by the mayor.",
+      "sfx": "thud"
     },
     {
       "id": "stakes_1",
       "scene": "stakes",
-      "speaker": "leo",
-      "text": "Then Leo jumped right behind me on the crosswalk, landing both boots squarely on my shadow.",
-      "sfx": "thud"
+      "speaker": "alex",
+      "location": "shop",
+      "action": "walk_in",
+      "prop": "cash_stack",
+      "mood": "day",
+      "text": "Alex ran straight into the central shop, demanding to buy more time with his savings stack.",
+      "sfx": "scan"
     },
     {
       "id": "stakes_2",
       "scene": "stakes",
-      "speaker": "alex",
-      "text": "My arms froze against my sides while Leo grinned and pulled a shiny stolen keycard from his pocket.",
-      "sfx": "scan"
+      "speaker": "narrator",
+      "location": "shop",
+      "action": "shocked_back",
+      "prop": "cash_stack",
+      "mood": "alert",
+      "text": "The shopkeeper scanned his cash stack, but shook his head because prices had suddenly tripled today.",
+      "sfx": "alarm"
     },
     {
       "id": "stakes_3",
       "scene": "stakes",
       "speaker": "leo",
-      "text": "Walk straight into the town vault, Alex, and empty every single safe before the guards notice.",
-      "sfx": "alarm"
+      "location": "street",
+      "action": "confront",
+      "prop": "backpack",
+      "mood": "night",
+      "text": "Leo warned Alex that Mayor Drake was secretly hoarding all stolen time inside the underground vault.",
+      "sfx": "siren_short"
     },
     {
       "id": "stakes_4",
       "scene": "stakes",
-      "speaker": "chloe",
-      "text": "Chloe screamed for help across the plaza, but nobody dared step close enough to break Leo's grip.",
-      "sfx": "siren_short"
+      "speaker": "alex",
+      "location": "vault",
+      "action": "walk_in",
+      "prop": "backpack",
+      "mood": "night",
+      "text": "With twenty minutes remaining, Alex and Leo sneaked past heavy guard dogs into the dark vault.",
+      "sfx": "tick"
     },
     {
       "id": "climax_1",
       "scene": "climax",
       "speaker": "narrator",
-      "text": "Suddenly the mayor stepped onto the balcony, aiming massive stadium spotlights straight down at the crowded square.",
-      "sfx": "alarm_mayor"
+      "location": "vault",
+      "action": "float_up",
+      "prop": "glowing_orb",
+      "mood": "golden",
+      "text": "Inside the vault, thousands of stolen glowing orbs hovered silently above massive piles of golden cash.",
+      "sfx": "pop"
     },
     {
       "id": "climax_2",
       "scene": "climax",
       "speaker": "mayor",
-      "text": "Freeze right there, thief, because my guards just stepped on every single shadow across this entire street.",
-      "sfx": "cuffs"
+      "location": "vault",
+      "action": "confront",
+      "prop": "locked_door",
+      "mood": "alert",
+      "text": "Mayor Drake stepped out from behind a locked door, pointing a heavy scanner right at them.",
+      "sfx": "alarm_mayor"
     },
     {
       "id": "climax_3",
       "scene": "climax",
-      "speaker": "alex",
-      "text": "Before my hand touched the vault door, Chloe tackled the main power box and killed every light.",
-      "sfx": "pop"
+      "speaker": "mayor",
+      "location": "vault",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "alert",
+      "text": "The mayor laughed loud, revealing he drained citizen time to stay young and immortal forever.",
+      "sfx": "gavel"
     },
     {
       "id": "twist_1",
       "scene": "twist",
-      "speaker": "narrator",
-      "text": "In total darkness, every shadow vanished at once, snapping Leo's creepy control over my frozen body instantly.",
-      "sfx": "soft_drop"
+      "speaker": "alex",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "Alex confronted the corrupt mayor, smashing the main power console with his glowing orb.",
+      "sfx": "boom"
     },
     {
       "id": "twist_2",
       "scene": "twist",
-      "speaker": "alex",
-      "text": "Wait a second, why didn't the mayor's guards lose control when all the stadium spotlights went dead?",
-      "sfx": "warn_beep"
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "alert",
+      "text": "The central control room exploded in bright blue sparks, breaking the secret time siphon machine.",
+      "sfx": "siren_full"
     },
     {
       "id": "twist_3",
       "scene": "twist",
-      "speaker": "mayor",
-      "text": "Because I never banned shadows to protect you, I banned flashlights so you wouldn't notice my clones.",
-      "sfx": "siren_full"
+      "speaker": "alex",
+      "location": "control_room",
+      "action": "float_up",
+      "prop": "glowing_orb",
+      "mood": "golden",
+      "text": "Instead of resetting to zero, Alex felt thousands of stolen years flood back into his body.",
+      "sfx": "chime"
     },
     {
       "id": "twist_4",
       "scene": "twist",
-      "speaker": "narrator",
-      "text": "Everyone gasped as the mayor's guards peeled off their masks, revealing living shadows walking without any owners.",
-      "sfx": "boom"
+      "speaker": "mayor",
+      "location": "control_room",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "night",
+      "text": "Mayor Drake gasped in horror as his own glowing orb drained directly into Alex's hands.",
+      "sfx": "cuffs"
     },
     {
       "id": "finale_1",
       "scene": "finale",
-      "speaker": "chloe",
-      "text": "Alex grabbed my hand and sparked an illegal pocket flashlight, melting the mayor's shadow army into smoke.",
-      "sfx": "chime"
+      "speaker": "narrator",
+      "location": "street",
+      "action": "celebrate",
+      "prop": "none",
+      "mood": "golden",
+      "text": "Now free from the corrupt system, every citizen walked into the streets with unlimited time.",
+      "sfx": "soft_drop"
     },
     {
       "id": "finale_2",
       "scene": "finale",
-      "speaker": "narrator",
-      "text": "Now the whole town carries flashlights together, proving nobody can ever steal your freedom in the light.",
+      "speaker": "alex",
+      "location": "street",
+      "action": "celebrate",
+      "prop": "glowing_orb",
+      "mood": "golden",
+      "text": "Alex stood tall with Chloe and Leo, finally ready to live a life without ticking clocks.",
       "sfx": "finale_swell"
     }
   ]
