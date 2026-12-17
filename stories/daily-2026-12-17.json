@@ -1,0 +1,207 @@
+{
+  "title": "The Memory Orb Secret",
+  "slug": "daily-2026-12-17",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "glowing_orb",
+      "mood": "day",
+      "text": "In this town, every glowing orb you trade to the Mayor slowly deletes one of your real memories.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "shocked_back",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "If your orb turns pitch black, you lose your identity forever and turn into a mindlessly obedient worker.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "backpack",
+      "mood": "day",
+      "text": "Alex stumbled into the illegal glowing orb trade just to buy enough food for his sick younger sister.",
+      "sfx": "chime"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "alex",
+      "location": "shop",
+      "action": "stand_talk",
+      "prop": "glowing_orb",
+      "mood": "day",
+      "text": "He brought his rare glowing orb inside the secret shop to trade with Chloe for urgent medical supplies.",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "chloe",
+      "location": "shop",
+      "action": "stand_talk",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "Chloe scanned the glowing orb quickly and gasped when she realized how extremely powerful its core energy was.",
+      "sfx": "scan"
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "mayor",
+      "location": "shop",
+      "action": "confront",
+      "prop": "none",
+      "mood": "alert",
+      "text": "Suddenly, Mayor arrived with guards demanding Alex hand over the glowing orb or face immediate lifetime imprisonment.",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "location": "shop",
+      "action": "shocked_back",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "Alex backed away in pure terror while clutching his glowing orb tightly against his trembling, frightened chest.",
+      "sfx": "thud"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "leo",
+      "location": "shop",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "alert",
+      "text": "Leo warned Alex that giving away this orb would erase the final memory of his beloved sister forever.",
+      "sfx": "tick"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "mayor",
+      "location": "vault",
+      "action": "confront",
+      "prop": "locked_door",
+      "mood": "night",
+      "text": "If Alex refused, the Mayor threatened to throw him into the hidden vault locked behind heavy metal gates.",
+      "sfx": "gavel"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "walk_in",
+      "prop": "none",
+      "mood": "alert",
+      "text": "Alex sprinted down the dark hallway into the secure control room to shut down the orb extraction machine.",
+      "sfx": "siren_short"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "mayor",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "none",
+      "mood": "alert",
+      "text": "The Mayor confronted him at the terminal, raising his voice and demanding total obedience from the scared citizens.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "alex",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "Alex slammed his hands onto the main control console, breaking the glowing orb to release its trapped light.",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "golden",
+      "text": "A blinding surge of pure energy exploded outward, revealing that every glowing orb actually belonged to Mayor himself!",
+      "sfx": "chime"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "golden",
+      "text": "The Mayor had been stealing memories from citizens to keep himself young and immortal for over a century!",
+      "sfx": "tick"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "chloe",
+      "location": "street",
+      "action": "celebrate",
+      "prop": "none",
+      "mood": "golden",
+      "text": "All the stolen memories returned to the townspeople at once, instantly exposing the Mayor's evil fraudulent rule.",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "mayor",
+      "location": "street",
+      "action": "float_up",
+      "prop": "none",
+      "mood": "night",
+      "text": "Mayor began to float up helplessly as his golden power faded away, surrounded by his own shattered illusions.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "alex",
+      "location": "street",
+      "action": "celebrate",
+      "prop": "none",
+      "mood": "day",
+      "text": "With the dark memory empire completely destroyed, Alex finally remembered his sister and embraced her with joy.",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "day",
+      "text": "The town was free at last, and nobody would ever trade their precious memories for fake wealth again.",
+      "sfx": "finale_swell"
+    }
+  ]
+}
