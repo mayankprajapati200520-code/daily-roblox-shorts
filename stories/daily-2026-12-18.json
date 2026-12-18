@@ -1,0 +1,207 @@
+{
+  "title": "In This Town Every Shadow Collects Your Secrets",
+  "slug": "daily-2026-12-18",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "glowing_orb",
+      "mood": "day",
+      "text": "In this town, your shadow wakes up alive and steals your darkest hidden memories every single night.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "alex",
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "day",
+      "text": "Look closely at the dark silhouette following right behind my boots on the pavement right now!",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "location": "shop",
+      "action": "stand_talk",
+      "prop": "mystery_box",
+      "mood": "golden",
+      "text": "Every citizen knows the golden rule: keep your lights burning bright to prevent shadows from growing giant.",
+      "sfx": "tick"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "mayor",
+      "location": "shop",
+      "action": "confront",
+      "prop": "none",
+      "mood": "golden",
+      "text": "If a shadow absorbs too many secrets, it completely takes over your real physical body forever.",
+      "sfx": "gavel"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "chloe",
+      "location": "shop",
+      "action": "shocked_back",
+      "prop": "backpack",
+      "mood": "golden",
+      "text": "My own shadow just whispered my childhood passcode into my ear while I walked past the store.",
+      "sfx": "scan"
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "location": "vault",
+      "action": "walk_in",
+      "prop": "cash_stack",
+      "mood": "alert",
+      "text": "Alex rushed down into the underground dark vault to hide his remaining memories inside lead boxes.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "location": "vault",
+      "action": "stand_talk",
+      "prop": "locked_door",
+      "mood": "alert",
+      "text": "I locked the heavy steel door tight, thinking nothing dark could possibly reach me down here.",
+      "sfx": "thud"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "leo",
+      "location": "vault",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "alert",
+      "text": "You absolute fool, look straight at the wall because your shadow is already passing through solid steel!",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "location": "vault",
+      "action": "confront",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "The glowing safety orb shattered instantly, leaving the entire underground room in absolute pitch blackness.",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "alex",
+      "location": "control_room",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "night",
+      "text": "My feet are detaching from the floor as the shadow pulls me into the dark control panel.",
+      "sfx": "siren_short"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "chloe",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "mystery_box",
+      "mood": "night",
+      "text": "Grab my outstretched hand before the silhouette replaces your real identity with an empty dark shell.",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "float_up",
+      "prop": "none",
+      "mood": "night",
+      "text": "With one final violent yank, Alex vanished directly into the wall leaving only a dark outline.",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "mayor",
+      "location": "control_room",
+      "action": "stand_talk",
+      "prop": "cash_stack",
+      "mood": "night",
+      "text": "The mayor stepped forward into the flashing lights with a terrifying smile spread across his face.",
+      "sfx": "tick"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "glowing_orb",
+      "mood": "night",
+      "text": "The mayor was never a human at all, but the very first shadow that ever escaped.",
+      "sfx": "chime"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "leo",
+      "location": "control_room",
+      "action": "shocked_back",
+      "prop": "backpack",
+      "mood": "night",
+      "text": "That means every single person walking outside right now is just a stolen shadow wearing fake skin.",
+      "sfx": "pop"
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "chloe",
+      "location": "control_room",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "night",
+      "text": "And my own shadow just blinked its glowing yellow eyes while staring directly at the camera lens.",
+      "sfx": "scan"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "none",
+      "mood": "day",
+      "text": "Be very careful turning off your bedside lamp tonight because your shadow wants your place.",
+      "sfx": "finale_swell"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "alex",
+      "location": "street",
+      "action": "celebrate",
+      "prop": "glowing_orb",
+      "mood": "day",
+      "text": "Subscribe right now before your own dark silhouette decides to switch places with you today!",
+      "sfx": "boom"
+    }
+  ]
+}
