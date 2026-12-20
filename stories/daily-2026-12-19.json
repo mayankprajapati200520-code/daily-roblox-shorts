@@ -1,0 +1,207 @@
+{
+  "title": "The Forbidden Mystery Box Secret",
+  "slug": "daily-2026-12-19",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "mystery_box",
+      "mood": "day",
+      "text": "In this town, every single citizen receives a locked mystery box that nobody is ever allowed to open.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "alex",
+      "location": "street",
+      "action": "shocked_back",
+      "prop": "mystery_box",
+      "mood": "day",
+      "text": "But today, my curiosity won, and the golden latch on my box finally snapped right open!",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "day",
+      "text": "The rules here were completely merciless, enforced strictly by the Mayor through hidden cameras on every street.",
+      "sfx": "scan"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "leo",
+      "location": "shop",
+      "action": "shocked_back",
+      "prop": "mystery_box",
+      "mood": "alert",
+      "text": "Alex, hide that right now, because opening any mystery box triggers an automatic bounty on your head!",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "narrator",
+      "location": "shop",
+      "action": "stand_talk",
+      "prop": "mystery_box",
+      "mood": "alert",
+      "text": "Deep inside the shop, the opened mystery box began projecting glowing blueprints of the entire underground city.",
+      "sfx": "chime"
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "mayor",
+      "location": "street",
+      "action": "confront",
+      "prop": "none",
+      "mood": "alert",
+      "text": "Attention citizens, an illegal breach occurred, and our security squads will raid every building until he's caught!",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "alex",
+      "location": "bunker",
+      "action": "shocked_back",
+      "prop": "locked_door",
+      "mood": "night",
+      "text": "These blueprints reveal a secret underground bunker underneath the town containing dozens of locked vault doors!",
+      "sfx": "thud"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "chloe",
+      "location": "bunker",
+      "action": "stand_talk",
+      "prop": "backpack",
+      "mood": "night",
+      "text": "We have to move before the patrol drones breach the entrance and lock us away forever!",
+      "sfx": "siren_short"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "none",
+      "mood": "alert",
+      "text": "Sirens wailed across every corner as the three friends sprinted frantically toward the sealed underground bunker.",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "alex",
+      "location": "bunker",
+      "action": "confront",
+      "prop": "locked_door",
+      "mood": "alert",
+      "text": "The bunker access requires a massive glowing orb from the control room to override the locks!",
+      "sfx": "tick"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "walk_in",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "They kicked open the control room door, setting off blazing crimson emergency lights across the entire grid.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "mayor",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "none",
+      "mood": "alert",
+      "text": "You kids made a fatal mistake breaking into my private facility, and none of you will escape!",
+      "sfx": "gavel"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "leo",
+      "location": "control_room",
+      "action": "shocked_back",
+      "prop": "glowing_orb",
+      "mood": "night",
+      "text": "Wait, look at this glowing orb, it is not powering weapons, it is generating the town's atmosphere!",
+      "sfx": "chime"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "chloe",
+      "location": "control_room",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "night",
+      "text": "The mayor was never a tyrant, he was secretly protecting every citizen from toxic radiation outside!",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "none",
+      "mood": "night",
+      "text": "Opening your mystery box overloaded the power grid and weakened the shield holding back the wasteland!",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "alex",
+      "location": "control_room",
+      "action": "stand_talk",
+      "prop": "glowing_orb",
+      "mood": "golden",
+      "text": "If the box caused the overload, then locking the glowing orb inside will stabilize the core shield!",
+      "sfx": "scan"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "mystery_box",
+      "mood": "golden",
+      "text": "Alex slammed the glowing orb directly into the mystery box, restoring the massive protective dome completely.",
+      "sfx": "boom"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "alex",
+      "location": "street",
+      "action": "celebrate",
+      "prop": "none",
+      "mood": "golden",
+      "text": "We saved the entire city tonight, but I am definitely never opening another mystery box again!",
+      "sfx": "finale_swell"
+    }
+  ]
+}
