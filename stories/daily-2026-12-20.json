@@ -1,0 +1,207 @@
+{
+  "title": "The Town Where Shadows Run Away",
+  "slug": "daily-2026-12-20",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "none",
+      "mood": "day",
+      "text": "In this world, everyone's shadow suddenly detached itself and escaped down the alleyways tonight.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "alex",
+      "location": "street",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "alert",
+      "text": "My shadow just jumped off the pavement and sprinted right toward the forbidden underground vault!",
+      "sfx": "alarm"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "day",
+      "text": "Citizens rely completely on their dark silhouettes to store their deepest secrets and lost memories.",
+      "sfx": "chime"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "mayor",
+      "location": "shop",
+      "action": "stand_talk",
+      "prop": "locked_door",
+      "mood": "golden",
+      "text": "Without a shadow to anchor you to reality, you start fading away before the sunrise.",
+      "sfx": "tick"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "chloe",
+      "location": "shop",
+      "action": "walk_in",
+      "prop": "backpack",
+      "mood": "golden",
+      "text": "I checked every local store, but nobody sells replacement shadows for people who lost theirs.",
+      "sfx": "pop"
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "location": "vault",
+      "action": "confront",
+      "prop": "glowing_orb",
+      "mood": "night",
+      "text": "Alex chased the fleeing shadows down deep into the glowing subterranean mega vault.",
+      "sfx": "siren_short"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "leo",
+      "location": "vault",
+      "action": "stand_talk",
+      "prop": "cash_stack",
+      "mood": "night",
+      "text": "Thousands of runaway shadows are gathering around a massive glowing machine stealing our core energy.",
+      "sfx": "scan"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "alex",
+      "location": "vault",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "night",
+      "text": "If the mayor activates that machine fully, every single resident in town will vanish forever.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "location": "vault",
+      "action": "confront",
+      "prop": "locked_door",
+      "mood": "night",
+      "text": "The heavy steel security door slammed shut, trapping Alex inside the dangerous machine chamber.",
+      "sfx": "thud"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "mayor",
+      "location": "control_room",
+      "action": "stand_talk",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "Your shadows wanted freedom, but I need their energy to power my eternal empire.",
+      "sfx": "gavel"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "alex",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "none",
+      "mood": "alert",
+      "text": "I smashed the central control console right before the final power transfer could complete.",
+      "sfx": "boom"
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "float_up",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "Sparks flew everywhere as the giant machine overloaded and exploded into brilliant golden light.",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "chloe",
+      "location": "control_room",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "alert",
+      "text": "Wait, the shadows didn't escape because of a glitch in the system at all!",
+      "sfx": "pop"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "stand_talk",
+      "prop": "mystery_box",
+      "mood": "night",
+      "text": "They were actually running away to protect us from something massive lurking underground.",
+      "sfx": "chime"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "leo",
+      "location": "vault",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "night",
+      "text": "The floor beneath the vault is starting to crack open to reveal an enormous ancient city.",
+      "sfx": "thud"
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "alex",
+      "location": "vault",
+      "action": "confront",
+      "prop": "none",
+      "mood": "night",
+      "text": "Our shadows weren't leaving us behind; they were trying to warn us about the underground monsters.",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "none",
+      "mood": "day",
+      "text": "Now everyone has their shadow back, but the streets above the cavern feel completely different.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "alex",
+      "location": "street",
+      "action": "celebrate",
+      "prop": "none",
+      "mood": "golden",
+      "text": "Keep an eye on your silhouette tonight, because it might just try to warn you next.",
+      "sfx": "finale_swell"
+    }
+  ]
+}
