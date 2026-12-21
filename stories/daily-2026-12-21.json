@@ -1,0 +1,207 @@
+{
+  "title": "In This Town Every Shadow Controls You",
+  "slug": "daily-2026-12-21",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "none",
+      "mood": "day",
+      "text": "In this town, your shadow decides every single move you make against your own will.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "alex",
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "day",
+      "text": "Watch closely as my shadow starts walking away while I am standing totally still.",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "location": "shop",
+      "action": "walk_in",
+      "prop": "none",
+      "mood": "day",
+      "text": "Citizens must obey their dark silhouettes or face immediate arrest by the town guards.",
+      "sfx": "chime"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "mayor",
+      "location": "shop",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "day",
+      "text": "Your shadow is your master now, so stop resisting and let it lead the way.",
+      "sfx": "gavel"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "leo",
+      "location": "shop",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "day",
+      "text": "Mine just tried to run into the forbidden vault when nobody was even looking.",
+      "sfx": "tick"
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "location": "vault",
+      "action": "confront",
+      "prop": "locked_door",
+      "mood": "alert",
+      "text": "If a shadow breaks free completely, the human body turns to dust within ten seconds.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "chloe",
+      "location": "vault",
+      "action": "shocked_back",
+      "prop": "locked_door",
+      "mood": "alert",
+      "text": "My hands are starting to fade away because my shadow is too far ahead now.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "alex",
+      "location": "vault",
+      "action": "confront",
+      "prop": "locked_door",
+      "mood": "alert",
+      "text": "We need to slice the tether before our reflections take over our real lives forever.",
+      "sfx": "siren_short"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "location": "vault",
+      "action": "stand_talk",
+      "prop": "locked_door",
+      "mood": "alert",
+      "text": "The glowing door to the control room holds the only machine capable of stopping this.",
+      "sfx": "scan"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "alex",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "glowing_orb",
+      "mood": "night",
+      "text": "I am smashing the master orb right now to disconnect every single rogue shadow.",
+      "sfx": "boom"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "mayor",
+      "location": "control_room",
+      "action": "shocked_back",
+      "prop": "glowing_orb",
+      "mood": "night",
+      "text": "No you fool, breaking that orb will release the ancient darkness trapped beneath us!",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "glowing_orb",
+      "mood": "night",
+      "text": "A massive shockwave ripples across the entire map as the glass container shatters completely.",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "leo",
+      "location": "control_room",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "night",
+      "text": "Wait a second, my shadow is gone, but my actual body is turning completely dark.",
+      "sfx": "thud"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "float_up",
+      "prop": "none",
+      "mood": "night",
+      "text": "The terrible truth hits them instantly because humans were actually the shadows all along.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "chloe",
+      "location": "street",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "night",
+      "text": "That means the real people are the giant figures looking down at us from above.",
+      "sfx": "pop"
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "alex",
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "night",
+      "text": "Look up at the massive screen in the sky to see who is playing us.",
+      "sfx": "chime"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "float_up",
+      "prop": "none",
+      "mood": "golden",
+      "text": "Share this video right now before your own player decides to log off forever.",
+      "sfx": "finale_swell"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "alex",
+      "location": "street",
+      "action": "celebrate",
+      "prop": "none",
+      "mood": "golden",
+      "text": "Subscribe to the channel if your shadow is currently doing something very weird too.",
+      "sfx": "finale_swell"
+    }
+  ]
+}
