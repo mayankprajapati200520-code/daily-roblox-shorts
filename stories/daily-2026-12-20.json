@@ -1,5 +1,5 @@
 {
-  "title": "The Town Where Shadows Run Away",
+  "title": "The Town Where Gravity Fails At Midnight",
   "slug": "daily-2026-12-20",
   "voice": "am_adam",
   "baseSpeed": 1.02,
@@ -11,9 +11,9 @@
       "speaker": "narrator",
       "location": "street",
       "action": "walk_in",
-      "prop": "none",
+      "prop": "glowing_orb",
       "mood": "day",
-      "text": "In this world, everyone's shadow suddenly detached itself and escaped down the alleyways tonight.",
+      "text": "In this world, walking on the ground after midnight sends you flying straight into the dark sky.",
       "sfx": "boom"
     },
     {
@@ -23,41 +23,41 @@
       "location": "street",
       "action": "shocked_back",
       "prop": "none",
-      "mood": "alert",
-      "text": "My shadow just jumped off the pavement and sprinted right toward the forbidden underground vault!",
+      "mood": "night",
+      "text": "Hold onto this heavy metal anchor right now before the midnight upward pull begins everywhere.",
       "sfx": "alarm"
     },
     {
       "id": "world_1",
-      "scene": "world",
+      "scene": "world-building",
       "speaker": "narrator",
-      "location": "street",
-      "action": "stand_talk",
-      "prop": "none",
-      "mood": "day",
-      "text": "Citizens rely completely on their dark silhouettes to store their deepest secrets and lost memories.",
-      "sfx": "chime"
-    },
-    {
-      "id": "world_2",
-      "scene": "world",
-      "speaker": "mayor",
       "location": "shop",
       "action": "stand_talk",
-      "prop": "locked_door",
-      "mood": "golden",
-      "text": "Without a shadow to anchor you to reality, you start fading away before the sunrise.",
+      "prop": "backpack",
+      "mood": "night",
+      "text": "Every single resident must buy heavy lead boots from the local gear shop to survive the night.",
       "sfx": "tick"
     },
     {
+      "id": "world_2",
+      "scene": "world-building",
+      "speaker": "mayor",
+      "location": "shop",
+      "action": "stand_talk",
+      "prop": "cash_stack",
+      "mood": "night",
+      "text": "The boots cost all your savings, but staying grounded is the only rule that truly matters.",
+      "sfx": "chime"
+    },
+    {
       "id": "world_3",
-      "scene": "world",
+      "scene": "world-building",
       "speaker": "chloe",
       "location": "shop",
-      "action": "walk_in",
-      "prop": "backpack",
-      "mood": "golden",
-      "text": "I checked every local store, but nobody sells replacement shadows for people who lost theirs.",
+      "action": "confront",
+      "prop": "locked_door",
+      "mood": "night",
+      "text": "I checked the back room storage crates and found out the boots are completely hollow inside.",
       "sfx": "pop"
     },
     {
@@ -65,10 +65,10 @@
       "scene": "stakes",
       "speaker": "narrator",
       "location": "vault",
-      "action": "confront",
-      "prop": "glowing_orb",
-      "mood": "night",
-      "text": "Alex chased the fleeing shadows down deep into the glowing subterranean mega vault.",
+      "action": "walk_in",
+      "prop": "mystery_box",
+      "mood": "alert",
+      "text": "If the boots fail, you float forever into the freezing upper atmosphere with zero oxygen left.",
       "sfx": "siren_short"
     },
     {
@@ -76,121 +76,121 @@
       "scene": "stakes",
       "speaker": "leo",
       "location": "vault",
-      "action": "stand_talk",
-      "prop": "cash_stack",
-      "mood": "night",
-      "text": "Thousands of runaway shadows are gathering around a massive glowing machine stealing our core energy.",
-      "sfx": "scan"
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "alert",
+      "text": "My brother lost his grip last week and now he is just a glowing dot among the stars.",
+      "sfx": "warn_beep"
     },
     {
       "id": "stakes_3",
       "scene": "stakes",
       "speaker": "alex",
       "location": "vault",
-      "action": "shocked_back",
-      "prop": "none",
-      "mood": "night",
-      "text": "If the mayor activates that machine fully, every single resident in town will vanish forever.",
-      "sfx": "warn_beep"
+      "action": "confront",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "The mayor is deliberately selling fake gear to trap everyone inside this floating upward nightmare zone.",
+      "sfx": "alarm_mayor"
     },
     {
       "id": "stakes_4",
       "scene": "stakes",
-      "speaker": "narrator",
+      "speaker": "chloe",
       "location": "vault",
-      "action": "confront",
+      "action": "stand_talk",
       "prop": "locked_door",
-      "mood": "night",
-      "text": "The heavy steel security door slammed shut, trapping Alex inside the dangerous machine chamber.",
+      "mood": "alert",
+      "text": "We need to override the main gravity generator before the clock strikes twelve right now.",
       "sfx": "thud"
     },
     {
       "id": "climax_1",
       "scene": "climax",
-      "speaker": "mayor",
+      "speaker": "narrator",
       "location": "control_room",
-      "action": "stand_talk",
+      "action": "walk_in",
       "prop": "glowing_orb",
       "mood": "alert",
-      "text": "Your shadows wanted freedom, but I need their energy to power my eternal empire.",
-      "sfx": "gavel"
+      "text": "They break into the heavily guarded control room while security sirens wail across the entire town.",
+      "sfx": "siren_full"
     },
     {
       "id": "climax_2",
       "scene": "climax",
-      "speaker": "alex",
+      "speaker": "mayor",
       "location": "control_room",
       "action": "confront",
-      "prop": "none",
+      "prop": "cash_stack",
       "mood": "alert",
-      "text": "I smashed the central control console right before the final power transfer could complete.",
-      "sfx": "boom"
+      "text": "You fools cannot stop the midnight launch sequence because the sky is our ultimate profit margin.",
+      "sfx": "gavel"
     },
     {
       "id": "climax_3",
       "scene": "climax",
-      "speaker": "narrator",
+      "speaker": "alex",
       "location": "control_room",
-      "action": "float_up",
-      "prop": "glowing_orb",
+      "action": "shocked_back",
+      "prop": "mystery_box",
       "mood": "alert",
-      "text": "Sparks flew everywhere as the giant machine overloaded and exploded into brilliant golden light.",
-      "sfx": "alarm_mayor"
+      "text": "Alex smashes the primary reversal lever down hard as the clock hits the exact midnight mark.",
+      "sfx": "boom"
     },
     {
       "id": "twist_1",
       "scene": "twist",
-      "speaker": "chloe",
+      "speaker": "narrator",
       "location": "control_room",
-      "action": "shocked_back",
+      "action": "float_up",
       "prop": "none",
-      "mood": "alert",
-      "text": "Wait, the shadows didn't escape because of a glitch in the system at all!",
-      "sfx": "pop"
+      "mood": "night",
+      "text": "Instead of dropping safely, the entire town begins sinking downward into an underground mirror world.",
+      "sfx": "scan"
     },
     {
       "id": "twist_2",
       "scene": "twist",
-      "speaker": "narrator",
-      "location": "control_room",
-      "action": "stand_talk",
-      "prop": "mystery_box",
+      "speaker": "chloe",
+      "location": "street",
+      "action": "shocked_back",
+      "prop": "backpack",
       "mood": "night",
-      "text": "They were actually running away to protect us from something massive lurking underground.",
-      "sfx": "chime"
+      "text": "The surface we walked on for years was actually just the underside of a massive ceiling.",
+      "sfx": "soft_drop"
     },
     {
       "id": "twist_3",
       "scene": "twist",
       "speaker": "leo",
-      "location": "vault",
-      "action": "shocked_back",
+      "location": "street",
+      "action": "stand_talk",
       "prop": "none",
       "mood": "night",
-      "text": "The floor beneath the vault is starting to crack open to reveal an enormous ancient city.",
-      "sfx": "thud"
+      "text": "That means everyone who floated away previously is actually standing safely on the actual ground now.",
+      "sfx": "chime"
     },
     {
       "id": "twist_4",
       "scene": "twist",
-      "speaker": "alex",
-      "location": "vault",
-      "action": "confront",
-      "prop": "none",
+      "speaker": "mayor",
+      "location": "street",
+      "action": "cuffs",
+      "prop": "cash_stack",
       "mood": "night",
-      "text": "Our shadows weren't leaving us behind; they were trying to warn us about the underground monsters.",
-      "sfx": "siren_full"
+      "text": "The mayor tries to run away, but his heavy boots trap him permanently in the dust.",
+      "sfx": "cuffs"
     },
     {
       "id": "finale_1",
       "scene": "finale",
       "speaker": "narrator",
       "location": "street",
-      "action": "walk_in",
-      "prop": "none",
-      "mood": "day",
-      "text": "Now everyone has their shadow back, but the streets above the cavern feel completely different.",
-      "sfx": "soft_drop"
+      "action": "celebrate",
+      "prop": "glowing_orb",
+      "mood": "golden",
+      "text": "Gravity finally works normally again as the true sunrise breaks over the upside down horizon.",
+      "sfx": "finale_swell"
     },
     {
       "id": "finale_2",
@@ -200,8 +200,8 @@
       "action": "celebrate",
       "prop": "none",
       "mood": "golden",
-      "text": "Keep an eye on your silhouette tonight, because it might just try to warn you next.",
-      "sfx": "finale_swell"
+      "text": "Never trust a shopkeeper who sells heavy boots in a town where the sky pulls hard.",
+      "sfx": "chime"
     }
   ]
 }
