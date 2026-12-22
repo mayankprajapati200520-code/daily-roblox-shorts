@@ -1,0 +1,207 @@
+{
+  "title": "The Town Where Every Memory Costs Robux",
+  "slug": "daily-2026-12-22",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "walk_in",
+      "prop": "glowing_orb",
+      "mood": "day",
+      "text": "In this world, every single memory you make gets locked behind a massive paywall.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "alex",
+      "location": "street",
+      "action": "shocked_back",
+      "prop": "none",
+      "mood": "day",
+      "text": "Wait, you are telling me I have to pay actual Robux just to remember breakfast?",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "day",
+      "text": "Citizens walk around with glowing balance meters floating directly above their confused heads always.",
+      "sfx": "tick"
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "leo",
+      "location": "shop",
+      "action": "walk_in",
+      "prop": "cash_stack",
+      "mood": "golden",
+      "text": "I just spent my last thousand coins to remember my own mother's face today.",
+      "sfx": "chime"
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "narrator",
+      "location": "shop",
+      "action": "stand_talk",
+      "prop": "mystery_box",
+      "mood": "golden",
+      "text": "Forget to pay the daily fee and your entire childhood simply gets deleted forever.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "alex",
+      "location": "shop",
+      "action": "confront",
+      "prop": "none",
+      "mood": "alert",
+      "text": "That is completely messed up, we need to find the main server and stop this.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "mayor",
+      "location": "vault",
+      "action": "stand_talk",
+      "prop": "locked_door",
+      "mood": "alert",
+      "text": "Try stepping closer to the vault door and watch your balance drop to zero instantly.",
+      "sfx": "alarm_mayor"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "chloe",
+      "location": "vault",
+      "action": "shocked_back",
+      "prop": "backpack",
+      "mood": "alert",
+      "text": "My meter is flashing red right now, I am forgetting my own best friend's name!",
+      "sfx": "siren_short"
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "location": "vault",
+      "action": "stand_talk",
+      "prop": "glowing_orb",
+      "mood": "alert",
+      "text": "Time is running out fast before everyone becomes a blank slate with zero thoughts.",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "alex",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "locked_door",
+      "mood": "night",
+      "text": "I am hacking into the main terminal right now to override the memory tax permanently.",
+      "sfx": "scan"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "mayor",
+      "location": "control_room",
+      "action": "shocked_back",
+      "prop": "cash_stack",
+      "mood": "night",
+      "text": "Stop right there, you are ruining the entire economy built on stolen human thoughts!",
+      "sfx": "gavel"
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "alex",
+      "location": "control_room",
+      "action": "confront",
+      "prop": "glowing_orb",
+      "mood": "night",
+      "text": "Hit the big red override button before the system locks us out of reality.",
+      "sfx": "thud"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "location": "control_room",
+      "action": "float_up",
+      "prop": "none",
+      "mood": "night",
+      "text": "The main server exploded into a million glowing pieces across the digital sky above.",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "chloe",
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "day",
+      "text": "Wait a minute, my balance meter is gone, but I still remember everything clearly now.",
+      "sfx": "pop"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "location": "street",
+      "action": "shocked_back",
+      "prop": "cash_stack",
+      "mood": "day",
+      "text": "No, all my stolen Robux just converted into normal worthless blocks on the floor.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "celebrate",
+      "prop": "none",
+      "mood": "day",
+      "text": "Memories are finally free for everyone living inside this blocky virtual paradise once more.",
+      "sfx": "chime"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "alex",
+      "location": "street",
+      "action": "celebrate",
+      "prop": "none",
+      "mood": "day",
+      "text": "Let us go make some new memories that nobody can ever put behind a paywall.",
+      "sfx": "finale_swell"
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "location": "street",
+      "action": "stand_talk",
+      "prop": "none",
+      "mood": "day",
+      "text": "Subscribe right now if you would fight the system just to keep your favorite memories.",
+      "sfx": "boom"
+    }
+  ]
+}
